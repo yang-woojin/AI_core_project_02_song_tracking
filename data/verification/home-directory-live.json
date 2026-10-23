@@ -1,0 +1,32 @@
+{
+  "artist": {
+    "id": 3056,
+    "name": "Maxwell",
+    "image_url": "https://images.genius.com/fc46dd9c67bc39ba8dd55f59091e9dd4.1000x1000x1.jpg",
+    "description": "Gerald Maxwell Rivera (born May 23, 1973), better known simply by his middle name Maxwell, is a singer, songwriter, producer and musician regarded as a pioneer of the Neo Soul genre, alongside D'Angelo and Erykah Badu.\n\nHailing from Brooklyn, New York, Maxwell’s beginnings in music started after he was given a cheap Casio keyboard by a friend in 1990, which he used to compose his own songs. Taking the leap to perform at venues the following year, his smooth soul, jazz-influenced sound earned him a considerable amount of buzz throughout New York City, eventually leading to him earning a recording contract with Columbia Records in 1994.\n\nHis debut album Maxwell’s Urban Hang Suite, released on April 2, 1996, propelled him as a central figure in the then-emerging genre dubbed as “Neo Soul.” Its mellow music production contrasted the hip-hop influenced R&B that was commonplace, and Maxwell’s versatile vocal style earned him comparisons to various soul singers of the past.\n\nFor his sophomore album Embrya, released on June 30, 1998, Maxwell ventured into an experimental direction that left critics and his primary listeners in a perplexed position. With the melodies standing back to allow the groove of the songs to shine, the album was commercially successful, and resulted in him developing a new fanbase off of its alternative R&B sound.\n\nEntering the next millennium with his third album Now on August 14, 2001, Maxwell went away with the conceptual nature of his previous releases to take a more “in the moment” approach with each song. This album became his first to top the Billboard 200 and Top R&B/Hip-Hop Albums charts, and would be his last before he would go on a lengthy hiatus from the industry.\n\nWith his return coming in the form of a surprise appearance at the 2008 BET Awards performing “Simply Beautiful” as part of a tribute for Al Green, Maxwell’s more conservative look with the departure of his afro and sideburns served as a lead-up to his fourth album BLACKsummers'night, released the following year on July 7, 2009. His most recent album thus far, blackSUMMERS'night, was released almost seven years later on July 1, 2016.",
+    "source_url": "https://genius.com/artists/Maxwell",
+    "aliases": [
+      "맥스웰 (음악가)",
+      "맥스웰"
+    ],
+    "genre": "Neo Soul",
+    "classification_basis": "위키백과 Neo Soul 분류에 등재",
+    "classification_source": "https://en.wikipedia.org/wiki/Maxwell_(musician)"
+  },
+  "import": {
+    "song_count": 292,
+    "minimum_songs": 100,
+    "minimum_songs_met": true,
+    "songs_with_featured_artists": 65,
+    "songs_with_description": 110,
+    "songs_with_source_url": 292,
+    "songs_with_release_date": 233,
+    "missing_source_ids": [],
+    "added": 45,
+    "updated": 0,
+    "complete": false,
+    "page": 1,
+    "next_page": 2
+  },
+  "directory_count": 168
+}

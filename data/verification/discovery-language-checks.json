@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "queries": [
+    {
+      "query": "dj premier",
+      "song_ids": [
+        "genius:7413060",
+        "genius:83458",
+        "genius:6936029",
+        "genius:6941757",
+        "genius:6658044",
+        "genius:7391884",
+        "genius:7413059",
+        "genius:7413061",
+        "genius:12753142",
+        "genius:32488"
+      ],
+      "titles": [
+        "Chaos",
+        "Devil’s Pie",
+        "Devil’s Pie (A Cappella Interlude)",
+        "Devil’s Pie (Live At The Cirkus, Stockholm, Sweden, July 8, 2000)",
+        "Devil’s Pie (Live)",
+        "Devil’s Pie (Made In America Festival 2012)",
+        "Ex to the Next",
+        "Hard to Earn (Speak Ya Clout)",
+        "Lady (Clean Street Version)",
+        "Lady (Just Tha Beat Mix)"
+      ]
+    },
+    {
+      "query": "dj 프리미어",
+      "song_ids": [
+        "genius:7413060",
+        "genius:83458",
+        "genius:6936029",
+        "genius:6941757",
+        "genius:6658044",
+        "genius:7391884",
+        "genius:7413059",
+        "genius:7413061",
+        "genius:12753142",
+        "genius:32488"
+      ],
+      "titles": [
+        "Chaos",
+        "Devil’s Pie",
+        "Devil’s Pie (A Cappella Interlude)",
+        "Devil’s Pie (Live At The Cirkus, Stockholm, Sweden, July 8, 2000)",
+        "Devil’s Pie (Live)",
+        "Devil’s Pie (Made In America Festival 2012)",
+        "Ex to the Next",
+        "Hard to Earn (Speak Ya Clout)",
+        "Lady (Clean Street Version)",
+        "Lady (Just Tha Beat Mix)"
+      ]
+    },
+    {
+      "query": "디제이 프리미어",
+      "song_ids": [
+        "genius:7413060",
+        "genius:83458",
+        "genius:6936029",
+        "genius:6941757",
+        "genius:6658044",
+        "genius:7391884",
+        "genius:7413059",
+        "genius:7413061",
+        "genius:12753142",
+        "genius:32488"
+      ],
+      "titles": [
+        "Chaos",
+        "Devil’s Pie",
+        "Devil’s Pie (A Cappella Interlude)",
+        "Devil’s Pie (Live At The Cirkus, Stockholm, Sweden, July 8, 2000)",
+        "Devil’s Pie (Live)",
+        "Devil’s Pie (Made In America Festival 2012)",
+        "Ex to the Next",
+        "Hard to Earn (Speak Ya Clout)",
+        "Lady (Clean Street Version)",
+        "Lady (Just Tha Beat Mix)"
+      ]
+    },
+    {
+      "query": "디제이 premier",
+      "song_ids": [
+        "genius:7413060",
+        "genius:83458",
+        "genius:6936029",
+        "genius:6941757",
+        "genius:6658044",
+        "genius:7391884",
+        "genius:7413059",
+        "genius:7413061",
+        "genius:12753142",
+        "genius:32488"
+      ],
+      "titles": [
+        "Chaos",
+        "Devil’s Pie",
+        "Devil’s Pie (A Cappella Interlude)",
+        "Devil’s Pie (Live At The Cirkus, Stockholm, Sweden, July 8, 2000)",
+        "Devil’s Pie (Live)",
+        "Devil’s Pie (Made In America Festival 2012)",
+        "Ex to the Next",
+        "Hard to Earn (Speak Ya Clout)",
+        "Lady (Clean Street Version)",
+        "Lady (Just Tha Beat Mix)"
+      ]
+    },
+    {
+      "query": "erykah badu",
+      "song_ids": [
+        "genius:5605844",
+        "genius:40510",
+        "genius:9239"
+      ],
+      "titles": [
+        "Behoove",
+        "The ’Notic",
+        "Your Precious Love"
+      ]
+    },
+    {
+      "query": "에리카 바두",
+      "song_ids": [
+        "genius:5605844",
+        "genius:40510",
+        "genius:9239"
+      ],
+      "titles": [
+        "Behoove",
+        "The ’Notic",
+        "Your Precious Love"
+      ]
+    },
+    {
+      "query": "에리카 badu",
+      "song_ids": [
+        "genius:5605844",
+        "genius:40510",
+        "genius:9239"
+      ],
+      "titles": [
+        "Behoove",
+        "The ’Notic",
+        "Your Precious Love"
+      ]
+    },
+    {
+      "query": "erykah 바두",
+      "song_ids": [
+        "genius:5605844",
+        "genius:40510",
+        "genius:9239"
+      ],
+      "titles": [
+        "Behoove",
+        "The ’Notic",
+        "Your Precious Love"
+      ]
+    }
+  ]
+}

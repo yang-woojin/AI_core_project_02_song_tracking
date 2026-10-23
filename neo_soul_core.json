@@ -1,0 +1,310 @@
+{
+  "reviewed_at": "2026-10-22",
+  "criteria": "아티스트의 대표 활동 또는 대표 음반에서 네오 소울이 중심적인 음악적 정체성으로 확인되는 경우만 포함. 단순 장르 태그·협업·일부 곡의 영향은 선정 근거로 사용하지 않음. 과거 대표 활동도 포함하며 장르 독점 여부를 뜻하지 않음.",
+  "coverage": "자료를 검토한 보수적 초기 선정 목록. 전 세계 해당 아티스트의 완전한 목록이 아님.",
+  "entries": [
+    {
+      "name": "D’Angelo",
+      "names": [
+        "D'Angelo",
+        "D’Angelo"
+      ],
+      "aliases": [
+        "디안젤로",
+        "디앤젤로"
+      ],
+      "id": 2270,
+      "basis": "Brown Sugar·Voodoo를 통해 네오 소울의 형성과 중심 사운드를 확립한 대표 활동.",
+      "sources": [
+        "https://www.blackmusicproject.com/genre/neo-soul",
+        "https://www.allmusic.com/style/ma0000004426"
+      ]
+    },
+    {
+      "name": "D’Angelo and the Vanguard",
+      "names": [
+        "D'Angelo and the Vanguard",
+        "D’Angelo and the Vanguard"
+      ],
+      "aliases": [
+        "디안젤로 앤 더 뱅가드",
+        "디앤젤로 앤 더 뱅가드"
+      ],
+      "id": 412248,
+      "basis": "D’Angelo의 Black Messiah 공동 명의. 독립된 다른 가수가 아니라 동일한 핵심 활동의 밴드 명의로 유지.",
+      "sources": [
+        "https://www.allmusic.com/style/ma0000004426"
+      ]
+    },
+    {
+      "name": "Erykah Badu",
+      "aliases": [
+        "에리카 바두",
+        "바두"
+      ],
+      "id": 909,
+      "basis": "Baduizm·Mama’s Gun과 네오 소울 형성기의 중심 활동.",
+      "sources": [
+        "https://www.blackmusicproject.com/genre/neo-soul",
+        "https://www.allmusic.com/artist/erykah-badu-mn0000170770"
+      ],
+      "names": [
+        "Erykah Badu"
+      ]
+    },
+    {
+      "name": "Maxwell",
+      "aliases": [
+        "맥스웰"
+      ],
+      "id": 3056,
+      "basis": "Maxwell’s Urban Hang Suite·Embrya 등 대표 음반과 네오 소울 초기 중심 활동.",
+      "sources": [
+        "https://www.blackmusicproject.com/genre/neo-soul",
+        "https://www.allmusic.com/style/ma0000004426"
+      ],
+      "names": [
+        "Maxwell"
+      ]
+    },
+    {
+      "name": "Jill Scott",
+      "aliases": [
+        "질 스콧",
+        "질스콧"
+      ],
+      "id": 1731,
+      "basis": "Who Is Jill Scott?를 비롯한 대표 활동과 네오 소울 장르의 발전을 이끈 역할.",
+      "sources": [
+        "https://www.blackmusicproject.com/genre/neo-soul",
+        "https://www.allmusic.com/style/ma0000004426"
+      ],
+      "names": [
+        "Jill Scott"
+      ]
+    },
+    {
+      "name": "Musiq Soulchild",
+      "names": [
+        "Musiq",
+        "Musiq Soulchild"
+      ],
+      "aliases": [
+        "뮤지크 소울차일드",
+        "뮤직 소울차일드"
+      ],
+      "basis": "Aijuswanaseing·Juslisen 등 클래식 소울과 유기적 힙합을 결합한 대표 음반 및 지속적인 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/musiq-soulchild-mn0000935739/biography"
+      ],
+      "id": 2605
+    },
+    {
+      "name": "India Arie",
+      "names": [
+        "India.Arie",
+        "India Arie"
+      ],
+      "aliases": [
+        "인디아 아리",
+        "인디아아리"
+      ],
+      "basis": "Acoustic Soul·Voyage to India 등 대표 음반에서 어쿠스틱 기반 네오 소울을 중심으로 한 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/indiaarie-mn0000084446",
+        "https://www.allmusic.com/style/ma0000004426"
+      ],
+      "id": 27788
+    },
+    {
+      "name": "Angie Stone",
+      "aliases": [
+        "앤지 스톤"
+      ],
+      "basis": "Black Diamond·Mahogany Soul과 네오 소울 운동의 핵심 가수·작곡가·프로듀서 활동.",
+      "sources": [
+        "https://www.shanachie.com/artist/angie-stone",
+        "https://www.allmusic.com/artist/angie-stone-mn0000038805"
+      ],
+      "id": 3444,
+      "names": [
+        "Angie Stone"
+      ]
+    },
+    {
+      "name": "Floetry",
+      "aliases": [
+        "플로에트리"
+      ],
+      "basis": "Floetic·Flo’Ology 등 네오 소울 듀오의 대표 음반 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/floetry-mn0000188206",
+        "https://www.allmusic.com/album/floetic-mw0000221236",
+        "https://www.allmusic.com/album/floology-mw0000357469"
+      ],
+      "id": 3824,
+      "names": [
+        "Floetry"
+      ]
+    },
+    {
+      "name": "Dwele",
+      "aliases": [
+        "드웰레"
+      ],
+      "basis": "Subject 등 소울·힙합을 결합한 대표 음반과 네오 소울 중심의 싱어송라이터 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/dwele-mn0000159340",
+        "https://www.allmusic.com/album/subject-mw0000030123"
+      ],
+      "id": 986,
+      "names": [
+        "Dwele"
+      ]
+    },
+    {
+      "name": "Amel Larrieux",
+      "aliases": [
+        "아멜 라료",
+        "아멜 라리유"
+      ],
+      "basis": "Infinite Possibilities·Bravebird·Morning 등 솔로 활동의 네오 소울 정체성을 검토해 선정.",
+      "sources": [
+        "https://www.allmusic.com/artist/amel-larrieux-mn0000016186",
+        "https://musicbrainz.org/artist/a5dbe358-13c1-42f8-872f-f63a551fcf93"
+      ],
+      "id": 2126,
+      "names": [
+        "Amel Larrieux"
+      ]
+    },
+    {
+      "name": "Eric Roberson",
+      "aliases": [
+        "에릭 로버슨"
+      ],
+      "basis": "독립 소울·네오 소울을 중심으로 이어온 싱어송라이터 활동과 Music Fan First 등 대표 음반.",
+      "sources": [
+        "https://www.allmusic.com/artist/eric-roberson-mn0000156852",
+        "https://magazine.howard.edu/sites/magazine.howard.edu/files/2022-02/HowardMagazine_Summer14.pdf"
+      ],
+      "id": 53085,
+      "names": [
+        "Eric Roberson"
+      ]
+    },
+    {
+      "name": "Goapele",
+      "aliases": [
+        "고아펠레",
+        "고아펠"
+      ],
+      "basis": "Even Closer·Change It All 등 재즈와 일렉트로닉을 접목한 네오 소울 중심의 대표 음반.",
+      "sources": [
+        "https://www.allmusic.com/artist/goapele-mn0000663720",
+        "https://www.allmusic.com/album/change-it-all-mw0000207758"
+      ],
+      "id": 2205,
+      "names": [
+        "Goapele"
+      ]
+    },
+    {
+      "name": "Lauryn Hill",
+      "aliases": [
+        "로린 힐",
+        "로린힐"
+      ],
+      "basis": "솔로 대표작 The Miseducation of Lauryn Hill의 네오 소울 중심 사운드와 장르 형성기의 역할을 기준으로 선정. 힙합 그룹 활동 전체를 장르 확정하지 않음.",
+      "sources": [
+        "https://www.blackmusicproject.com/genre/neo-soul",
+        "https://www.allmusic.com/style/ma0000004426"
+      ],
+      "id": 448,
+      "names": [
+        "Lauryn Hill"
+      ]
+    },
+    {
+      "name": "Bilal (American singer)",
+      "names": [
+        "Bilal",
+        "Bilal (American singer)"
+      ],
+      "aliases": [
+        "빌랄"
+      ],
+      "basis": "1st Born Second와 네오 소울 형성기의 대표 활동을 기준으로 선정. 이후 음악은 프로그레시브 R&B·재즈 등으로 확장.",
+      "sources": [
+        "https://www.allmusic.com/artist/bilal-mn0000057280",
+        "https://www.worldradiohistory.com/Archive-All-Music/CMJ/2001/CMJ-725-2001-07-30.pdf"
+      ],
+      "id": 177
+    },
+    {
+      "name": "Ledisi",
+      "aliases": [
+        "레디시"
+      ],
+      "basis": "Soulsinger와 초기 네오 소울 중심 활동을 포함한 주요 활동을 기준으로 선정.",
+      "sources": [
+        "https://www.universalmusic.fr/artistes/30007021562",
+        "https://www.allmusic.com/artist/ledisi-mn0000117356"
+      ],
+      "id": 3826,
+      "names": [
+        "Ledisi"
+      ]
+    },
+    {
+      "name": "Omar Lye-Fook",
+      "names": [
+        "Omar",
+        "Omar (UK)",
+        "Omar Lye-Fook"
+      ],
+      "aliases": [
+        "오마르",
+        "오마르 라이 푹"
+      ],
+      "basis": "There’s Nothing Like This 등 영국 네오 소울의 선구자로 이어온 대표 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/omar-mn0000401484"
+      ],
+      "id": 4703
+    },
+    {
+      "name": "Rahsaan Patterson",
+      "aliases": [
+        "라산 패터슨",
+        "라샨 패터슨"
+      ],
+      "basis": "동명 데뷔작과 Love in Stereo 등 대표 소울·네오 소울 음반 활동.",
+      "sources": [
+        "https://www.allmusic.com/artist/rahsaan-patterson-mn0000328824",
+        "https://www.allmusic.com/album/rahsaan-patterson-mw0000084097"
+      ],
+      "id": 290493,
+      "names": [
+        "Rahsaan Patterson"
+      ]
+    },
+    {
+      "name": "Raheem DeVaughn",
+      "aliases": [
+        "라힘 드본",
+        "라힘 드바운"
+      ],
+      "basis": "The Love Experience 등 대표 음반과 네오 소울·소울 기반 R&B 활동을 기준으로 선정.",
+      "sources": [
+        "https://www.allmusic.com/artist/p560961",
+        "https://musicbrainz.org/artist/103d9720-942a-4400-8c3b-3eaf76852a2c"
+      ],
+      "id": 2253,
+      "names": [
+        "Raheem DeVaughn"
+      ]
+    }
+  ],
+  "require_genius_verification": true
+}

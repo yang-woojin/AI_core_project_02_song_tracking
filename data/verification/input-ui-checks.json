@@ -1,0 +1,8 @@
+{
+  "tests_passed": 34,
+  "browser_english_spinner": "Thinking...",
+  "browser_english_answer_verified": true,
+  "browser_korean_invalid_message": "확인할 수 없습니다.",
+  "browser_english_invalid_message": "Unable to verify.",
+  "server_restarted_for_new_modules": true
+}

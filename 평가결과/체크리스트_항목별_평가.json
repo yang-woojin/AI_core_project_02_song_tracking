@@ -1,0 +1,308 @@
+{
+  "date": "2026-10-23",
+  "counts": {
+    "통과": 17,
+    "해당없음": 6,
+    "미확인": 2,
+    "실패": 2
+  },
+  "items": [
+    {
+      "row": 9,
+      "number": 1,
+      "requirement": "F2001",
+      "criterion": "로드한 항목 수와 색인된 청크 수가 일치하고, 항목 1건의 색인 텍스트에 의도한 속성이 모두 들어 있다",
+      "method": "로드 건수와 컬렉션 건수를 출력해 비교하고, 항목 1건의 색인 텍스트 확인",
+      "status": "통과",
+      "verification": "이번 실행",
+      "evidence": "현재프로젝트_평가증빙.json → data_and_index, collections",
+      "note": "보관 곡 1,047건·고유 ID 1,047개·song_meta 1,047건, 문서 텍스트 1,047건 모두 일치. 공개 962곡과 보관 수의 차이는 선정 범위에 따른 것. music_docs 218건은 별도 외부 문서 청크이므로 곡 수와 같을 필요가 없음. 곡명·주/피처링·앨범·곡 발매일·참여진·설명이 포함됨."
+    },
+    {
+      "row": 10,
+      "number": 2,
+      "requirement": "F2002",
+      "criterion": "색인 작업을 두 번 실행해도 청크 수가 늘지 않는다",
+      "method": "스크립트를 두 번 실행하고 전후 청크 수 비교",
+      "status": "통과",
+      "verification": "이번 실행",
+      "evidence": "현재프로젝트_평가증빙.json → reindex_twice",
+      "note": "실제 1,047개 문서와 저장된 실제 벡터를 임시 DB에 index_metadata 함수로 두 번 색인. 첫 실행과 두 번째 모두 1,047건·텍스트 일치. 새 임베딩 호출과 운영 DB 변경 없이 검증."
+    },
+    {
+      "row": 11,
+      "number": 3,
+      "requirement": "F2003 · F2004",
+      "criterion": "검색어 추출(프롬프트 1)이 뽑은 검색어 목록이 확인되고, 후보 선별(프롬프트 2)에 따라 색인된 문서와 버려진 문서가 구분된다",
+      "method": "질문 1개를 실행하고 검색어 목록과 선별 결과를 나란히 출력",
+      "status": "통과",
+      "verification": "과거 실측 + 현재 회귀 테스트",
+      "evidence": "data/verification/live-document-checks.json; 자동테스트.log → test_query_always_includes_selected_song, test_pipeline_cache_rechunk_and_cross_song_isolation",
+      "note": "대표 Brown Sugar 질문의 검색어 3개, 후보 7개 중 선별 3개·제외 4개 기록이 존재. 이번에는 외부 LLM으로 검색어를 새로 생성하지 않고 저장된 실제 결과와 현재 파이프라인 테스트를 대조함."
+    },
+    {
+      "row": 12,
+      "number": 4,
+      "requirement": "F2004 · NF2002",
+      "criterion": "같은 질문을 다시 물었을 때 수집이 다시 일어나지 않는다",
+      "method": "같은 질문을 두 번 실행해 수집 로그와 처리 시간 비교",
+      "status": "통과",
+      "verification": "과거 실측 + 현재 회귀 테스트",
+      "evidence": "data/verification/live-document-checks.json → cache_reused; 자동테스트.log → test_pipeline_cache_rechunk_and_cross_song_isolation",
+      "note": "실제 기록에서 수집 캐시 재사용을 확인. 현재 테스트에서는 같은 질문 두 번에 검색·다운로드가 각각 한 번만 발생하고 동일 청크 ID를 재사용함. 실서비스의 첫/두 번째 전체 시간 비교는 20번에서 별도 미확인 처리."
+    },
+    {
+      "row": 13,
+      "number": 5,
+      "requirement": "F2005",
+      "criterion": "청크 크기 또는 중복 길이를 설정에서 바꿔 색인하면 청크 수가 달라진다",
+      "method": "설정값을 바꿔 재색인하고 청크 수 비교",
+      "status": "통과",
+      "verification": "이번 실행",
+      "evidence": "현재프로젝트_평가증빙.json → rechunk_current_code",
+      "note": "현재 저장된 Brown Sugar 문서에 현재 chunks 함수를 적용. 1000/200 설정은 8청크, 500/100은 16청크. 과거 문서 구성의 12/25와 구분함. 현재 실행은 청킹 결과를 계산했으며 재색인 동작은 현재 회귀 테스트에서도 확인."
+    },
+    {
+      "row": 14,
+      "number": 6,
+      "requirement": "F2006",
+      "criterion": "검색할 근거 수(Top-k)를 설정에서 바꾸면 같은 질문의 근거 목록이 달라진다",
+      "method": "Top-k 값을 바꿔 같은 질문을 실행하고 근거 목록 비교",
+      "status": "통과",
+      "verification": "이번 실행",
+      "evidence": "현재프로젝트_평가증빙.json → top_k_current_code",
+      "note": "실제 현재 Chroma와 기존 질문 임베딩을 사용해 같은 질문을 Top-k 2/5로 조회. 메타데이터 포함 2개/5개 근거를 반환하고 목록이 달라짐. 외부 임베딩 재호출 없음."
+    },
+    {
+      "row": 15,
+      "number": 7,
+      "requirement": "F2007",
+      "criterion": "LangGraph가 retrieve와 generate 두 노드로 구성되어 있다",
+      "method": "그래프 구조 출력 또는 코드 캡처",
+      "status": "통과",
+      "verification": "이번 실행 + 코드",
+      "evidence": "현재프로젝트_평가증빙.json → graph_nodes; music_domain/pipeline.py → build_graph",
+      "note": "실제 LangGraph 객체의 업무 노드는 retrieve·generate 두 개. START→retrieve→generate→END 구성 확인."
+    },
+    {
+      "row": 16,
+      "number": 8,
+      "requirement": "F2008",
+      "criterion": "답변 본문의 근거 번호와 화면의 근거 목록이 일치하고, 항목 메타데이터와 외부 문서가 구분되어 표시된다",
+      "method": "답변을 생성해 번호와 목록을 대조",
+      "status": "통과",
+      "verification": "과거 실측 + 현재 회귀 테스트",
+      "evidence": "현재프로젝트_평가증빙.json → historical_answer_citations; 자동테스트.log → test_only_cited_evidence_is_shown, test_invalid_evidence_claim_is_not_rendered; docs/screenshots/english-answer.png",
+      "note": "저장된 실제 답변의 인용 번호와 사용 출처 번호가 일치. 현재 코드가 허위 번호를 제거하고 실제 사용한 근거만 표시함. UI의 메타데이터·위키백과·Apple·차트 출처 라벨을 구분함."
+    },
+    {
+      "row": 17,
+      "number": 9,
+      "requirement": "F2007 · F2008",
+      "criterion": "문서에 없는 것을 물으면 추측하지 않고 확인되지 않는다고 답하며, 인용된 근거가 없으면 그 사실이 화면에 안내된다",
+      "method": "색인에 없는 내용을 질문해 답변과 안내 확인",
+      "status": "통과",
+      "verification": "과거 실측 + 현재 회귀 테스트",
+      "evidence": "현재프로젝트_평가증빙.json → historical_unknown; 자동테스트.log → test_unknown_answer_is_not_an_uncited_model_assertion",
+      "note": "녹음 당시 실내 온도 질문에 확인되지 않는다고 답한 실제 기록이 있고 sources는 빈 배열, 인용된 근거가 없다는 안내가 존재. 현재 렌더링 회귀 테스트도 통과. 모든 자연어 질문의 무추측을 보장한 평가는 아님."
+    },
+    {
+      "row": 18,
+      "number": 10,
+      "requirement": "F2009",
+      "criterion": "항목을 바꿨을 때 이전 대화가 섞이지 않는다",
+      "method": "항목 A에서 대화 후 항목 B로 바꿔 질문",
+      "status": "통과",
+      "verification": "이번 UI 테스트",
+      "evidence": "자동테스트.log → test_chat_history_is_separated_by_song",
+      "note": "곡 A 대화 후 곡 B로 전환하는 Streamlit AppTest 통과. session_state의 conversations를 song_id별로 분리."
+    },
+    {
+      "row": 19,
+      "number": 11,
+      "requirement": "F2011",
+      "criterion": "조건 기반 탐색 결과에 조건과 맞지 않는 항목이 섞이지 않는다",
+      "method": "조건을 입력해 결과 항목을 하나씩 대조",
+      "status": "통과",
+      "verification": "이번 실행 테스트 + 기존 실제 결과",
+      "evidence": "자동테스트.log → test_discovery_rejects_fabricated_ids_and_quotes, test_discovery 계열; data/verification/discovery-language-checks.json; docs/screenshots/discovery-partial-badu.png",
+      "note": "조건과 불일치한 가상 ID·근거 없는 인용을 제외하는 테스트 통과. 한글·영어·부분 이름 및 역할 조건을 구조화된 참여진과 대조. 분위기 등 비정형 조건의 전수 정답 검증까지 수행한 것은 아님."
+    },
+    {
+      "row": 20,
+      "number": 12,
+      "requirement": "F2010",
+      "criterion": "도메인 특화 기능의 결과에도 근거가 함께 제시된다",
+      "method": "특화 기능을 실행해 근거 표시 확인",
+      "status": "통과",
+      "verification": "과거 실측 + 현재 UI 테스트",
+      "evidence": "현재프로젝트_평가증빙.json → historical_collaboration; 자동테스트.log → test_period_statistics_and_english_sources, test_english_question_uses_english_spinner",
+      "note": "음악 도메인 특화 협업 가이드의 실제 Be Here 답변에 역할별 근거 1번이 표시됨. HOT 100 기능은 주간 출처와 통계를 함께 제시하는 회귀 테스트가 통과. 이번에 협업 가이드 LLM을 새로 호출하지 않음."
+    },
+    {
+      "row": 21,
+      "number": 13,
+      "requirement": "F2012",
+      "criterion": "처리 중 진행 상태가 표시되고, 색인이 없을 때와 API 키가 없을 때 각각 안내가 표시된다",
+      "method": "첫 질문 실행 중 화면 확인, 색인 삭제 후 실행, 키를 비우고 실행",
+      "status": "통과",
+      "verification": "이번 UI 테스트",
+      "evidence": "자동테스트.log → test_english_question_uses_english_spinner, test_missing_key_disables_chat_without_showing_exception, test_missing_index_disables_chat; docs/screenshots/english-thinking.png",
+      "note": "진행 중 생각중.../Thinking... 표시와 키·색인 누락 안내 테스트 통과. 키 누락은 모의 연결 오류로, 색인 없음은 대체 카운트로 재현했으며 실제 키·운영 색인을 삭제하지 않음."
+    },
+    {
+      "row": 22,
+      "number": 14,
+      "requirement": "F2012",
+      "criterion": "(해당 도메인만) 건강 · 금융처럼 판단이 위험한 도메인이면 전문가 조언을 대신하지 않는다는 안내가 표시된다",
+      "method": "답변 화면에서 면책 안내 확인",
+      "status": "해당없음",
+      "verification": "도메인 판정",
+      "evidence": "현재 음악 정보·참여진·차트 도메인",
+      "note": "건강·금융 등 고위험 판단을 제공하는 프로젝트가 아니므로 이 항목의 전문가 면책 안내는 적용하지 않음."
+    },
+    {
+      "row": 23,
+      "number": 15,
+      "requirement": "F2013",
+      "criterion": "화면이 HTML · CSS · JavaScript로 동작하고 질문 · 답변 · 근거가 모두 표시된다",
+      "method": "화면 실행 후 질문 · 답변 · 근거 표시 확인",
+      "status": "해당없음",
+      "verification": "현재 선택 기록",
+      "evidence": "docs/requirements-status.md; 제출산출물/03_검증결과.md",
+      "note": "F2013을 선택한 심화로 선언한 기록이 없음. 웹 화면과 직접 작성한 HTML/CSS/JavaScript 컴포넌트는 존재하지만, 현재 제출 기록의 미선택 상태를 따른다. Streamlit 사용 자체를 실패 사유로 판정하지 않음."
+    },
+    {
+      "row": 24,
+      "number": 16,
+      "requirement": "F2014",
+      "criterion": "같은 질문에 유사도 검색과 MMR 검색을 각각 적용했을 때 근거 목록이 어떻게 달라지는지 확인된다",
+      "method": "두 검색 방식의 근거 목록을 나란히 비교",
+      "status": "해당없음",
+      "verification": "현재 선택 기록 + 코드",
+      "evidence": "music_domain/pipeline.py → retrieve; docs/requirements-status.md",
+      "note": "MMR 검색 심화 미선택. 현재는 유사도 조회와 동일 본문 중복 제거를 사용하며 MMR 비교 자료는 없음. 중복 제거를 MMR로 인정하지 않음."
+    },
+    {
+      "row": 25,
+      "number": 17,
+      "requirement": "F2015",
+      "criterion": "대표 질문 5개 이상(근거 없이 답하면 틀리기 쉬운 질문)을 RAG 없이 / 근거를 붙여 각각 답하게 해, 사실 정확성 · 근거 제시 여부 · 모르는 것을 모른다고 답하는지를 비교해 기록했다",
+      "method": "비교 기록 확인",
+      "status": "해당없음",
+      "verification": "현재 선택 기록",
+      "evidence": "제출산출물/03_검증결과.md → 4.6 RAG 전후 비교",
+      "note": "F2015 미선택. 동일 질문 5개 이상의 비RAG/RAG 쌍 비교는 미수행. 향후 F2015를 선택하면 현재 상태로는 통과가 아님."
+    },
+    {
+      "row": 26,
+      "number": 18,
+      "requirement": "F2015",
+      "criterion": "비교 결과를 문서로 작성해 제출물에 포함했다",
+      "method": "제출물 폴더 확인",
+      "status": "해당없음",
+      "verification": "현재 선택 기록",
+      "evidence": "제출산출물/03_검증결과.md",
+      "note": "F2015 미선택에 따라 해당없음. 검증 문서에 미수행 사실은 기록되어 있으나 실제 5개 질문 비교 결과 보고서를 제출했다는 뜻은 아님."
+    },
+    {
+      "row": 27,
+      "number": 19,
+      "requirement": "F2016",
+      "criterion": "근거 목록에 출처의 종류가 구분되어 표시된다",
+      "method": "근거 목록 화면 확인",
+      "status": "해당없음",
+      "verification": "현재 선택 기록 + 코드",
+      "evidence": "app.py → SOURCE_LABELS; 제출산출물/03_검증결과.md → 심화",
+      "note": "출처 종류 표시 자체는 구현되어 8번에서 확인했음. 다만 현재 제출 문서에서 F2016을 선택·비교 완료한 심화로 선언하지 않아 심화 항목은 미선택으로 분류. 실제 선택 여부를 바꾸려면 제출 문서도 일치시켜야 함."
+    },
+    {
+      "row": 28,
+      "number": 20,
+      "requirement": "NF2001",
+      "criterion": "대표 질문의 전체 처리 시간이 사용에 지장이 없다",
+      "method": "첫 질문과 두 번째 질문의 처리 시간을 나눠 측정",
+      "status": "미확인",
+      "verification": "필요한 실측 부족",
+      "evidence": "현재프로젝트_평가증빙.json → historical_unknown, historical_collaboration; docs/validation.md",
+      "note": "과거 대표 응답 2.3초·3.15초 등은 있으나, 같은 대표 질문의 신규 수집 포함 첫 실행과 캐시가 있는 두 번째 전체 처리 시간을 나란히 측정한 최신 증빙은 확인하지 못함. 이번 오프라인 테스트 실행 시간을 실서비스 응답 시간으로 대체하지 않음."
+    },
+    {
+      "row": 29,
+      "number": 21,
+      "requirement": "NF2003 · NF2004",
+      "criterion": "소스코드와 제출물에 API 키가 남아 있지 않고, 화면에 API 키 · 프롬프트 전문 · 오류 추적 정보가 노출되지 않는다",
+      "method": "저장소 전체에서 키 문자열 검색(.env 제외 여부 확인), 오류 상황을 일부러 만들어 화면 확인",
+      "status": "통과",
+      "verification": "이번 키 문자열 검사 + UI 테스트",
+      "evidence": "현재프로젝트_평가증빙.json → secret_scan; 자동테스트.log → test_missing_key_disables_chat_without_showing_exception; .gitignore",
+      "note": "현재 소스·문서·제출 ZIP의 270개 파일/구성원을 실제 설정 키 문자열과 대조해 유출 0건. .env가 Git 제외됨. 사용자용 예외 안내와 프롬프트 비표시 확인. 실행 캐시·가상환경·Git 과거 이력까지 감사한 것은 아님."
+    },
+    {
+      "row": 30,
+      "number": 22,
+      "requirement": "NF2005",
+      "criterion": "수집 · 색인 · 검색 · 생성 · UI가 모듈로 분리되어 있다",
+      "method": "파일 구성 확인",
+      "status": "통과",
+      "verification": "코드 구성",
+      "evidence": "music_domain/genius.py, music_catalog.py, domain.py, documents.py, store.py, pipeline.py, service.py, catalog_ui.py, home_ui.py",
+      "note": "수집·정규화·문서 처리·색인/저장·검색/생성·서비스·UI가 모듈로 분리되어 있음."
+    },
+    {
+      "row": 31,
+      "number": 23,
+      "requirement": "NF2006",
+      "criterion": "외부 호출의 재시도 · 호출 간격과 출처가 요구하는 식별 정보(예: 위키백과 User-Agent 연락처)를 지켰다",
+      "method": "호출 코드의 재시도 · 간격 · 헤더 확인",
+      "status": "실패",
+      "verification": "이번 장애 모의 실행 + 코드",
+      "evidence": "현재프로젝트_평가증빙.json → apple_retry_audit; music_domain/music_catalog.py → AppleCatalog.get; music_domain/genius.py; music_domain/documents.py",
+      "note": "Genius·위키백과에는 재시도·간격이 있고 GMS SDK도 제한 재시도를 설정함. 그러나 Apple 보조 수집은 URL 오류 모의 실행에서 요청 1회, 실패 후 재시도 0회였음. 일부 미디어 다운로드도 제한 재시도가 없음. 전체 외부 수집 경로 기준으로 재시도 조건을 일관되게 충족하지 못함. Apple의 3.1초 간격, 위키 연락처 헤더 구현은 별도로 확인."
+    },
+    {
+      "row": 32,
+      "number": 24,
+      "requirement": "NF2007",
+      "criterion": "사용한 데이터와 문서의 출처 · 이용 조건을 기록했다",
+      "method": "README 확인",
+      "status": "통과",
+      "verification": "문서 확인",
+      "evidence": "README.md → 데이터 출처와 이용 조건; docs/sources.md; neo_soul_core.json",
+      "note": "Genius·Apple·위키백과·비공식 HOT 100 자료의 출처와 이용 조건/제약을 기록함. 최종 재배포 권한 검토 미완료도 명시되어 있음. 이 판정은 기록 여부에 대한 것이며 모든 자료의 공개 재배포 허가를 받았다는 뜻은 아님."
+    },
+    {
+      "row": 33,
+      "number": 25,
+      "requirement": "필수",
+      "criterion": "필수 기능 F2001 ~ F2012가 모두 동작하고, 선택한 심화 기능은 필수 기능의 결과와 비교되어 있다",
+      "method": "위 항목의 결과 종합, 비교 기록 확인",
+      "status": "통과",
+      "verification": "위 필수 기능 결과 종합",
+      "evidence": "본 보고서 1~13번; 자동테스트결과.json",
+      "note": "필수 F2001~F2012는 대표 시나리오 및 현재 회귀 검증 범위에서 통과. F2013~F2016은 현재 제출 기록상 정식 미선택이므로 선택 심화 비교는 해당없음. NF2006 실패와 제출물 미완료가 있으므로 최종 제출 완료 판정은 아님."
+    },
+    {
+      "row": 34,
+      "number": 26,
+      "requirement": "필수",
+      "criterion": "증명을 위한 스크린샷 항목을 모두 첨부했다",
+      "method": "증빙 칸과 첨부 파일 대조",
+      "status": "미확인",
+      "verification": "증빙 대조 미완성",
+      "evidence": "docs/screenshots/; 제출산출물/03_검증결과.md; 원본 체크리스트 H열",
+      "note": "실행 화면 캡처는 다수 존재하고 UI 결과를 확인할 수 있음. 그러나 공식 양식 항목별로 제출할 필수 캡처 목록·현재 버전 여부·누락이 없음을 확정하는 대조가 완성되지 않았음. 단순히 원본 양식이 비어 있다는 이유로 기능 실패로 판정하지 않고 증빙 완결성은 미확인 처리."
+    },
+    {
+      "row": 35,
+      "number": 27,
+      "requirement": "필수",
+      "criterion": "요구사항 정의서 · RAG 파이프라인 설계문서 · 소스코드 · README.md · 검증 결과(요구사항 대조표, 테스트 결과표, 셀프 · 상호 체크리스트)를 모두 포함했다",
+      "method": "제출물 폴더 확인",
+      "status": "실패",
+      "verification": "제출물 실제 확인",
+      "evidence": "제출산출물/04_구현소스코드.zip; 제출산출물/03_검증결과.md; 제출산출물/증빙/현재상태.json",
+      "note": "정의서·설계서·코드 ZIP·README·검증 문서는 있으나 현재 기능을 반영한 최신 묶음이 아님. ZIP에 music_catalog.py·covers.py·artist_portraits.py가 없고 검증 문서는 484건/98개 테스트 시점 내용이 남아 있음. 공식 양식의 실제 셀프·교육생 상호 점검 완료 기록도 없음. 이 AI 평가 보고서는 사람의 상호 점검을 대신하지 않음."
+    }
+  ]
+}

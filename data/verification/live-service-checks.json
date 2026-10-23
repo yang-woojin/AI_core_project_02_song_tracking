@@ -1,0 +1,87 @@
+{
+  "unknown": {
+    "song_id": "genius:32841",
+    "question": "이 곡 녹음 당일 스튜디오의 정확한 실내 온도는 몇 도였어?",
+    "history": [],
+    "evidence": [
+      {
+        "id": "genius:32841",
+        "text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed.",
+        "source_url": "https://genius.com/Dangelo-brown-sugar-lyrics",
+        "song_id": "genius:32841",
+        "title": "Brown Sugar",
+        "featured_artists_json": "[]",
+        "primary_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+        "source_type": "genius_metadata",
+        "number": 1
+      }
+    ],
+    "answer": "제공된 문서에서 확인되지 않습니다.",
+    "sources": [],
+    "notice": "답변에 인용된 근거가 없습니다.",
+    "elapsed_seconds": 3.15,
+    "warnings": [],
+    "collection": null
+  },
+  "collaboration": {
+    "song_id": "genius:997205",
+    "question": "이 곡의 협업 가이드를 작성해줘. 주 아티스트와 피처링 참여자, 작사·작곡 참여자, 프로듀서를 구분하고 D’Angelo의 참여 역할을 설명해줘. 등록되지 않은 역할이나 제작 의도는 추측하지 말고 각 설명에 근거를 표시해줘.",
+    "history": [],
+    "evidence": [
+      {
+        "id": "genius:997205",
+        "text": "곡명: Be Here\n주 아티스트: Raphael Saadiq\n피처링 참여자: D’Angelo\n앨범: Instant Vintage\n발매일: 2002-06-11\n작사·작곡 참여자: Raphael Saadiq, D’Angelo, Bobby Ozuna, Glenn Standridge\n프로듀서: Raphael Saadiq\n곡 설명: Teaming up with the elusive godfather of neo-soul D'Angelo, the two artists float across a hydraulic bassline to let their respective ladies know that they’re more than just good love and money on “Be Here.”\n\n“Be Here” peaked at #61 on the Hot R&B/Hip-Hop Songs chart and #99 on the Hot 100 chart",
+        "source_url": "https://genius.com/Raphael-saadiq-be-here-lyrics",
+        "featured_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+        "primary_artists_json": "[{\"id\": 2464, \"name\": \"Raphael Saadiq\"}]",
+        "song_id": "genius:997205",
+        "title": "Be Here",
+        "source_type": "genius_metadata",
+        "number": 1
+      }
+    ],
+    "answer": "이 곡의 주 아티스트는 Raphael Saadiq이다. [근거 1]\n\n피처링 참여자는 D’Angelo이다. [근거 1]\n\n작사·작곡에는 Raphael Saadiq, D’Angelo, Bobby Ozuna, Glenn Standridge가 참여했다. [근거 1]\n\n프로듀서는 Raphael Saadiq이다. [근거 1]\n\nD’Angelo는 피처링 참여자이자 작사·작곡에 참여했다. [근거 1]",
+    "sources": [
+      {
+        "id": "genius:997205",
+        "text": "곡명: Be Here\n주 아티스트: Raphael Saadiq\n피처링 참여자: D’Angelo\n앨범: Instant Vintage\n발매일: 2002-06-11\n작사·작곡 참여자: Raphael Saadiq, D’Angelo, Bobby Ozuna, Glenn Standridge\n프로듀서: Raphael Saadiq\n곡 설명: Teaming up with the elusive godfather of neo-soul D'Angelo, the two artists float across a hydraulic bassline to let their respective ladies know that they’re more than just good love and money on “Be Here.”\n\n“Be Here” peaked at #61 on the Hot R&B/Hip-Hop Songs chart and #99 on the Hot 100 chart",
+        "source_url": "https://genius.com/Raphael-saadiq-be-here-lyrics",
+        "featured_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+        "primary_artists_json": "[{\"id\": 2464, \"name\": \"Raphael Saadiq\"}]",
+        "song_id": "genius:997205",
+        "title": "Be Here",
+        "source_type": "genius_metadata",
+        "number": 1
+      }
+    ],
+    "notice": "",
+    "elapsed_seconds": 2.3,
+    "warnings": [],
+    "collection": null
+  },
+  "featuring": {
+    "condition": "Method Man이 피처링으로 참여한 곡",
+    "matches": [
+      {
+        "song_id": "genius:6580812",
+        "title": "Left and Right [Live]",
+        "reason": "곡의 피처링 참여자에 Method Man이 명확히 포함되어 있음",
+        "quotes": [
+          "피처링 참여자: Method Man, Redman"
+        ]
+      },
+      {
+        "song_id": "genius:32491",
+        "title": "Left & Right",
+        "reason": "곡의 피처링 참여자에 Method Man이 명확히 포함되어 있음",
+        "quotes": [
+          "피처링 참여자: Method Man, Redman"
+        ]
+      }
+    ]
+  },
+  "no_match": {
+    "condition": "2035년에 발매된 곡",
+    "matches": []
+  }
+}

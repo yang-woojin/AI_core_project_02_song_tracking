@@ -1,0 +1,538 @@
+{
+  "checked_at": "2026-10-23T16:37:08.179411+09:00",
+  "secret_values_checked": 2,
+  "secret_matches": 0,
+  "excluded_paths_present": false,
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 197,
+      "sha256": "925189d99a553d7de2adc2ebb4fb3723a0c6e3edde7781dd1e758b5e370421a3"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 300,
+      "sha256": "6de15ee65a3d055e0fdefded43c0355543241b421e1141b4d49fd5fefc127459"
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 274,
+      "sha256": "56407e39a1f18131884dd383b7689ea8b88133ff1edc4ff5734ecf57a04f7b96"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1218,
+      "sha256": "ccf49ea51472fe8b161507210829a874f02c8f496515c03b08502d063e7b7aa2"
+    },
+    {
+      "path": "app.py",
+      "bytes": 12303,
+      "sha256": "9c284983ab3334b2d904cf088f3d06f5ea611ea482857f348230603fa9d0942d"
+    },
+    {
+      "path": "artist_aliases.json",
+      "bytes": 408,
+      "sha256": "05bff87bc61581a260e4840ff71ea5bc5f24b0f96c00f2e5d9f938f88f013648"
+    },
+    {
+      "path": "chart_aliases.json",
+      "bytes": 167,
+      "sha256": "f7b1fb0829f4d5cd0dcbd202bc07c136b8b2881d8810df44e0167a24e911377d"
+    },
+    {
+      "path": "config.json",
+      "bytes": 706,
+      "sha256": "148d1c25d2b7bb2afaa6d2e483c6e83b1c4155eb2e5b292db1560e1117b05746"
+    },
+    {
+      "path": "docs/screenshots/artist-wikipedia-dialog.png",
+      "bytes": 70585,
+      "sha256": "54c83680e4d0f31b3d10dddbe528153cef13ef1d48b0c7e5c30b70acdab28904"
+    },
+    {
+      "path": "docs/screenshots/discovery-partial-badu.png",
+      "bytes": 59590,
+      "sha256": "16fa33aa0341ea3f79de7ed5c73f6a157a2375b708e2b9bca449480e4c00464a"
+    },
+    {
+      "path": "docs/screenshots/english-answer.png",
+      "bytes": 23608,
+      "sha256": "a4f1e38fc1a09b6b942c28984df44368bb15186d4073c4ee01fc225113a83244"
+    },
+    {
+      "path": "docs/screenshots/home-all-artist-suggestions.png",
+      "bytes": 38827,
+      "sha256": "95825f9d995e6f7828fafbe1ff5c854700b0c636225b3d9755fde3991fa86a92"
+    },
+    {
+      "path": "docs/screenshots/hot100-period-data.png",
+      "bytes": 24912,
+      "sha256": "6f08a92a179d86138f4e5e9597f580e3dc8a8e93c36f48957b994b13e423a79a"
+    },
+    {
+      "path": "docs/screenshots/invalid-input-ko-en.png",
+      "bytes": 17937,
+      "sha256": "232d36ef2e422580d9bea34bcfd94b2d53bd67f6a72773280c48f8a4e76b4a6c"
+    },
+    {
+      "path": "docs/screenshots/neo-soul-explore-background.png",
+      "bytes": 67009,
+      "sha256": "6d6b347cccd1d54f1c5cf8588575868a5a8b0d28479df78d1cf4a725d7bfd255"
+    },
+    {
+      "path": "docs/screenshots/neo-soul-song-detail.png",
+      "bytes": 87615,
+      "sha256": "c6ee47a82f0d5a41f2a6c0f43b33143f7cca99a39d958df9e441661072eadbdd"
+    },
+    {
+      "path": "music_domain/__init__.py",
+      "bytes": 62,
+      "sha256": "451fe73fc0c863d8198e178360d470199a027b5735cc0d0fdcaed5fd910d1636"
+    },
+    {
+      "path": "music_domain/__main__.py",
+      "bytes": 12192,
+      "sha256": "9e2c91b206b45ddca20f581e4de1b2e2346fd03408649dea9d3470ef7c200889"
+    },
+    {
+      "path": "music_domain/albums.py",
+      "bytes": 1976,
+      "sha256": "e230fc716438e4abdc5005b01085b1ce3c3af9a124156aa5fee69dc6d6683217"
+    },
+    {
+      "path": "music_domain/artist_directory.py",
+      "bytes": 11714,
+      "sha256": "671dfd2ffcca7c2f724e11dc056d98623697360e74d22835875e438724f4aa40"
+    },
+    {
+      "path": "music_domain/artist_portraits.py",
+      "bytes": 1853,
+      "sha256": "cd79d6dbc93e67c66a82191617243787b553c8b092ea07fd23928081edfffe7e"
+    },
+    {
+      "path": "music_domain/artist_search.py",
+      "bytes": 1605,
+      "sha256": "a874ba6a0cca30d41a211f46a01a0bc3f4995328f9d116c9571b030128837a57"
+    },
+    {
+      "path": "music_domain/artist_wikipedia.py",
+      "bytes": 3583,
+      "sha256": "f51072ca8c433d89e02af1eea9f0e622613697d408a401730e27b7f3295457f5"
+    },
+    {
+      "path": "music_domain/artist_wikipedia_ui.py",
+      "bytes": 2098,
+      "sha256": "d09814d2933274996f4f94738a9c8552af7c02e1017a61db09dbbc51596b90e4"
+    },
+    {
+      "path": "music_domain/assets/artist_search.css",
+      "bytes": 1471,
+      "sha256": "fadcc431ad2fc3df8d600bfbab4ebba47b19053e7becbc8d50ea73b8a1624fc0"
+    },
+    {
+      "path": "music_domain/assets/artist_search.js",
+      "bytes": 4523,
+      "sha256": "5e8bfc538ebb650f4191693d0a61677f0e0a8dbc9b56fa3606dbbb37e3dbfa59"
+    },
+    {
+      "path": "music_domain/assets/default-album-cover.svg",
+      "bytes": 1582,
+      "sha256": "650d26e4a2a8a742f2a9f41102dd3dfefc3dd042b8f646c2739f23591d92e72b"
+    },
+    {
+      "path": "music_domain/assets/home.css",
+      "bytes": 4750,
+      "sha256": "7e30ab2d479cb95053f3e36d81519a1e2e41e9f5823951b0160b433ad07b8892"
+    },
+    {
+      "path": "music_domain/assets/neo-soul-background.svg",
+      "bytes": 1987,
+      "sha256": "230675e742e90800d7f2fb867bad17a999f578a76c045d201b03999398c9b1ad"
+    },
+    {
+      "path": "music_domain/catalog.py",
+      "bytes": 10042,
+      "sha256": "7ceea6445646607281764904bcfbd1b9ca5796a538ce9d1ab0d5c41081ce86d2"
+    },
+    {
+      "path": "music_domain/catalog_ui.py",
+      "bytes": 10374,
+      "sha256": "ec12361f8e17f0104391c2930ed2fdb061fcf4062dbf658148096eff9739cf1c"
+    },
+    {
+      "path": "music_domain/chart_catalog.py",
+      "bytes": 4173,
+      "sha256": "e062aa94bc644aaf36364437eab123927e45f788d65474e72cdcfcf440524424"
+    },
+    {
+      "path": "music_domain/charts.py",
+      "bytes": 27613,
+      "sha256": "fa0ee78817fbbf79872d89d5d1d4f00351b1bece30bd58ed1740c451f4b4d656"
+    },
+    {
+      "path": "music_domain/charts_ui.py",
+      "bytes": 13245,
+      "sha256": "61c3b0e4585fd3f9166ab2352bc01629f267b236b7fd151698fa36fa509d13b3"
+    },
+    {
+      "path": "music_domain/covers.py",
+      "bytes": 3269,
+      "sha256": "b38baa3e1f93b639204feed204306050bb0cf2ccec0e88d617b987993d7a675b"
+    },
+    {
+      "path": "music_domain/curation.py",
+      "bytes": 2053,
+      "sha256": "4ef70d042edaf397478043313a392c4a71196cbf0cc09ef8aca0f6b598079567"
+    },
+    {
+      "path": "music_domain/discovery.py",
+      "bytes": 6259,
+      "sha256": "98677a6f2e663e29a3787631d3de4d338c286230899f3d059e7faa943152c054"
+    },
+    {
+      "path": "music_domain/documents.py",
+      "bytes": 11008,
+      "sha256": "b8ef0a8769aab6acf0f2081e6253ff0794af5d64e22668f63a039b45d9614cb4"
+    },
+    {
+      "path": "music_domain/domain.py",
+      "bytes": 5206,
+      "sha256": "d4a6c6da203421d5be29b894d294e57e9e57a6eff6c0fc6f4bd6bfc2c4504759"
+    },
+    {
+      "path": "music_domain/genius.py",
+      "bytes": 3653,
+      "sha256": "a387ea400f57c4fafdcfcd779712edb682bee4cf596de1bce47601ded09b50b3"
+    },
+    {
+      "path": "music_domain/home_ui.py",
+      "bytes": 7360,
+      "sha256": "44345aeabc7eefc54922f1b46a8a775b715aa65e28910f2f97d4e1271337b496"
+    },
+    {
+      "path": "music_domain/llm.py",
+      "bytes": 3910,
+      "sha256": "109371c5257159630cf21efd1a3ca472eb05fecac9f0a6c1a3d0b2f3ea85f45b"
+    },
+    {
+      "path": "music_domain/localization.py",
+      "bytes": 4016,
+      "sha256": "ee301eb74c65f64c1fa38384709203c62ec3d1586336e24d9878e0283fcca379"
+    },
+    {
+      "path": "music_domain/music_catalog.py",
+      "bytes": 9550,
+      "sha256": "7d1f2152ce11e9f6e4868723b21e5502877a1098a7d32dcf1d13413ee17907ea"
+    },
+    {
+      "path": "music_domain/pipeline.py",
+      "bytes": 8500,
+      "sha256": "4c92f807f910c4d2b0a0c6044459084af5014d73dde3fd2ee18bda7797a3fb0b"
+    },
+    {
+      "path": "music_domain/presentation.py",
+      "bytes": 5361,
+      "sha256": "fb4229c4efbd7758731502d596b655636fad07ccc4d9ad28bfbdb07a53a6c9c5"
+    },
+    {
+      "path": "music_domain/prompts.py",
+      "bytes": 4047,
+      "sha256": "87b68202be974bf9df49d479394c4a3e6a2f9a9b4a7d37a15c4ede8cdd0d909d"
+    },
+    {
+      "path": "music_domain/questions.py",
+      "bytes": 3141,
+      "sha256": "6215f3af291a9c1c404e4d001f2018c8a5f75ac1338cc3f158a8864aeaa7caa9"
+    },
+    {
+      "path": "music_domain/service.py",
+      "bytes": 5086,
+      "sha256": "bd1866061b84598381531a51c7942922c3ab849c5b3f781ea9e4d93124510472"
+    },
+    {
+      "path": "music_domain/settings.py",
+      "bytes": 1545,
+      "sha256": "32f5de9aa67d8f69ac2ea2878caaf8dd727dc6d144a6a594278c568c6ba74cea"
+    },
+    {
+      "path": "music_domain/song_links.py",
+      "bytes": 5172,
+      "sha256": "487d01c24b2f5ab1588440cf528cd3d835f6877db8ec5c05bc5bd054c22e9aaa"
+    },
+    {
+      "path": "music_domain/store.py",
+      "bytes": 3238,
+      "sha256": "a5215ad6c43aa2282c864982b9a97787c31a8e3f0116fa1653496cf891f8098a"
+    },
+    {
+      "path": "music_domain/video_resolver.py",
+      "bytes": 4945,
+      "sha256": "aec81bcf64ccebee58e6865633c8040724ba2c557b6493e2101e372ccbda4664"
+    },
+    {
+      "path": "neo_soul_artists.json",
+      "bytes": 753,
+      "sha256": "75795dd2a2bee1596e1bab6cf301afbc52cd06cd53f56134619a5aae8a39fa93"
+    },
+    {
+      "path": "neo_soul_core.json",
+      "bytes": 9711,
+      "sha256": "adc88e18a8eeb38c6a908b4ca5f708fd1e7f83e9a1c98e723ef89f8ad103697e"
+    },
+    {
+      "path": "neo_soul_directory.json",
+      "bytes": 143631,
+      "sha256": "57595d1cf63783b6f5c68ec9b9b53b9a3d157712eac4bcfa844643467405eb8e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14874,
+      "sha256": "065042df09171a562220ab9b0d743d6a46f21ee61d16443345e1664878536a06"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 388,
+      "sha256": "5c2bc34ae4901d5ca7e14e1749f6c75de75c6be2b2cf034393a6417bf1323e33"
+    },
+    {
+      "path": "scripts/build_song_media_links.py",
+      "bytes": 2736,
+      "sha256": "089abcc941cf0bb61ac6e762e431af4bf06ae6556973b51235b0c5356cabf4c3"
+    },
+    {
+      "path": "scripts/build_submission.py",
+      "bytes": 61881,
+      "sha256": "f20adcd69824ab45ab4466c2411a56437638f6e0479ba41c7d4414d30aa7bfba"
+    },
+    {
+      "path": "scripts/check_submission.py",
+      "bytes": 2624,
+      "sha256": "bf55e27b93e2fcdf23f501ee0617192e25d8be162d451ea863847ca13787ddf3"
+    },
+    {
+      "path": "scripts/enrich_song_albums.py",
+      "bytes": 5312,
+      "sha256": "c2d9fe4bc4436ad707c8d8a5fa85ee90ed577e38e5a965157bc5799bf1941d0f"
+    },
+    {
+      "path": "scripts/export_submission_word.py",
+      "bytes": 16359,
+      "sha256": "e30db97574118fc97634d6efe75c2886f7257883a37961f8e92b8fc50a5dd602"
+    },
+    {
+      "path": "scripts/export_word_preview.ps1",
+      "bytes": 1365,
+      "sha256": "0c0eb230f8e816eb09b6212e0a44e68441d2d48f8b3d532cba7a1c4ac4adbcce"
+    },
+    {
+      "path": "scripts/prepare_artist_portraits.py",
+      "bytes": 2953,
+      "sha256": "0f0c221fcdcd25823a10ef31861619dbbfa0b5339c3c067e710fd756816fc2ce"
+    },
+    {
+      "path": "scripts/refresh_submission.py",
+      "bytes": 16641,
+      "sha256": "a80f2242884a293cf6bc1a3b6bd041d80791fad8de06eb5a99e199221786006c"
+    },
+    {
+      "path": "scripts/render_submission_word_qa.py",
+      "bytes": 1963,
+      "sha256": "1d805f4df286f8679057f51a373f3aad402917528a6dc02dbd528ffceff03b4c"
+    },
+    {
+      "path": "scripts/resolve_chordu_links.py",
+      "bytes": 4184,
+      "sha256": "04b909de20e8749d048b4444d20ca0f142618f1c309f5d58ddfe3e99e4939af5"
+    },
+    {
+      "path": "scripts/resolve_song_videos.py",
+      "bytes": 3399,
+      "sha256": "46417a4480295db6d22ccb8598f2f58d3c7cdd10ebf3cd95ab024e7ae47490f3"
+    },
+    {
+      "path": "scripts/resolve_theorytab_links.py",
+      "bytes": 5166,
+      "sha256": "c123683c9c6bed4795df73f41f47a5932778583583ce0e3afdf3a72891ef05e8"
+    },
+    {
+      "path": "scripts/supplement_artist_catalogs.py",
+      "bytes": 1495,
+      "sha256": "5052028fc88619fb9086b6c18127dab6d7330eb3fe5b63fe5ced7d5e42280560"
+    },
+    {
+      "path": "scripts/verify_album_covers.py",
+      "bytes": 7964,
+      "sha256": "ab8b50594769336f9e7f38ee0178f71d03987e1762d30c136184e9b5f12bd942"
+    },
+    {
+      "path": "scripts/verify_genius_artists.py",
+      "bytes": 5160,
+      "sha256": "f2799aa1fcba90ff6476bf7af73c718314e96feaae7c410adbbe6ea8ed7b8d7a"
+    },
+    {
+      "path": "tests/test_albums.py",
+      "bytes": 2507,
+      "sha256": "10f86a21833b269038e6343269217330b97658f5799ea28ddd0e141940a25585"
+    },
+    {
+      "path": "tests/test_answers.py",
+      "bytes": 5557,
+      "sha256": "3901f97aadb385447a4fff08943a80715fe24a240f93e52a0277ae05d53d9f30"
+    },
+    {
+      "path": "tests/test_app.py",
+      "bytes": 13427,
+      "sha256": "b14050d0bef43d1f6390929b3a3ffc21edc189a3351e779e67c966e1b9a08f94"
+    },
+    {
+      "path": "tests/test_artist_directory.py",
+      "bytes": 9672,
+      "sha256": "4f7bdd79108e244dbd43a64e6a779e2d63680f0ad584d940faadb59c46e78ecc"
+    },
+    {
+      "path": "tests/test_artist_search.mjs",
+      "bytes": 2078,
+      "sha256": "ba1f1aace39eaf9d1ef45d2c9177e2d531fddc17ef9774f1754941ae4c4c3b5f"
+    },
+    {
+      "path": "tests/test_artist_wikipedia.py",
+      "bytes": 3933,
+      "sha256": "d6476db379a8acce3b2d672cdfaefdf7d1ed7f6b89b9627a1f8c1fbaa1c7c323"
+    },
+    {
+      "path": "tests/test_catalog.py",
+      "bytes": 7503,
+      "sha256": "fa14e19869eb731409c55f1b89b6df65c0ede5f06ca4580c4f74322e9d067c92"
+    },
+    {
+      "path": "tests/test_chart_catalog.py",
+      "bytes": 7573,
+      "sha256": "fd4b50d2a319dbc22a03c006873ac9dbaeedc2dd34e1d4b3bd3a3ac0cdd5feb5"
+    },
+    {
+      "path": "tests/test_chart_week_visibility.py",
+      "bytes": 2163,
+      "sha256": "3a166a14c1db6971b803d9efd9ecc95ee59a63479bd4aa1abb49b9cee518e7d7"
+    },
+    {
+      "path": "tests/test_charts.py",
+      "bytes": 5741,
+      "sha256": "91e97ee18130676222b171fcb58cac5ef902af6dc3552cea82b02ca4e722f146"
+    },
+    {
+      "path": "tests/test_covers.py",
+      "bytes": 2582,
+      "sha256": "3c24199eefa433aefa6f1b5b04e8c81f27e19efb52b7ee61ab47189a9aff6728"
+    },
+    {
+      "path": "tests/test_curation.py",
+      "bytes": 3105,
+      "sha256": "d931f1371192a64dd0d1cbbb15ecec2aef646bb31cf0d78c8e27ee429d004aa2"
+    },
+    {
+      "path": "tests/test_discovery.py",
+      "bytes": 4445,
+      "sha256": "e3f5b599ddd8d04c58842bae8a468efeb561a02421c12590cf9d58fbf7fda81e"
+    },
+    {
+      "path": "tests/test_domain.py",
+      "bytes": 3533,
+      "sha256": "6a4383fab48bcf2c2d2f4b0061956956ff596e677afc7f9394d054d8eaadc5ee"
+    },
+    {
+      "path": "tests/test_localization.py",
+      "bytes": 2010,
+      "sha256": "a1699825a16ab85b7f19f425f95815df2aca250fe019f308139ebc2a72cfe38f"
+    },
+    {
+      "path": "tests/test_music_catalog.py",
+      "bytes": 5825,
+      "sha256": "430bc0024f9282ce1335e2a954e93e830965c07d090804e00a804b68c1c424ee"
+    },
+    {
+      "path": "tests/test_questions.py",
+      "bytes": 3735,
+      "sha256": "54986759f085524a5a59f7d2a053f9514159626857627e5aa520f1215a89c5dd"
+    },
+    {
+      "path": "tests/test_rag_preparation.py",
+      "bytes": 6247,
+      "sha256": "23c683c9954f4a0382e3f44826d5bfd8302564495eeaef3b5f8a982012cba792"
+    },
+    {
+      "path": "tests/test_song_links.py",
+      "bytes": 6763,
+      "sha256": "2f715b323c085789c050ab64910ffd56e8b4c772a8a57d16fb76cbdcade6f9bb"
+    },
+    {
+      "path": "제출산출물/00_산출물안내.md",
+      "bytes": 2397,
+      "sha256": "6b3ef198286c19be7fa24b00ed489b168dd43380f8c15d76c88478a92b61ca45"
+    },
+    {
+      "path": "제출산출물/01_요구사항정의서.md",
+      "bytes": 12617,
+      "sha256": "fd9c192d8fcc09e2eaa20ba2b92f9723298fc2e4e6a4a84b50b66c6aad17388b"
+    },
+    {
+      "path": "제출산출물/02_RAG파이프라인설계문서.md",
+      "bytes": 13622,
+      "sha256": "30ec0dce8881fe5d393eac4244ccc9e77c00a75e2e5923c96a30d674fb31d940"
+    },
+    {
+      "path": "제출산출물/03_검증결과.md",
+      "bytes": 15975,
+      "sha256": "15bcc6f7fa46037f331b109ebc57503aa8a83392cbc836ade29ca79395bc3c4d"
+    },
+    {
+      "path": "제출산출물/04_구현소스코드.md",
+      "bytes": 8202,
+      "sha256": "170a14c2e3b1250f10cc15aa4b8eb0572e4a6d9293d0bde2dc85f8a62538793d"
+    },
+    {
+      "path": "제출산출물/06_README.md",
+      "bytes": 14810,
+      "sha256": "ddd25d7e1ab6e0290e75121654dbd0ea6aa39dd21678a61303256e27ece546b5"
+    },
+    {
+      "path": "제출산출물/README.md",
+      "bytes": 14810,
+      "sha256": "ddd25d7e1ab6e0290e75121654dbd0ea6aa39dd21678a61303256e27ece546b5"
+    },
+    {
+      "path": "제출산출물/증빙/dependencies.log",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "제출산출물/증빙/javascript-tests.log",
+      "bytes": 524,
+      "sha256": "ed01373b67346df3bb63bdbbd08b3601ed1f75ef3010d1d31985f72638dc198a"
+    },
+    {
+      "path": "제출산출물/증빙/python-tests.log",
+      "bytes": 19099,
+      "sha256": "c521a690cb2575dedef85a18a2db02d894aaf7223bd10015bca50712c4dbfe65"
+    },
+    {
+      "path": "제출산출물/증빙/과거실행검증요약.json",
+      "bytes": 2998,
+      "sha256": "6529a9e809e415d68c23448cb7745b936cf171a575b599f20892e68df10d6a3c"
+    },
+    {
+      "path": "제출산출물/증빙/오늘기술검증.json",
+      "bytes": 2817,
+      "sha256": "fcd403e9ecce577273e2c52b07b1a0677f8ebc43f7e79fffef8fe2e389cc8ce2"
+    },
+    {
+      "path": "제출산출물/증빙/체크리스트보존확인.json",
+      "bytes": 425,
+      "sha256": "b49a2b4debaabd71915e2898b06758c9027287912861b7522b0028827662fd2a"
+    },
+    {
+      "path": "제출산출물/증빙/현재상태.json",
+      "bytes": 34412,
+      "sha256": "93f9b9e354fa0ea78eb2fcbf9fbdf85867fced17aa2392328d66c1770ac1e142"
+    }
+  ]
+}

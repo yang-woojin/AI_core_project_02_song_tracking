@@ -1,0 +1,94 @@
+{
+  "scope": "2026-10-21/22의 기존 실제 API 실행 기록 발췌. 오늘 새 LLM 실행이 아님.",
+  "song_id": "genius:32841",
+  "queries": [
+    "Brown Sugar D’Angelo",
+    "Brown Sugar D'Angelo 제작 배경",
+    "Brown Sugar D'Angelo 참여진"
+  ],
+  "selected_ids": [
+    "wikipedia:en:30821686",
+    "wikipedia:ko:2970410",
+    "wikipedia:ko:1445194"
+  ],
+  "rejected_ids": [
+    "wikipedia:en:1456833",
+    "wikipedia:en:168308",
+    "wikipedia:ko:2969752",
+    "wikipedia:ko:3128459"
+  ],
+  "document_titles": [
+    "Brown Sugar by D'Angelo",
+    "Brown Sugar (D'Angelo song)",
+    "Brown Sugar (음반)",
+    "디안젤로"
+  ],
+  "cache_reused": true,
+  "reindex_ids_match": true,
+  "chunks_default": 12,
+  "chunks_500_100": 25,
+  "top_k_2": [
+    {
+      "number": 1,
+      "source_type": "genius_metadata",
+      "title": "Brown Sugar"
+    },
+    {
+      "number": 2,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    }
+  ],
+  "top_k_5": [
+    {
+      "number": 1,
+      "source_type": "genius_metadata",
+      "title": "Brown Sugar"
+    },
+    {
+      "number": 2,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    },
+    {
+      "number": 3,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (음반)"
+    },
+    {
+      "number": 4,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    },
+    {
+      "number": 5,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    }
+  ],
+  "unknown": {
+    "song_id": "genius:32841",
+    "question": "이 곡 녹음 당일 스튜디오의 정확한 실내 온도는 몇 도였어?",
+    "answer": "제공된 문서에서 확인되지 않습니다.",
+    "elapsed_seconds": 3.15,
+    "notice": "답변에 인용된 근거가 없습니다."
+  },
+  "collaboration": {
+    "song_id": "genius:997205",
+    "question": "이 곡의 협업 가이드를 작성해줘. 주 아티스트와 피처링 참여자, 작사·작곡 참여자, 프로듀서를 구분하고 D’Angelo의 참여 역할을 설명해줘. 등록되지 않은 역할이나 제작 의도는 추측하지 말고 각 설명에 근거를 표시해줘.",
+    "answer": "이 곡의 주 아티스트는 Raphael Saadiq이다. [근거 1]\n\n피처링 참여자는 D’Angelo이다. [근거 1]\n\n작사·작곡에는 Raphael Saadiq, D’Angelo, Bobby Ozuna, Glenn Standridge가 참여했다. [근거 1]\n\n프로듀서는 Raphael Saadiq이다. [근거 1]\n\nD’Angelo는 피처링 참여자이자 작사·작곡에 참여했다. [근거 1]",
+    "elapsed_seconds": 2.3,
+    "notice": ""
+  },
+  "featuring": {
+    "condition": "Method Man이 피처링으로 참여한 곡",
+    "matching_song_ids": [
+      "genius:6580812",
+      "genius:32491"
+    ]
+  },
+  "no_match": {
+    "condition": "2035년에 발매된 곡",
+    "matching_song_ids": []
+  }
+}

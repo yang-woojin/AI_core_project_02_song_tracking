@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-10-23",
+  "new_gms_calls": 0,
+  "collections": {
+    "song_meta": 1047,
+    "music_docs": 218
+  },
+  "reindex_twice": {
+    "method": "현재 실제 문서·실제 저장 벡터로 임시 DB에서 index_metadata 두 번 실행; 외부 임베딩 재호출 없음",
+    "first": {
+      "collection": "song_meta",
+      "input_count": 1047,
+      "matched_count": 1047,
+      "collection_count": 1047,
+      "input_fingerprint": "01bdc8c25c1b2a60b456637829bdf68741f61fafe6beb16e30c73999c22ba719",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "second": {
+      "collection": "song_meta",
+      "input_count": 1047,
+      "matched_count": 1047,
+      "collection_count": 1047,
+      "input_fingerprint": "01bdc8c25c1b2a60b456637829bdf68741f61fafe6beb16e30c73999c22ba719",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "passed": true
+  },
+  "rechunk_current_code": {
+    "song_id": "genius:32841",
+    "default_1000_200": 8,
+    "changed_500_100": 16,
+    "passed": true
+  },
+  "top_k_current_code": {
+    "2": [
+      {
+        "id": "genius:32841",
+        "number": 1,
+        "source_type": "genius_metadata",
+        "title": "Brown Sugar"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:6",
+        "number": 2,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      }
+    ],
+    "5": [
+      {
+        "id": "genius:32841",
+        "number": 1,
+        "source_type": "genius_metadata",
+        "title": "Brown Sugar"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:6",
+        "number": 2,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:1",
+        "number": 3,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:0",
+        "number": 4,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:2",
+        "number": 5,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      }
+    ]
+  },
+  "graph_nodes": [
+    "generate",
+    "retrieve"
+  ],
+  "apple_retry_audit": {
+    "simulated_failure": true,
+    "request_attempts": 1,
+    "retries_after_failure": 0
+  },
+  "scope": "2026-10-23 기존 기술 점검 기록의 발췌. 이번 문서 갱신에서 재실행한 결과가 아님. 현재 데이터는 현재상태.json 참조."
+}

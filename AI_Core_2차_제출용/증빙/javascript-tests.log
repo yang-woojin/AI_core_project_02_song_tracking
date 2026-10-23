@@ -1,0 +1,13 @@
+✔ a single letter immediately matches all relevant artists, prefix first (22.631ms)
+✔ case, Korean aliases and partial names identify the same artist once (0.391ms)
+✔ initial or cleared input exposes the whole artist directory (1.9349ms)
+✔ unknown or punctuation-only input has no suggestions (0.1163ms)
+✔ broad input never discards matching artists beyond a fixed result limit (0.5356ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 91.6733

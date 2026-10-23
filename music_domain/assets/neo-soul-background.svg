@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="room" x2="1" y2="1"><stop stop-color="#2b2028"/><stop offset=".55" stop-color="#6a3e2a"/><stop offset="1" stop-color="#1b2522"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#e8b76e" stop-opacity=".7"/><stop offset="1" stop-color="#b8723b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sleeve" x2="1" y2="1"><stop stop-color="#c17c4b"/><stop offset="1" stop-color="#823b2c"/></linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h1600v1000H0z"/>
+  <ellipse cx="1170" cy="280" rx="650" ry="500" fill="url(#light)"/>
+  <path d="M0 780h1600v220H0z" fill="#38261e"/>
+  <g opacity=".5" stroke="#bc8254" stroke-width="5">
+    <path d="M130 180v540m60-560v560m65-520v520m65-560v560m70-510v510m65-520v520m65-550v550m65-490v490"/>
+    <path d="M80 420h560M80 730h560" stroke-width="14"/>
+  </g>
+  <g transform="translate(970 470) rotate(12)">
+    <path d="M-220-280h500v500h-500z" fill="url(#sleeve)"/>
+    <circle cx="120" cy="15" r="245" fill="#171814"/>
+    <g fill="none" stroke="#554a37" stroke-width="2">
+      <circle cx="120" cy="15" r="231"/><circle cx="120" cy="15" r="217"/><circle cx="120" cy="15" r="203"/>
+      <circle cx="120" cy="15" r="189"/><circle cx="120" cy="15" r="175"/><circle cx="120" cy="15" r="161"/>
+      <circle cx="120" cy="15" r="147"/><circle cx="120" cy="15" r="133"/><circle cx="120" cy="15" r="119"/>
+    </g>
+    <circle cx="120" cy="15" r="100" fill="#c5a66b"/>
+    <text x="120" y="-10" text-anchor="middle" fill="#36271c" font-family="Georgia,serif" font-size="42">neo</text>
+    <text x="120" y="39" text-anchor="middle" fill="#36271c" font-family="Georgia,serif" font-style="italic" font-size="46">soul</text>
+    <circle cx="120" cy="15" r="6" fill="#2c2119"/>
+  </g>
+  <path d="M180 840q180-160 360 0t360 0t360 0" fill="none" stroke="#c39963" stroke-width="12" opacity=".25"/>
+</svg>

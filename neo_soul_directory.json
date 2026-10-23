@@ -1,0 +1,2864 @@
+{
+  "synced_at": "2026-10-22T05:02:05.053655+00:00",
+  "source": "Wikipedia category membership",
+  "identifiers_available": true,
+  "coverage_note": "선택한 분류와 하위 분류의 등재 목록. 장르의 모든 아티스트를 보증하지 않음.",
+  "sources": [
+    {
+      "category": "Category:Neo soul singers",
+      "direct_pages": 65,
+      "url": "https://en.wikipedia.org/wiki/Category:Neo_soul_singers"
+    },
+    {
+      "category": "Category:Neo soul groups",
+      "direct_pages": 5,
+      "url": "https://en.wikipedia.org/wiki/Category:Neo_soul_groups"
+    },
+    {
+      "category": "Category:American neo soul singers",
+      "direct_pages": 97,
+      "url": "https://en.wikipedia.org/wiki/Category:American_neo_soul_singers"
+    }
+  ],
+  "entries": [
+    {
+      "wiki_page_id": 70600199,
+      "wiki_title": "Abiana",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Abiana",
+      "aliases": [],
+      "description_en": "Ghanaian singer and songwriter",
+      "wikidata_id": "Q111692574",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Abiana",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 1084346,
+      "wiki_title": "Adam Levine",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Adam Levine",
+      "aliases": [
+        "애덤 리바인",
+        "아담 리바인",
+        "아담 레빈",
+        "애덤 러바인",
+        "애덤 레빈",
+        "애덤리바인",
+        "Adam Levine"
+      ],
+      "description_en": "American singer (born 1979)",
+      "wikidata_id": "Q219631",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg/250px-Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Adam_Levine",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg/250px-Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 13041163,
+      "wiki_title": "Adele",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Adele",
+      "aliases": [
+        "아델",
+        "아델 애드킨스",
+        "아델 로리 블루 애드킨스"
+      ],
+      "description_en": "English singer-songwriter (born 1988)",
+      "wikidata_id": "Q23215",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/250px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Adele",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 2300,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/250px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 2300
+    },
+    {
+      "wiki_page_id": 2461883,
+      "wiki_title": "Adriana Evans",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Adriana Evans",
+      "aliases": [],
+      "description_en": "American R&B and soul singer-songwriter",
+      "wikidata_id": "Q4685492",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Adriana_Evans",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 46864
+    },
+    {
+      "wiki_page_id": 56954874,
+      "wiki_title": "Albin Lee Meldau",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Albin Lee Meldau",
+      "aliases": [],
+      "description_en": "Swedish singer, songwriter and musician (born 1988)",
+      "wikidata_id": "Q51757017",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Albin_Lee_Meldau%281%29.jpg/250px-Albin_Lee_Meldau%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Albin_Lee_Meldau",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 674571,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Albin_Lee_Meldau%281%29.jpg/250px-Albin_Lee_Meldau%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 24479857,
+      "wiki_title": "Algebra (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Algebra",
+      "aliases": [],
+      "description_en": "American contemporary R&B singer (born 1976)",
+      "wikidata_id": "Q2312834",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Algebra_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 59720,
+      "wiki_title": "Alicia Keys",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Alicia Keys",
+      "aliases": [
+        "앨리샤 키스",
+        "얼리샤 키스",
+        "앨리샤 오젤로 쿡",
+        "알리샤 키스"
+      ],
+      "description_en": "American singer and songwriter (born 1981)",
+      "wikidata_id": "Q121507",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Alicia_Keys_%282025%29.jpg/250px-Alicia_Keys_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Alicia_Keys",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 362,
+      "genius_id": 362,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Alicia_Keys_%282025%29.jpg/250px-Alicia_Keys_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 62171934,
+      "wiki_title": "Amaarae",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Amaarae",
+      "aliases": [
+        "아마레"
+      ],
+      "description_en": "Ghanaian-American singer (born 1994)",
+      "wikidata_id": "Q72516952",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/AmaaraeLive_%28cropped%29.jpg/250px-AmaaraeLive_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Amaarae",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/AmaaraeLive_%28cropped%29.jpg/250px-AmaaraeLive_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1354030,
+      "wiki_title": "Amel Larrieux",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Amel Larrieux",
+      "aliases": [
+        "아멜 라료"
+      ],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q2842639",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/AmelLarrieuxByPhilKonstantin.JPG/250px-AmelLarrieuxByPhilKonstantin.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Amel_Larrieux",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/AmelLarrieuxByPhilKonstantin.JPG/250px-AmelLarrieuxByPhilKonstantin.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 2126
+    },
+    {
+      "wiki_page_id": 939583,
+      "wiki_title": "Amy Winehouse",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Amy Winehouse",
+      "aliases": [
+        "에이미 와인하우스"
+      ],
+      "description_en": "British singer-songwriter (1983–2011)",
+      "wikidata_id": "Q15897",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/250px-Amy_Winehouse_f4962007_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Amy_Winehouse",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1525,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/250px-Amy_Winehouse_f4962007_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 38133590,
+      "wiki_title": "Andy Allo",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Andy Allo",
+      "aliases": [
+        "앤디 알로"
+      ],
+      "description_en": "Cameroonian-American actress, musician (born 1989)",
+      "wikidata_id": "Q4760361",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Andy_Allo_at_53rd_Saturn_Awards_2026.jpg/250px-Andy_Allo_at_53rd_Saturn_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Andy_Allo",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 67590,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Andy_Allo_at_53rd_Saturn_Awards_2026.jpg/250px-Andy_Allo_at_53rd_Saturn_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1262163,
+      "wiki_title": "Angie Stone",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Angie Stone",
+      "aliases": [
+        "앤지 스톤"
+      ],
+      "description_en": "American singer and actress (1961–2025)",
+      "wikidata_id": "Q241660",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/AngieStone2019.png/250px-AngieStone2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Angie_Stone",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 3444,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/AngieStone2019.png/250px-AngieStone2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 3444
+    },
+    {
+      "wiki_page_id": 3178597,
+      "wiki_title": "Anslem Douglas",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Anslem Douglas",
+      "aliases": [],
+      "description_en": "Trinidad and Tobago musician",
+      "wikidata_id": "Q2852508",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Anslem_Douglas.jpg/250px-Anslem_Douglas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Anslem_Douglas",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Anslem_Douglas.jpg/250px-Anslem_Douglas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 18885767,
+      "wiki_title": "Anthony David (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Anthony David",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q4772362",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_David%2C_singer.jpg/250px-Anthony_David%2C_singer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Anthony_David_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 8364,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_David%2C_singer.jpg/250px-Anthony_David%2C_singer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2295768,
+      "wiki_title": "Anthony Hamilton (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Anthony Hamilton",
+      "aliases": [
+        "앤서니 해밀턴 (음악가)",
+        "앤서니 해밀턴"
+      ],
+      "description_en": "American singer (born 1971)",
+      "wikidata_id": "Q573323",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/P20240610ES-0363_%2853797941730%29_%28cropped%29.jpg/250px-P20240610ES-0363_%2853797941730%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Anthony_Hamilton_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1714,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/P20240610ES-0363_%2853797941730%29_%28cropped%29.jpg/250px-P20240610ES-0363_%2853797941730%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 48760011,
+      "wiki_title": "Ari Lennox",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Ari Lennox",
+      "aliases": [
+        "애리 레녹스"
+      ],
+      "description_en": "American R&B singer (born 1991)",
+      "wikidata_id": "Q27671029",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ari_Lennox_5174.png/250px-Ari_Lennox_5174.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ari_Lennox",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ari_Lennox_5174.png/250px-Ari_Lennox_5174.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 71284940,
+      "wiki_title": "Aylø",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Aylø",
+      "aliases": [],
+      "description_en": "Nigerian musician (born 1994)",
+      "wikidata_id": "Q113331630",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Ayl%C3%B8",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 6433462,
+      "wiki_title": "B Angie B",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "B Angie B",
+      "aliases": [],
+      "description_en": "American singer (born 1968)",
+      "wikidata_id": "Q4034752",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/B_Angie_B",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 393479
+    },
+    {
+      "wiki_page_id": 10519405,
+      "wiki_title": "Baby Rose",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Baby Rose",
+      "aliases": [],
+      "description_en": "American singer, songwriter, and composer (born 1994)",
+      "wikidata_id": "Q75197918",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Baby_Rose",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 4344388,
+      "wiki_title": "Beverley Knight",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Beverley Knight",
+      "aliases": [
+        "베벌리 나이트"
+      ],
+      "description_en": "British recording artist and stage actress (born 1973)",
+      "wikidata_id": "Q508171",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Beverley_Knight_2025.jpg/250px-Beverley_Knight_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Beverley_Knight",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 343736,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Beverley_Knight_2025.jpg/250px-Beverley_Knight_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 3401706,
+      "wiki_title": "Bilal (American singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Bilal (American singer)",
+      "aliases": [
+        "빌랄 (가수)",
+        "빌랄"
+      ],
+      "description_en": "American singer",
+      "wikidata_id": "Q860283",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bilal_with_the_Roots_%28cropped%29.jpg/250px-Bilal_with_the_Roots_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Bilal_(American_singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bilal_with_the_Roots_%28cropped%29.jpg/250px-Bilal_with_the_Roots_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 16850308,
+      "wiki_title": "Blaire Reinhard",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Blaire Reinhard",
+      "aliases": [],
+      "description_en": "American singer and pianist",
+      "wikidata_id": "Q4924205",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Blaire_Reinhard",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 3093393,
+      "wiki_title": "Cait Brennan",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Cait Brennan",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q5017856",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Cait_Brennan",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 554963
+    },
+    {
+      "wiki_page_id": 12292230,
+      "wiki_title": "Calvin Richardson",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Calvin Richardson",
+      "aliases": [],
+      "description_en": "American R&B and soul singer-songwriter",
+      "wikidata_id": "Q5024488",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CalvinRichardson2019.png/250px-CalvinRichardson2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Calvin_Richardson",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CalvinRichardson2019.png/250px-CalvinRichardson2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 48736835,
+      "wiki_title": "Celeste (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Celeste",
+      "aliases": [
+        "설레스트 (가수)",
+        "설레스트 웨이트"
+      ],
+      "description_en": "British singer (born 1994)",
+      "wikidata_id": "Q76642775",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Celeste_at_Royal_Variety_Performance_2020_%28cropped%29.png/250px-Celeste_at_Royal_Variety_Performance_2020_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Celeste_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Celeste_at_Royal_Variety_Performance_2020_%28cropped%29.png/250px-Celeste_at_Royal_Variety_Performance_2020_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1623326,
+      "wiki_title": "Chico DeBarge",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Chico DeBarge",
+      "aliases": [],
+      "description_en": "American musician (born 1966)",
+      "wikidata_id": "Q5096420",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Chico_DeBarge",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 81069296,
+      "wiki_title": "Chlothegod",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Chlothegod",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q136255891",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Chlothegod",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 8182757,
+      "wiki_title": "Chrisette Michele",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Chrisette Michele",
+      "aliases": [
+        "크리셋 미셸"
+      ],
+      "description_en": "American singer (born 1982)",
+      "wikidata_id": "Q290550",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chrisette_Michelle.jpg/250px-Chrisette_Michelle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Chrisette_Michele",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Chrisette_Michelle.jpg/250px-Chrisette_Michelle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 57242264,
+      "wiki_title": "Cina Soul",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Cina Soul",
+      "aliases": [],
+      "description_en": "Ghanaian musician (born 1996)",
+      "wikidata_id": "Q52219241",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cina_Soul_at_3_Music_Awards_22_10.jpg/250px-Cina_Soul_at_3_Music_Awards_22_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Cina_Soul",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cina_Soul_at_3_Music_Awards_22_10.jpg/250px-Cina_Soul_at_3_Music_Awards_22_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2395730,
+      "wiki_title": "Cody Chesnutt",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Cody Chesnutt",
+      "aliases": [],
+      "description_en": "American R&B and neo soul musician from Atlanta, Georgia",
+      "wikidata_id": "Q1106540",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cody_ChesnuTT_-_Ilosaarirock_2011.jpg/250px-Cody_ChesnuTT_-_Ilosaarirock_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Cody_Chesnutt",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cody_ChesnuTT_-_Ilosaarirock_2011.jpg/250px-Cody_ChesnuTT_-_Ilosaarirock_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 20588102,
+      "wiki_title": "Conya Doss",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Conya Doss",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q5166770",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Conyadoss10.jpg/250px-Conyadoss10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Conya_Doss",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Conyadoss10.jpg/250px-Conyadoss10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 3908445,
+      "wiki_title": "Corinne Bailey Rae",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Corinne Bailey Rae",
+      "aliases": [
+        "커린 베일리 레이",
+        "코린 베일리 레이",
+        "코린배일리래",
+        "코린 배일리 래",
+        "코린베일리래",
+        "코린 베일리 래이",
+        "코린 베일리 레",
+        "코린베일리레",
+        "코린 베일리 래"
+      ],
+      "description_en": "British singer (born 1979)",
+      "wikidata_id": "Q231472",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/SWonderBSTHyde060719-66_%2849898040648%29_%28cropped%29.jpg/250px-SWonderBSTHyde060719-66_%2849898040648%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Corinne_Bailey_Rae",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 20226,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/SWonderBSTHyde060719-66_%2849898040648%29_%28cropped%29.jpg/250px-SWonderBSTHyde060719-66_%2849898040648%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 168308,
+      "wiki_title": "D'Angelo",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "D'Angelo",
+      "aliases": [
+        "디안젤로",
+        "디앤절로"
+      ],
+      "description_en": "American musician (1974–2025)",
+      "wikidata_id": "Q933598",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg/250px-D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/D%27Angelo",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg/250px-D%27Angelo_Pori_Jazz_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 6450282,
+      "wiki_title": "D'Sound",
+      "categories": [
+        "Category:Neo soul groups"
+      ],
+      "name": "D'Sound",
+      "aliases": [],
+      "description_en": "Norwegian neo soul band",
+      "wikidata_id": "Q1273013",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/D%27Sound",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 483321,
+      "wiki_title": "Danger Mouse (musician)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Danger Mouse",
+      "aliases": [
+        "데인저 마우스 (음악가)",
+        "데인저 마우스"
+      ],
+      "description_en": "American musician and producer (born 1977)",
+      "wikidata_id": "Q322915",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Danger_Mouse_with_Broken_Bells_2010_%28cropped%29.jpg/250px-Danger_Mouse_with_Broken_Bells_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Danger_Mouse_(musician)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 8957,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Danger_Mouse_with_Broken_Bells_2010_%28cropped%29.jpg/250px-Danger_Mouse_with_Broken_Bells_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 5099286,
+      "wiki_title": "Daniel Merriweather",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Daniel Merriweather",
+      "aliases": [],
+      "description_en": "Australian singer (born 1982)",
+      "wikidata_id": "Q254840",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Daniel_Merriweather_%28cropped%29.jpg/250px-Daniel_Merriweather_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Daniel_Merriweather",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 661,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Daniel_Merriweather_%28cropped%29.jpg/250px-Daniel_Merriweather_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2461937,
+      "wiki_title": "Davina (R&B singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Davina (R&B singer)",
+      "aliases": [],
+      "description_en": "American R&B singer and musician",
+      "wikidata_id": "Q5241779",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Davina_(R%26B_singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 8480
+    },
+    {
+      "wiki_page_id": 19337546,
+      "wiki_title": "Des'ree",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Des'ree",
+      "aliases": [
+        "데즈레",
+        "데즈레이",
+        "데지레이 애넷 위크스"
+      ],
+      "description_en": "British pop singer (born 1968)",
+      "wikidata_id": "Q258379",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Des%27ree",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 24626692,
+      "wiki_title": "Dionne Bromfield",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Dionne Bromfield",
+      "aliases": [],
+      "description_en": "British singer (born 1996)",
+      "wikidata_id": "Q264114",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dionne_Bromfield_2013.jpg/250px-Dionne_Bromfield_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Dionne_Bromfield",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dionne_Bromfield_2013.jpg/250px-Dionne_Bromfield_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2114653,
+      "wiki_title": "Divine Brown (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Divine Brown",
+      "aliases": [],
+      "description_en": "Canadian singer (born 1974)",
+      "wikidata_id": "Q5284073",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Divine_Brown_Feb._2012.jpg/250px-Divine_Brown_Feb._2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Divine_Brown_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 285335,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Divine_Brown_Feb._2012.jpg/250px-Divine_Brown_Feb._2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 14990262,
+      "wiki_title": "Duffy (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Duffy",
+      "aliases": [
+        "더피"
+      ],
+      "description_en": "Welsh singer (born 1984)",
+      "wikidata_id": "Q192587",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Duffy_2010_erdoedy.jpg/250px-Duffy_2010_erdoedy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Duffy_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Duffy_2010_erdoedy.jpg/250px-Duffy_2010_erdoedy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2800262,
+      "wiki_title": "Dwele",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Dwele",
+      "aliases": [],
+      "description_en": "American singer",
+      "wikidata_id": "Q712624",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dwele_2.jpg/250px-Dwele_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Dwele",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dwele_2.jpg/250px-Dwele_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 42197689,
+      "wiki_title": "Efya",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Efya",
+      "aliases": [],
+      "description_en": "Ghanaian singer (born 1987)",
+      "wikidata_id": "Q16208867",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Efya_at_an_event.jpg/250px-Efya_at_an_event.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Efya",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Efya_at_an_event.jpg/250px-Efya_at_an_event.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 64112192,
+      "wiki_title": "Elaine (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Elaine",
+      "aliases": [],
+      "description_en": "South African R&B Singer",
+      "wikidata_id": "Q95728291",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Elaine_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 21948199,
+      "wiki_title": "Elisabeth Withers",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Elisabeth Withers",
+      "aliases": [],
+      "description_en": "American singer",
+      "wikidata_id": "Q5361578",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Elisabeth_Withers",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 363096
+    },
+    {
+      "wiki_page_id": 39081211,
+      "wiki_title": "Ella Eyre",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Ella Eyre",
+      "aliases": [
+        "엘라 에어"
+      ],
+      "description_en": "British singer/songwriter (born 1994)",
+      "wikidata_id": "Q15279395",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sound007RAH041022_%2834_of_69%29_%2852405440532%29_%28cropped%29.jpg/250px-Sound007RAH041022_%2834_of_69%29_%2852405440532%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ella_Eyre",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 51595,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sound007RAH041022_%2834_of_69%29_%2852405440532%29_%28cropped%29.jpg/250px-Sound007RAH041022_%2834_of_69%29_%2852405440532%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 79455779,
+      "wiki_title": "Elmiene",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Elmiene",
+      "aliases": [],
+      "description_en": "British singer-songwriter (born 2001)",
+      "wikidata_id": "Q123698376",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Elmiene",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 62062099,
+      "wiki_title": "Emotional Oranges",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Emotional Oranges",
+      "aliases": [
+        "이모셔널 오렌지스"
+      ],
+      "description_en": "American pop music group",
+      "wikidata_id": "Q85759190",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Emotional_Oranges",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 6879751,
+      "wiki_title": "Ephraim Lewis",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Ephraim Lewis",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q5382301",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Ephraim_Lewis",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 384371
+    },
+    {
+      "wiki_page_id": 1015573,
+      "wiki_title": "Eric Benét",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Eric Benét",
+      "aliases": [
+        "에릭 베네이",
+        "에릭 베닛",
+        "에릭 베네",
+        "에릭 베넷"
+      ],
+      "description_en": "American musician (born 1966)",
+      "wikidata_id": "Q739041",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Meeno-Eric_Ben%C3%A9t_CoStar-662_April_24%2C_2025.jpg/250px-Meeno-Eric_Ben%C3%A9t_CoStar-662_April_24%2C_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Eric_Ben%C3%A9t",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Meeno-Eric_Ben%C3%A9t_CoStar-662_April_24%2C_2025.jpg/250px-Meeno-Eric_Ben%C3%A9t_CoStar-662_April_24%2C_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 4573349,
+      "wiki_title": "Eric Roberson",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Eric Roberson",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q5387372",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Roberson.jpg/250px-Eric_Roberson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Eric_Roberson",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Roberson.jpg/250px-Eric_Roberson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 173129,
+      "wiki_title": "Erykah Badu",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Erykah Badu",
+      "aliases": [
+        "에리카 바두"
+      ],
+      "description_en": "American singer (born 1971)",
+      "wikidata_id": "Q223875",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Erykah_Badu_at_EssenceFest_2025_-_01_crop.jpg/250px-Erykah_Badu_at_EssenceFest_2025_-_01_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Erykah_Badu",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Erykah_Badu_at_EssenceFest_2025_-_01_crop.jpg/250px-Erykah_Badu_at_EssenceFest_2025_-_01_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 76004130,
+      "wiki_title": "Evan Nicole Bell",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Evan Nicole Bell",
+      "aliases": [],
+      "description_en": "American singer-songwriter and musician (born 1997)",
+      "wikidata_id": "Q124831524",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Evan_Nicole_Bell_live.jpg/250px-Evan_Nicole_Bell_live.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Evan_Nicole_Bell",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Evan_Nicole_Bell_live.jpg/250px-Evan_Nicole_Bell_live.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 28737843,
+      "wiki_title": "Fitz and the Tantrums",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Fitz and the Tantrums",
+      "aliases": [
+        "피츠 앤드 더 탠트럼스"
+      ],
+      "description_en": "American band",
+      "wikidata_id": "Q3746211",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fitz_and_The_Tantrums_2013.jpg/250px-Fitz_and_The_Tantrums_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Fitz_and_the_Tantrums",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fitz_and_The_Tantrums_2013.jpg/250px-Fitz_and_The_Tantrums_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1673547,
+      "wiki_title": "Floetry",
+      "categories": [
+        "Category:Neo soul groups"
+      ],
+      "name": "Floetry",
+      "aliases": [],
+      "description_en": "English R&B duo",
+      "wikidata_id": "Q3937955",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Floetry.New.jpg/250px-Floetry.New.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Floetry",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Floetry.New.jpg/250px-Floetry.New.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 27479544,
+      "wiki_title": "Gary Clark Jr.",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Gary Clark Jr.",
+      "aliases": [
+        "개리 클라크 주니어"
+      ],
+      "description_en": "American blues musician (born 1984)",
+      "wikidata_id": "Q1153310",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gary_Clark%2C_Jr._2013.jpg/250px-Gary_Clark%2C_Jr._2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Gary_Clark_Jr.",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 19600,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gary_Clark%2C_Jr._2013.jpg/250px-Gary_Clark%2C_Jr._2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1578710,
+      "wiki_title": "Glenn Lewis",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Glenn Lewis",
+      "aliases": [],
+      "description_en": "Canadian singer-songwriter (born 1975)",
+      "wikidata_id": "Q5568951",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Glenn_Lewis_Performing.jpg/250px-Glenn_Lewis_Performing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Glenn_Lewis",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 5126,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Glenn_Lewis_Performing.jpg/250px-Glenn_Lewis_Performing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2291047,
+      "wiki_title": "Goapele",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Goapele",
+      "aliases": [],
+      "description_en": "American singer (born 1977)",
+      "wikidata_id": "Q3109564",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Goapele_2015.jpg/250px-Goapele_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Goapele",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 2205,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Goapele_2015.jpg/250px-Goapele_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 38538299,
+      "wiki_title": "Goldie Harvey",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Goldie Harvey",
+      "aliases": [],
+      "description_en": "Nigerian professional singer",
+      "wikidata_id": "Q4801078",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Goldie_Harvey",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 62935846,
+      "wiki_title": "Greentea Peng",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Greentea Peng",
+      "aliases": [],
+      "description_en": "English singer-songwriter",
+      "wikidata_id": "Q85317548",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Greentea_Peng_%282021%29.jpg/250px-Greentea_Peng_%282021%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Greentea_Peng",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Greentea_Peng_%282021%29.jpg/250px-Greentea_Peng_%282021%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 383626,
+      "wiki_title": "Guy Sebastian",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Guy Sebastian",
+      "aliases": [
+        "가이 서배스천"
+      ],
+      "description_en": "Australian singer (born 1981)",
+      "wikidata_id": "Q983452",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/20150517_ESC_2015_Guy_Sebastian_1049.jpg/250px-20150517_ESC_2015_Guy_Sebastian_1049.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Guy_Sebastian",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/20150517_ESC_2015_Guy_Sebastian_1049.jpg/250px-20150517_ESC_2015_Guy_Sebastian_1049.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 30996979,
+      "wiki_title": "Haley Reinhart",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Haley Reinhart",
+      "aliases": [
+        "헤일리 라인하트"
+      ],
+      "description_en": "American singer (born 1990)",
+      "wikidata_id": "Q1185418",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Haley_Reinhart_Hotel_Cafe_2018.jpg/250px-Haley_Reinhart_Hotel_Cafe_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Haley_Reinhart",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 56685,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Haley_Reinhart_Hotel_Cafe_2018.jpg/250px-Haley_Reinhart_Hotel_Cafe_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 6000080,
+      "wiki_title": "Haydain Neale",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Haydain Neale",
+      "aliases": [],
+      "description_en": "Canadian singer-songwriter (1970–2009)",
+      "wikidata_id": "Q4450070",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Haydain_Neale",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 526477,
+      "wiki_title": "Heather Headley",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Heather Headley",
+      "aliases": [
+        "헤더 헤들리"
+      ],
+      "description_en": "Trinidadian-American singer",
+      "wikidata_id": "Q458000",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/HeatherHeadley-byPhilipRomano.jpg/250px-HeatherHeadley-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Heather_Headley",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/HeatherHeadley-byPhilipRomano.jpg/250px-HeatherHeadley-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 52337824,
+      "wiki_title": "Heize",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Heize",
+      "aliases": [
+        "헤이즈 (가수)",
+        "헤이즈",
+        "장다혜"
+      ],
+      "description_en": "South Korean singer and rapper (born 1991)",
+      "wikidata_id": "Q24855768",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Heize_2019.jpg/250px-Heize_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Heize",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Heize_2019.jpg/250px-Heize_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 956078,
+      "wiki_title": "India Arie",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "India Arie",
+      "aliases": [
+        "인디아 아리"
+      ],
+      "description_en": "American singer-songwriter (born 1975)",
+      "wikidata_id": "Q258750",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/India_Arie_Mile_High_Music_Festival_2009.jpg/250px-India_Arie_Mile_High_Music_Festival_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/India_Arie",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/India_Arie_Mile_High_Music_Festival_2009.jpg/250px-India_Arie_Mile_High_Music_Festival_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 63752511,
+      "wiki_title": "Ivy Sole",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Ivy Sole",
+      "aliases": [],
+      "description_en": "American rapper",
+      "wikidata_id": "Q95692884",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Ivy_Sole",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 29768114,
+      "wiki_title": "Iyeoka Okoawo",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Iyeoka Okoawo",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q74513",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Iyeoka_performs_at_the_TEDxMidAtlantic_Conference_2010.jpg/250px-Iyeoka_performs_at_the_TEDxMidAtlantic_Conference_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Iyeoka_Okoawo",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Iyeoka_performs_at_the_TEDxMidAtlantic_Conference_2010.jpg/250px-Iyeoka_performs_at_the_TEDxMidAtlantic_Conference_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 34805172,
+      "wiki_title": "Jack Splash",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jack Splash",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q1677212",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Jack_Splash.jpg/250px-Jack_Splash.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jack_Splash",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Jack_Splash.jpg/250px-Jack_Splash.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2462066,
+      "wiki_title": "Jaguar Wright",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jaguar Wright",
+      "aliases": [],
+      "description_en": "American singer and songwriter",
+      "wikidata_id": "Q370839",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/JaguarWrightJan08.jpg/250px-JaguarWrightJan08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jaguar_Wright",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 6248,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/JaguarWrightJan08.jpg/250px-JaguarWrightJan08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 4683946,
+      "wiki_title": "James Morrison (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "James Morrison",
+      "aliases": [
+        "제임스 모리슨 (가수)",
+        "제임스 모리슨"
+      ],
+      "description_en": "British singer (born 1984)",
+      "wikidata_id": "Q316301",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/James_Morrison_%40_The_Hammersmith_Apollo.jpg/250px-James_Morrison_%40_The_Hammersmith_Apollo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/James_Morrison_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/James_Morrison_%40_The_Hammersmith_Apollo.jpg/250px-James_Morrison_%40_The_Hammersmith_Apollo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 49221870,
+      "wiki_title": "Jamila Woods",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jamila Woods",
+      "aliases": [],
+      "description_en": "American singer-songwriter and poet (born 1989)",
+      "wikidata_id": "Q23761865",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Treefort_Music_Fest%2C_Jamila_Woods_03_%28cropped%29.jpg/250px-Treefort_Music_Fest%2C_Jamila_Woods_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jamila_Woods",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Treefort_Music_Fest%2C_Jamila_Woods_03_%28cropped%29.jpg/250px-Treefort_Music_Fest%2C_Jamila_Woods_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 32662415,
+      "wiki_title": "Jarle Bernhoft",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Jarle Bernhoft",
+      "aliases": [],
+      "description_en": "Norwegian musician",
+      "wikidata_id": "Q556765",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nobel_Peace_Prize_Concert_2011_Bernhoft2_Harry_Wad.jpg/250px-Nobel_Peace_Prize_Concert_2011_Bernhoft2_Harry_Wad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jarle_Bernhoft",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nobel_Peace_Prize_Concert_2011_Bernhoft2_Harry_Wad.jpg/250px-Nobel_Peace_Prize_Concert_2011_Bernhoft2_Harry_Wad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 41146666,
+      "wiki_title": "Jason Chen (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jason Chen",
+      "aliases": [],
+      "description_en": "American singer",
+      "wikidata_id": "Q15285900",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/JASON_CHEN_2.02-IMG_2111_%288585709526%29.jpg/250px-JASON_CHEN_2.02-IMG_2111_%288585709526%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jason_Chen_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 56740,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/JASON_CHEN_2.02-IMG_2111_%288585709526%29.jpg/250px-JASON_CHEN_2.02-IMG_2111_%288585709526%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 8633945,
+      "wiki_title": "Jason Rowe",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Jason Rowe",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q6163389",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Jason_Rowe",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 17974635,
+      "wiki_title": "Jazmine Sullivan",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jazmine Sullivan",
+      "aliases": [
+        "재즈민 설리번"
+      ],
+      "description_en": "American singer",
+      "wikidata_id": "Q267070",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jazmine_Sullivan_2015.jpg/250px-Jazmine_Sullivan_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jazmine_Sullivan",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1234,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jazmine_Sullivan_2015.jpg/250px-Jazmine_Sullivan_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2462717,
+      "wiki_title": "Jazzyfatnastees",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jazzyfatnastees",
+      "aliases": [],
+      "description_en": "American girl group",
+      "wikidata_id": "Q6168496",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jazzyfatnastees.jpg/250px-Jazzyfatnastees.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jazzyfatnastees",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jazzyfatnastees.jpg/250px-Jazzyfatnastees.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 17526173,
+      "wiki_title": "Jesse Boykins III",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jesse Boykins III",
+      "aliases": [],
+      "description_en": "American singer",
+      "wikidata_id": "Q6186173",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jesseboykinsiii_%28300dpi%29.jpg/250px-Jesseboykinsiii_%28300dpi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jesse_Boykins_III",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 12636,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jesseboykinsiii_%28300dpi%29.jpg/250px-Jesseboykinsiii_%28300dpi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1082632,
+      "wiki_title": "Jill Scott (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jill Scott",
+      "aliases": [
+        "질 스콧 (가수)",
+        "질 스콧"
+      ],
+      "description_en": "American singer (born 1972)",
+      "wikidata_id": "Q232592",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jill_Scott_2012.jpg/250px-Jill_Scott_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jill_Scott_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_id": 1731,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jill_Scott_2012.jpg/250px-Jill_Scott_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 44970560,
+      "wiki_title": "Jillian Hervey",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Jillian Hervey",
+      "aliases": [
+        "질리언 허비"
+      ],
+      "description_en": "American musical artist (born 1989)",
+      "wikidata_id": "Q18764122",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lion_Babe_by_Ralph_Arvesen_%28cropped%29.jpg/250px-Lion_Babe_by_Ralph_Arvesen_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jillian_Hervey",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lion_Babe_by_Ralph_Arvesen_%28cropped%29.jpg/250px-Lion_Babe_by_Ralph_Arvesen_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2483816,
+      "wiki_title": "Joi (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Joi",
+      "aliases": [],
+      "description_en": "American singer (born 1971)",
+      "wikidata_id": "Q6268928",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Joi_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 494770,
+      "wiki_title": "Joss Stone",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Joss Stone",
+      "aliases": [
+        "조스 스톤"
+      ],
+      "description_en": "English singer, songwriter, and actress (born 1987)",
+      "wikidata_id": "Q217280",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Joss_Stone_%28ZMF_2023%29_IMGP6369.jpg/250px-Joss_Stone_%28ZMF_2023%29_IMGP6369.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Joss_Stone",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Joss_Stone_%28ZMF_2023%29_IMGP6369.jpg/250px-Joss_Stone_%28ZMF_2023%29_IMGP6369.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 31370341,
+      "wiki_title": "José James",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "José James",
+      "aliases": [],
+      "description_en": "American vocalist (born 1978)",
+      "wikidata_id": "Q370447",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jose_James_at_Binuu_%2829405504927%29.jpg/250px-Jose_James_at_Binuu_%2829405504927%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Jos%C3%A9_James",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 365770,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jose_James_at_Binuu_%2829405504927%29.jpg/250px-Jose_James_at_Binuu_%2829405504927%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 62510492,
+      "wiki_title": "Joy Crookes",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Joy Crookes",
+      "aliases": [
+        "조이 크룩스"
+      ],
+      "description_en": "British singer-songwriter (born 1998)",
+      "wikidata_id": "Q77433793",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Joy_Crookes_at_2026_Montreux_Jazz_Festival_02.jpg/250px-Joy_Crookes_at_2026_Montreux_Jazz_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Joy_Crookes",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Joy_Crookes_at_2026_Montreux_Jazz_Festival_02.jpg/250px-Joy_Crookes_at_2026_Montreux_Jazz_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 45329869,
+      "wiki_title": "Kali Uchis",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kali Uchis",
+      "aliases": [
+        "칼리 우치스"
+      ],
+      "description_en": "American singer-songwriter (born 1994)",
+      "wikidata_id": "Q19004484",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kali_Uchis.jpg/250px-Kali_Uchis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Kali_Uchis",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 160041,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kali_Uchis.jpg/250px-Kali_Uchis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2236388,
+      "wiki_title": "Kem (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kem",
+      "aliases": [],
+      "description_en": "American singer (born 1967)",
+      "wikidata_id": "Q3194963",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kem_WBLS_interview_2023.png/250px-Kem_WBLS_interview_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Kem_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kem_WBLS_interview_2023.png/250px-Kem_WBLS_interview_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 5751022,
+      "wiki_title": "Kendra Ross",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kendra Ross",
+      "aliases": [],
+      "description_en": "American musician",
+      "wikidata_id": "Q6389003",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kendra_Ross%2C_2008_%28cropped%29.jpg/250px-Kendra_Ross%2C_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Kendra_Ross",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kendra_Ross%2C_2008_%28cropped%29.jpg/250px-Kendra_Ross%2C_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 29574182,
+      "wiki_title": "Kenya Hathaway",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kenya Hathaway",
+      "aliases": [],
+      "description_en": "American singer",
+      "wikidata_id": "Q6392578",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Kenya_Hathaway",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 11371981,
+      "wiki_title": "Kevin Michael",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kevin Michael",
+      "aliases": [],
+      "description_en": "American pop artist",
+      "wikidata_id": "Q1740219",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kevin%2BMichael%2BImage10.png/250px-Kevin%2BMichael%2BImage10.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Kevin_Michael",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kevin%2BMichael%2BImage10.png/250px-Kevin%2BMichael%2BImage10.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 15262182,
+      "wiki_title": "Kindred the Family Soul",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Kindred the Family Soul",
+      "aliases": [],
+      "description_en": "American neo soul duo",
+      "wikidata_id": "Q6410655",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/KindredandtheFamilySoul.jpg/250px-KindredandtheFamilySoul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Kindred_the_Family_Soul",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/KindredandtheFamilySoul.jpg/250px-KindredandtheFamilySoul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 33753544,
+      "wiki_title": "Ladi6",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Ladi6",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q6469415",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ladi_6tc.jpg/250px-Ladi_6tc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ladi6",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 171928,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ladi_6tc.jpg/250px-Ladi_6tc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1470164,
+      "wiki_title": "Lalah Hathaway",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Lalah Hathaway",
+      "aliases": [
+        "레일라 해서웨이"
+      ],
+      "description_en": "American singer (born 1968)",
+      "wikidata_id": "Q2695159",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lalah_Hathaway%2C_2021.jpg/250px-Lalah_Hathaway%2C_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lalah_Hathaway",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lalah_Hathaway%2C_2021.jpg/250px-Lalah_Hathaway%2C_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 61261734,
+      "wiki_title": "Lamisi (musician)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Lamisi",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q65509006",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lamisi_A.jpg/250px-Lamisi_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lamisi_(musician)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1876631,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lamisi_A.jpg/250px-Lamisi_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2227067,
+      "wiki_title": "Lamya",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Lamya",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q668684",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Lamya",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 358803
+    },
+    {
+      "wiki_page_id": 5928411,
+      "wiki_title": "Laura Izibor",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Laura Izibor",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q437622",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Laura_Izibor%2C_2008_%28cropped%29.jpg/250px-Laura_Izibor%2C_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Laura_Izibor",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Laura_Izibor%2C_2008_%28cropped%29.jpg/250px-Laura_Izibor%2C_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 162864,
+      "wiki_title": "Lauryn Hill",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Lauryn Hill",
+      "aliases": [
+        "로린 힐"
+      ],
+      "description_en": "American rapper and singer (born 1975)",
+      "wikidata_id": "Q214226",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg/250px-Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lauryn_Hill",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg/250px-Lauryn_Hill_Kongsberg_Jazzfestival_2019_%28221758%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 448
+    },
+    {
+      "wiki_page_id": 12965604,
+      "wiki_title": "Ledisi",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Ledisi",
+      "aliases": [],
+      "description_en": "American singer-songwriter, author and actress (born 1972)",
+      "wikidata_id": "Q1811634",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ledisi_Cosmopolite_2024_%28192033%29.jpg/250px-Ledisi_Cosmopolite_2024_%28192033%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ledisi",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 3826,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ledisi_Cosmopolite_2024_%28192033%29.jpg/250px-Ledisi_Cosmopolite_2024_%28192033%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 45437402,
+      "wiki_title": "Leon Bridges",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Leon Bridges",
+      "aliases": [
+        "리온 브릿지스",
+        "리언 브리지스",
+        "토드 마이클 브리지스"
+      ],
+      "description_en": "American singer-songwriter (born 1989)",
+      "wikidata_id": "Q19364967",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_%28cropped%29.jpg/250px-Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Leon_Bridges",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 266191,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_%28cropped%29.jpg/250px-Leon_Bridges_-_First_Avenue_-_Gold-Diggers_Sound_-_10-02-2021_-_109_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 878296,
+      "wiki_title": "Les Nubians",
+      "categories": [
+        "Category:Neo soul groups"
+      ],
+      "name": "Les Nubians",
+      "aliases": [],
+      "description_en": "French musical duo",
+      "wikidata_id": "Q3234278",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Les_Nubians_4.jpg/250px-Les_Nubians_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Les_Nubians",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Les_Nubians_4.jpg/250px-Les_Nubians_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 20514667,
+      "wiki_title": "Lewis Taylor",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Lewis Taylor",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q1363303",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Lewis_Taylor",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 23021742,
+      "wiki_title": "Lina (American singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Lina (American singer)",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q6550151",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Lina_(American_singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1184540
+    },
+    {
+      "wiki_page_id": 51759811,
+      "wiki_title": "Lindsey Abudei",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Lindsey Abudei",
+      "aliases": [],
+      "description_en": "Nigerian singer (born 1987)",
+      "wikidata_id": "Q27032804",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lindsey_Abudei.jpg/250px-Lindsey_Abudei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lindsey_Abudei",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 1040560,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lindsey_Abudei.jpg/250px-Lindsey_Abudei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 5439745,
+      "wiki_title": "Lisa Simone",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Lisa Simone",
+      "aliases": [],
+      "description_en": "American singer, composer and actress (born 1962)",
+      "wikidata_id": "Q7520242",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lisa_Simone_self-portrait_2020.jpg/250px-Lisa_Simone_self-portrait_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lisa_Simone",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lisa_Simone_self-portrait_2020.jpg/250px-Lisa_Simone_self-portrait_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 79413716,
+      "wiki_title": "Liv.e",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Liv.e",
+      "aliases": [],
+      "description_en": "American singer (born 1998)",
+      "wikidata_id": "Q120453911",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Liv.e",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 42824351,
+      "wiki_title": "Louise Golbey",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Louise Golbey",
+      "aliases": [],
+      "description_en": "British singer",
+      "wikidata_id": "Q17047798",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Louise_Golbey_-_photo_by_Tor_Hills.jpg/250px-Louise_Golbey_-_photo_by_Tor_Hills.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Louise_Golbey",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Louise_Golbey_-_photo_by_Tor_Hills.jpg/250px-Louise_Golbey_-_photo_by_Tor_Hills.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2301586,
+      "wiki_title": "Lyfe Jennings",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Lyfe Jennings",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q840144",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lyfe_Jennings_WBLS_Off_the_Record_2.png/250px-Lyfe_Jennings_WBLS_Off_the_Record_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Lyfe_Jennings",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 2701,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lyfe_Jennings_WBLS_Off_the_Record_2.png/250px-Lyfe_Jennings_WBLS_Off_the_Record_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 3410442,
+      "wiki_title": "Lynden David Hall",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Lynden David Hall",
+      "aliases": [],
+      "description_en": "English singer and songwriter (1974–2006)",
+      "wikidata_id": "Q325357",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Lynden_David_Hall",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 389496
+    },
+    {
+      "wiki_page_id": 168875,
+      "wiki_title": "Macy Gray",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Macy Gray",
+      "aliases": [
+        "메이시 그레이",
+        "머시 그레이"
+      ],
+      "description_en": "American singer (born 1967)",
+      "wikidata_id": "Q232456",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Macy_Gray_2008.07.23_027.jpg/250px-Macy_Gray_2008.07.23_027.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Macy_Gray",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 3832,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Macy_Gray_2008.07.23_027.jpg/250px-Macy_Gray_2008.07.23_027.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 53708806,
+      "wiki_title": "Mahalia (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Mahalia",
+      "aliases": [
+        "마할리아 버크마"
+      ],
+      "description_en": "British singer (born 1998)",
+      "wikidata_id": "Q29189033",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Boardmaster21_%2876%29_%2851385229597%29_%28cropped%29.jpg/250px-Boardmaster21_%2876%29_%2851385229597%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Mahalia_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Boardmaster21_%2876%29_%2851385229597%29_%28cropped%29.jpg/250px-Boardmaster21_%2876%29_%2851385229597%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 18492358,
+      "wiki_title": "Maiysha",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Maiysha",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q6737243",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Maiysha",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 1673544,
+      "wiki_title": "Marsha Ambrosius",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Marsha Ambrosius",
+      "aliases": [
+        "마샤 앰브로시어스"
+      ],
+      "description_en": "English singer and songwriter (born 1977)",
+      "wikidata_id": "Q974238",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Marsha_Ambrosius_at_Black_Excellence_Brunch_New_Orleans_2026.jpg/250px-Marsha_Ambrosius_at_Black_Excellence_Brunch_New_Orleans_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Marsha_Ambrosius",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Marsha_Ambrosius_at_Black_Excellence_Brunch_New_Orleans_2026.jpg/250px-Marsha_Ambrosius_at_Black_Excellence_Brunch_New_Orleans_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 13951905,
+      "wiki_title": "Matt Corby",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Matt Corby",
+      "aliases": [
+        "메튜 코비"
+      ],
+      "description_en": "Australian singer-songwriter (born 1990)",
+      "wikidata_id": "Q6341405",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Matt_Corby_%28193022%29.jpg/250px-Matt_Corby_%28193022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Matt_Corby",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Matt_Corby_%28193022%29.jpg/250px-Matt_Corby_%28193022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 33059737,
+      "wiki_title": "Matt Martians",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Matt Martians",
+      "aliases": [],
+      "description_en": "American record producer, illustrator, singer and songwriter (born 1988)",
+      "wikidata_id": "Q6349249",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Matt_Keys_In_Boston.jpeg/250px-Matt_Keys_In_Boston.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Matt_Martians",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Matt_Keys_In_Boston.jpeg/250px-Matt_Keys_In_Boston.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2395102,
+      "wiki_title": "Maxwell (musician)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Maxwell",
+      "aliases": [
+        "맥스웰 (음악가)",
+        "맥스웰"
+      ],
+      "description_en": "American R&B singer (born 1973)",
+      "wikidata_id": "Q1378643",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Maxwell2024.png/250px-Maxwell2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Maxwell_(musician)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_id": 3056,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Maxwell2024.png/250px-Maxwell2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 23262464,
+      "wiki_title": "Mayer Hawthorne",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Mayer Hawthorne",
+      "aliases": [],
+      "description_en": "American singer-songwriter and audio engineer",
+      "wikidata_id": "Q1248990",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mayer_Hawthorne_at_The_Natural_History_Museum_in_Los_Angeles_on_6-1-2018.jpg/250px-Mayer_Hawthorne_at_The_Natural_History_Museum_in_Los_Angeles_on_6-1-2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Mayer_Hawthorne",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 12526,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mayer_Hawthorne_at_The_Natural_History_Museum_in_Los_Angeles_on_6-1-2018.jpg/250px-Mayer_Hawthorne_at_The_Natural_History_Museum_in_Los_Angeles_on_6-1-2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1242528,
+      "wiki_title": "McAlmont & Butler",
+      "categories": [
+        "Category:Neo soul groups"
+      ],
+      "name": "McAlmont & Butler",
+      "aliases": [],
+      "description_en": "English rock/soul music duo",
+      "wikidata_id": "Q6136420",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/McAlmont_%26_Butler",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 81072208,
+      "wiki_title": "Mekdes (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Mekdes",
+      "aliases": [],
+      "description_en": "Danish-Ethiopian singer and songwriter (born 1998)",
+      "wikidata_id": "Q109558434",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Mekdes_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 427564,
+      "wiki_title": "Meshell Ndegeocello",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Meshell Ndegeocello",
+      "aliases": [
+        "미셀 엔디지오첼로"
+      ],
+      "description_en": "American musician (born 1968)",
+      "wikidata_id": "Q72720",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/MeShell_Ndege%C3%B2Cello_%28222557%29_%28cropped%29.jpg/250px-MeShell_Ndege%C3%B2Cello_%28222557%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Meshell_Ndegeocello",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 64138,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/MeShell_Ndege%C3%B2Cello_%28222557%29_%28cropped%29.jpg/250px-MeShell_Ndege%C3%B2Cello_%28222557%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 32170663,
+      "wiki_title": "Michael Fitzpatrick (musician)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Michael Fitzpatrick",
+      "aliases": [],
+      "description_en": "French musician (born 1970)",
+      "wikidata_id": "Q6830325",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Michael_Fitzpatrick_2014.jpg/250px-Michael_Fitzpatrick_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Michael_Fitzpatrick_(musician)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Michael_Fitzpatrick_2014.jpg/250px-Michael_Fitzpatrick_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 77784779,
+      "wiki_title": "Michael Mayo",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Michael Mayo",
+      "aliases": [],
+      "description_en": "American singer and composer (born 1992)",
+      "wikidata_id": "Q111710227",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Michael_Mayo_Nasjonal_Jazzscene_2022_%28205600%29.jpg/250px-Michael_Mayo_Nasjonal_Jazzscene_2022_%28205600%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Michael_Mayo",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Michael_Mayo_Nasjonal_Jazzscene_2022_%28205600%29.jpg/250px-Michael_Mayo_Nasjonal_Jazzscene_2022_%28205600%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 23680053,
+      "wiki_title": "Mietta",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Mietta",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q32529",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mietta_%40_Camellino_2016_%28cropped%29.jpg/250px-Mietta_%40_Camellino_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Mietta",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 353100,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mietta_%40_Camellino_2016_%28cropped%29.jpg/250px-Mietta_%40_Camellino_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 7954475,
+      "wiki_title": "Miles Bonny",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Miles Bonny",
+      "aliases": [],
+      "description_en": "American singer (born 1980)",
+      "wikidata_id": "Q6851325",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Miles_Bonny_2014.jpg/250px-Miles_Bonny_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Miles_Bonny",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Miles_Bonny_2014.jpg/250px-Miles_Bonny_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 36288528,
+      "wiki_title": "Misha B",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Misha B",
+      "aliases": [],
+      "description_en": "British singer",
+      "wikidata_id": "Q442184",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Misha_B2014.jpg/250px-Misha_B2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Misha_B",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 31702,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Misha_B2014.jpg/250px-Misha_B2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 755753,
+      "wiki_title": "Musiq Soulchild",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Musiq Soulchild",
+      "aliases": [],
+      "description_en": "American singer and songwriter (born 1977)",
+      "wikidata_id": "Q1955333",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Musiq_Soulchild.jpg/250px-Musiq_Soulchild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Musiq_Soulchild",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 2605,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Musiq_Soulchild.jpg/250px-Musiq_Soulchild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 2605
+    },
+    {
+      "wiki_page_id": 5891106,
+      "wiki_title": "N'Dambi",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "N'Dambi",
+      "aliases": [],
+      "description_en": "American singer from Dallas, TX",
+      "wikidata_id": "Q434801",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/N%27Dambi_JazzFest_Wien2010_b.jpg/250px-N%27Dambi_JazzFest_Wien2010_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/N%27Dambi",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/N%27Dambi_JazzFest_Wien2010_b.jpg/250px-N%27Dambi_JazzFest_Wien2010_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 62077822,
+      "wiki_title": "Nao Yoshioka",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Nao Yoshioka",
+      "aliases": [
+        "요시오카 나오"
+      ],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q71147707",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Nao_Yoshioka_Blue_Note_Tokyo_2019.jpg/250px-Nao_Yoshioka_Blue_Note_Tokyo_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Nao_Yoshioka",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Nao_Yoshioka_Blue_Note_Tokyo_2019.jpg/250px-Nao_Yoshioka_Blue_Note_Tokyo_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 78742138,
+      "wiki_title": "Naïka",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Naïka",
+      "aliases": [],
+      "description_en": "American and French-Haitian singer-songwriter (born 1995)",
+      "wikidata_id": "Q109933089",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Na%C3%AFka_at_the_2026_Cannes_Film_Festival-65074.jpg/250px-Na%C3%AFka_at_the_2026_Cannes_Film_Festival-65074.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Na%C3%AFka",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Na%C3%AFka_at_the_2026_Cannes_Film_Festival-65074.jpg/250px-Na%C3%AFka_at_the_2026_Cannes_Film_Festival-65074.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 14279625,
+      "wiki_title": "Nikki Jean",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Nikki Jean",
+      "aliases": [
+        "니키 진"
+      ],
+      "description_en": "American singer-songwriter (born 1983)",
+      "wikidata_id": "Q7035239",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Self-portraitofNikkiJean.jpg/250px-Self-portraitofNikkiJean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Nikki_Jean",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Self-portraitofNikkiJean.jpg/250px-Self-portraitofNikkiJean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 11496220,
+      "wiki_title": "Noora Noor",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Noora Noor",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q1790291",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Noora_Noor_at_Notodden_Blues_Festival_2009.jpg/250px-Noora_Noor_at_Notodden_Blues_Festival_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Noora_Noor",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Noora_Noor_at_Notodden_Blues_Festival_2009.jpg/250px-Noora_Noor_at_Notodden_Blues_Festival_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 31833653,
+      "wiki_title": "Obenewa",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Obenewa",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q7074715",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Obenewa",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 66231001,
+      "wiki_title": "Old Fashioned Lover Boy",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Old Fashioned Lover Boy",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q104698331",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Old_Fashioned_Lover_Boy",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 3732214,
+      "wiki_title": "Omar Lye-Fook",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Omar Lye-Fook",
+      "aliases": [
+        "오마르 라이 푹"
+      ],
+      "description_en": "British singer, songwriter and actor (born 1968)",
+      "wikidata_id": "Q3351879",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Omar_Lye-Fook",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 4703
+    },
+    {
+      "wiki_page_id": 55552301,
+      "wiki_title": "Prudencesa Renfro",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Prudencesa Renfro",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q42132921",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Prudencesa_Renfro",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 1895336,
+      "wiki_title": "Rachelle Ferrell",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Rachelle Ferrell",
+      "aliases": [],
+      "description_en": "American vocalist and musician",
+      "wikidata_id": "Q470130",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Rachelle_Ferrelle_2011.jpg/250px-Rachelle_Ferrelle_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Rachelle_Ferrell",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Rachelle_Ferrelle_2011.jpg/250px-Rachelle_Ferrelle_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 51101507,
+      "wiki_title": "Rag'n'Bone Man",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Rag'n'Bone Man",
+      "aliases": [
+        "레그 앤 본 맨"
+      ],
+      "description_en": "British singer (born 1985)",
+      "wikidata_id": "Q26834366",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2017_RiP_-_Rag_n_Bone_Man_-_by_2eight_-_8SC1877.jpg/250px-2017_RiP_-_Rag_n_Bone_Man_-_by_2eight_-_8SC1877.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Rag%27n%27Bone_Man",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2017_RiP_-_Rag_n_Bone_Man_-_by_2eight_-_8SC1877.jpg/250px-2017_RiP_-_Rag_n_Bone_Man_-_by_2eight_-_8SC1877.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 5578858,
+      "wiki_title": "Raheem DeVaughn",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Raheem DeVaughn",
+      "aliases": [],
+      "description_en": "American singer-songwriter (born 1975)",
+      "wikidata_id": "Q1453398",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Raheem_DeVaughn_at_EssenceFest_2025_%28cropped%29.jpg/250px-Raheem_DeVaughn_at_EssenceFest_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Raheem_DeVaughn",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Raheem_DeVaughn_at_EssenceFest_2025_%28cropped%29.jpg/250px-Raheem_DeVaughn_at_EssenceFest_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 251791,
+      "wiki_title": "Rahsaan Patterson",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Rahsaan Patterson",
+      "aliases": [],
+      "description_en": "American singer and actor (born 1974)",
+      "wikidata_id": "Q7283563",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rahsaan_Patterson.jpg/250px-Rahsaan_Patterson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Rahsaan_Patterson",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rahsaan_Patterson.jpg/250px-Rahsaan_Patterson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "genius_id": 290493
+    },
+    {
+      "wiki_page_id": 53506570,
+      "wiki_title": "Ravyn Lenae",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Ravyn Lenae",
+      "aliases": [
+        "라빈 르네"
+      ],
+      "description_en": "American singer (born 1999)",
+      "wikidata_id": "Q28962463",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ravyn_Lenae_at_WWD_Style_Awards_2026.jpg/250px-Ravyn_Lenae_at_WWD_Style_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ravyn_Lenae",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 326173,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ravyn_Lenae_at_WWD_Style_Awards_2026.jpg/250px-Ravyn_Lenae_at_WWD_Style_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 40117276,
+      "wiki_title": "Reggie Sears",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Reggie Sears",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q15059467",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Reggie_King_Sears_promotional_portrait_2026.jpg/250px-Reggie_King_Sears_promotional_portrait_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Reggie_Sears",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Reggie_King_Sears_promotional_portrait_2026.jpg/250px-Reggie_King_Sears_promotional_portrait_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 1948226,
+      "wiki_title": "Remy Shand",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Remy Shand",
+      "aliases": [],
+      "description_en": "Canadian R&B/soul singer (born 1978)",
+      "wikidata_id": "Q1070770",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Remy_Shand",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 365749
+    },
+    {
+      "wiki_page_id": 2201486,
+      "wiki_title": "Rhian Benson",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Rhian Benson",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q7320503",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Rhian_Benson_Photo.png/250px-Rhian_Benson_Photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Rhian_Benson",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 385102,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Rhian_Benson_Photo.png/250px-Rhian_Benson_Photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 12821550,
+      "wiki_title": "Ryan Shaw",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Ryan Shaw",
+      "aliases": [],
+      "description_en": "American soul musician from Georgia (born 1980)",
+      "wikidata_id": "Q2932522",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ryan_Shaw_cropped.jpg/250px-Ryan_Shaw_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Ryan_Shaw",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 355592,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ryan_Shaw_cropped.jpg/250px-Ryan_Shaw_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 16547843,
+      "wiki_title": "Sam Sparro",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Sam Sparro",
+      "aliases": [
+        "샘 스패로"
+      ],
+      "description_en": "Australian singer and songwriter (born 1982)",
+      "wikidata_id": "Q703787",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sam_Sparro_in_November_2012_%28cropped_2%29.jpg/250px-Sam_Sparro_in_November_2012_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Sam_Sparro",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 12709,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sam_Sparro_in_November_2012_%28cropped_2%29.jpg/250px-Sam_Sparro_in_November_2012_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 12676974,
+      "wiki_title": "Sandy Green (singer)",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Sandy Green",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q6432404",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Sandy_Green_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 65340629,
+      "wiki_title": "Sault (band)",
+      "categories": [
+        "Category:Neo soul groups"
+      ],
+      "name": "Sault",
+      "aliases": [],
+      "description_en": "British R&B group",
+      "wikidata_id": "Q104771175",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Sault_(band)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 4172512,
+      "wiki_title": "Sharon Jones",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Sharon Jones",
+      "aliases": [
+        "샤론 존스"
+      ],
+      "description_en": "American soul and funk singer (1956–2016)",
+      "wikidata_id": "Q461256",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg/250px-Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Sharon_Jones",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg/250px-Sharon_Jones_%26_The_Dap-Kings_%40_Pori_Jazz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 48173814,
+      "wiki_title": "Simmy",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Simmy",
+      "aliases": [],
+      "description_en": "South African singer-songwriter",
+      "wikidata_id": "Q99237224",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Simmy",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 53679575,
+      "wiki_title": "Sir (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Sir",
+      "aliases": [],
+      "description_en": "American singer (born 1986)",
+      "wikidata_id": "Q48700345",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Sir_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 543892,
+      "wiki_title": "Solange Knowles",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Solange Knowles",
+      "aliases": [
+        "솔란지 놀스",
+        "솔란지 노울즈",
+        "솔란지 노울스",
+        "Solange"
+      ],
+      "description_en": "American singer and songwriter (born 1986)",
+      "wikidata_id": "Q231228",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg/250px-Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Solange_Knowles",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg/250px-Solange_Knowles%2C_Bonnaroo_Music_and_Arts_Festival_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 17111440,
+      "wiki_title": "Stephanie McKay",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Stephanie McKay",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q7608334",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Stephanie_McKay",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 2454357,
+      "wiki_title": "Stokley Williams",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Stokley Williams",
+      "aliases": [
+        "스토클리 윌리엄스"
+      ],
+      "description_en": "American musician (born 1967)",
+      "wikidata_id": "Q7618584",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/140218-F-VU439-229_Stokley_Williams%2C_Mint_Condition_lead_singer%2C_Transit_Center_at_Manas%2C_Kyrgyzstan%2C_2014.jpg/250px-140218-F-VU439-229_Stokley_Williams%2C_Mint_Condition_lead_singer%2C_Transit_Center_at_Manas%2C_Kyrgyzstan%2C_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Stokley_Williams",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/140218-F-VU439-229_Stokley_Williams%2C_Mint_Condition_lead_singer%2C_Transit_Center_at_Manas%2C_Kyrgyzstan%2C_2014.jpg/250px-140218-F-VU439-229_Stokley_Williams%2C_Mint_Condition_lead_singer%2C_Transit_Center_at_Manas%2C_Kyrgyzstan%2C_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2052504,
+      "wiki_title": "Sunshine Anderson",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Sunshine Anderson",
+      "aliases": [],
+      "description_en": "American singer (born 1974)",
+      "wikidata_id": "Q2745830",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Missouri_City_Juneteenth_2025_Sunshine_Anderson.jpg/250px-Missouri_City_Juneteenth_2025_Sunshine_Anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Sunshine_Anderson",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 9246,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Missouri_City_Juneteenth_2025_Sunshine_Anderson.jpg/250px-Missouri_City_Juneteenth_2025_Sunshine_Anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 11982353,
+      "wiki_title": "Sy Smith",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Sy Smith",
+      "aliases": [],
+      "description_en": "American singer (born 1974)",
+      "wikidata_id": "Q7659423",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Sy_Smith",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 42376342,
+      "wiki_title": "SZA",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "SZA",
+      "aliases": [
+        "SZA"
+      ],
+      "description_en": "American singer-songwriter (born 1989)",
+      "wikidata_id": "Q16210722",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg/250px-KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/SZA",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 41579,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg/250px-KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 74840460,
+      "wiki_title": "Tanerélle",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Tanerélle",
+      "aliases": [],
+      "description_en": "American singer and model",
+      "wikidata_id": "Q104531953",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Taner%C3%A9lle",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 2197748,
+      "wiki_title": "Teedra Moses",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Teedra Moses",
+      "aliases": [],
+      "description_en": "American singer (born 1975)",
+      "wikidata_id": "Q3492802",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TeedraMoses2019.png/250px-TeedraMoses2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Teedra_Moses",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 11242,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TeedraMoses2019.png/250px-TeedraMoses2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 4133929,
+      "wiki_title": "Terri Walker",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Terri Walker",
+      "aliases": [],
+      "description_en": "Musical artist",
+      "wikidata_id": "Q7703636",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Terri_Walker",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 1673543,
+      "wiki_title": "The Floacist",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "The Floacist",
+      "aliases": [],
+      "description_en": "English singer and spoken word artist",
+      "wikidata_id": "Q15512825",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Floetry.New_%28cropped%29_-_Natalie_Stewart.jpg/250px-Floetry.New_%28cropped%29_-_Natalie_Stewart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/The_Floacist",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Floetry.New_%28cropped%29_-_Natalie_Stewart.jpg/250px-Floetry.New_%28cropped%29_-_Natalie_Stewart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 21644818,
+      "wiki_title": "The Soul of John Black",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "The Soul of John Black",
+      "aliases": [],
+      "description_en": "",
+      "wikidata_id": "Q7765366",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/The_Soul_of_John_Black",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 951839,
+      "wiki_title": "Tweet (singer)",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Tweet",
+      "aliases": [],
+      "description_en": "American singer (born 1971)",
+      "wikidata_id": "Q267265",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tweet2011.png/250px-Tweet2011.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Tweet_(singer)",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tweet2011.png/250px-Tweet2011.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 2225774,
+      "wiki_title": "Van Hunt",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Van Hunt",
+      "aliases": [],
+      "description_en": "American singer, songwriter and record producer (born 1970)",
+      "wikidata_id": "Q7913444",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Van_Hunt_Levitt_Pavilion_Pasadena.jpg/250px-Van_Hunt_Levitt_Pavilion_Pasadena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Van_Hunt",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Van_Hunt_Levitt_Pavilion_Pasadena.jpg/250px-Van_Hunt_Levitt_Pavilion_Pasadena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 8529809,
+      "wiki_title": "Vikter Duplaix",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Vikter Duplaix",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q4011632",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Vikter_Duplaix",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 2198461,
+      "wiki_title": "Vivian Green",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Vivian Green",
+      "aliases": [],
+      "description_en": "American singer-songwriter",
+      "wikidata_id": "Q2529072",
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Vivian_Green",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    },
+    {
+      "wiki_page_id": 13767223,
+      "wiki_title": "Von Iva",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Von Iva",
+      "aliases": [],
+      "description_en": "American electro soul-punk group",
+      "wikidata_id": "Q7941460",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jillian_Iva_of_the_group_Von_Iva_performing_live_at_Cake_Shop%2C_NYC.jpg/250px-Jillian_Iva_of_the_group_Von_Iva_performing_live_at_Cake_Shop%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Von_Iva",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jillian_Iva_of_the_group_Von_Iva_performing_live_at_Cake_Shop%2C_NYC.jpg/250px-Jillian_Iva_of_the_group_Von_Iva_performing_live_at_Cake_Shop%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 3070083,
+      "wiki_title": "Will Downing",
+      "categories": [
+        "Category:American neo soul singers"
+      ],
+      "name": "Will Downing",
+      "aliases": [],
+      "description_en": "American singer and songwriter (born 1963)",
+      "wikidata_id": "Q3568284",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Will_Downing_2019.png/250px-Will_Downing_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Will_Downing",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "genius_numeric_id": 358671,
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Will_Downing_2019.png/250px-Will_Downing_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 53752321,
+      "wiki_title": "Yaa Yaa",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Yaa Yaa",
+      "aliases": [],
+      "description_en": "Ghanaian singer (born 1990)",
+      "wikidata_id": "Q29353401",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Yaa_Yaa.jpg/250px-Yaa_Yaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "classification_source": "https://en.wikipedia.org/wiki/Yaa_Yaa",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul",
+      "representative_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Yaa_Yaa.jpg/250px-Yaa_Yaa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "wiki_page_id": 81480179,
+      "wiki_title": "Yazmin Lacey",
+      "categories": [
+        "Category:Neo soul singers"
+      ],
+      "name": "Yazmin Lacey",
+      "aliases": [],
+      "description_en": "",
+      "wikidata_id": null,
+      "image_url": null,
+      "classification_source": "https://en.wikipedia.org/wiki/Yazmin_Lacey",
+      "classification_basis": "위키백과 Neo Soul 분류에 등재",
+      "genre": "Neo Soul"
+    }
+  ]
+}

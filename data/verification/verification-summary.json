@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-21",
+  "automated_tests": 24,
+  "unit_and_app_tests_passed": true,
+  "dependency_check_passed": true,
+  "collections": {
+    "song_meta": 205,
+    "music_docs": 12
+  },
+  "metadata_index": {
+    "collection": "song_meta",
+    "input_count": 205,
+    "matched_count": 205,
+    "collection_count": 205,
+    "input_fingerprint": "55f7038eecbb16330328bd51df4f17086b88637f6e3b51b447238537518a74de",
+    "embedding_model": "text-embedding-3-small",
+    "verified": true
+  },
+  "metadata_reindex": {
+    "first": {
+      "collection": "song_meta",
+      "input_count": 205,
+      "matched_count": 205,
+      "collection_count": 205,
+      "input_fingerprint": "55f7038eecbb16330328bd51df4f17086b88637f6e3b51b447238537518a74de",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "second": {
+      "collection": "song_meta",
+      "input_count": 205,
+      "matched_count": 205,
+      "collection_count": 205,
+      "input_fingerprint": "55f7038eecbb16330328bd51df4f17086b88637f6e3b51b447238537518a74de",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "idempotent": true
+  },
+  "browser_smoke_test": "Brown Sugar selection, question, answer and cited-source display verified",
+  "known_remaining": [
+    "Genius terms review",
+    "more question accuracy review",
+    "advanced features selection",
+    "peer checklist",
+    "submission screenshots and package"
+  ]
+}

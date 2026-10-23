@@ -1,0 +1,12 @@
+{
+  "songs": 205,
+  "album_covers": 196,
+  "song_image_fallbacks": 9,
+  "korean_descriptions_cached": 51,
+  "no_description_korean_notices": 154,
+  "tests_passed": 26,
+  "browser_verified": [
+    "Brown Sugar: album artwork and Korean description",
+    "Untitled (How Does It Feel): different cover/background after selection"
+  ]
+}

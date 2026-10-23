@@ -1,0 +1,126 @@
+{
+  "matched": [
+    {
+      "song_id": "genius:31317",
+      "title": "Break Ups 2 Make Ups",
+      "first_date": "1999-02-27",
+      "entry_rank": 98,
+      "last_date": "1999-03-06",
+      "peak": 98,
+      "peak_dates": [
+        "1999-02-27"
+      ],
+      "observed_weeks": 2,
+      "longest_consecutive_weeks": 2,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:32228",
+      "title": "Me and Those Dreamin’ Eyes of Mine",
+      "first_date": "1996-10-05",
+      "entry_rank": 78,
+      "last_date": "1996-11-09",
+      "peak": 74,
+      "peak_dates": [
+        "1996-10-12",
+        "1996-10-19"
+      ],
+      "observed_weeks": 6,
+      "longest_consecutive_weeks": 6,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:32482",
+      "title": "Lady",
+      "first_date": "1996-03-02",
+      "entry_rank": 67,
+      "last_date": "1996-07-13",
+      "peak": 10,
+      "peak_dates": [
+        "1996-03-30"
+      ],
+      "observed_weeks": 20,
+      "longest_consecutive_weeks": 20,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:32491",
+      "title": "Left & Right",
+      "first_date": "1999-12-11",
+      "entry_rank": 93,
+      "last_date": "2000-01-08",
+      "peak": 70,
+      "peak_dates": [
+        "2000-01-01"
+      ],
+      "observed_weeks": 5,
+      "longest_consecutive_weeks": 5,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:32841",
+      "title": "Brown Sugar",
+      "first_date": "1995-07-01",
+      "entry_rank": 77,
+      "last_date": "1995-11-11",
+      "peak": 27,
+      "peak_dates": [
+        "1995-08-19",
+        "1995-08-26"
+      ],
+      "observed_weeks": 20,
+      "longest_consecutive_weeks": 20,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:79941",
+      "title": "Untitled (How Does It Feel)",
+      "first_date": "2000-01-22",
+      "entry_rank": 77,
+      "last_date": "2000-05-13",
+      "peak": 25,
+      "peak_dates": [
+        "2000-02-19",
+        "2000-02-26"
+      ],
+      "observed_weeks": 17,
+      "longest_consecutive_weeks": 17,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:419956",
+      "title": "Cruisin’",
+      "first_date": "1995-11-04",
+      "entry_rank": 89,
+      "last_date": "1996-03-02",
+      "peak": 53,
+      "peak_dates": [
+        "1995-12-02",
+        "1995-12-09",
+        "1995-12-30",
+        "1996-01-06",
+        "1996-01-13"
+      ],
+      "observed_weeks": 18,
+      "longest_consecutive_weeks": 18,
+      "runs": 1
+    },
+    {
+      "song_id": "genius:997205",
+      "title": "Be Here",
+      "first_date": "2002-04-27",
+      "entry_rank": 99,
+      "last_date": "2002-05-04",
+      "peak": 99,
+      "peak_dates": [
+        "2002-04-27"
+      ],
+      "observed_weeks": 2,
+      "longest_consecutive_weeks": 2,
+      "runs": 1
+    }
+  ],
+  "brown_sugar_release_weeks": 12,
+  "period_sources": 13,
+  "passed": true
+}

@@ -1,0 +1,893 @@
+{
+  "project": "ai_pjt_02_song tracking",
+  "checked_at": "2026-10-23T16:37:07.906763+09:00",
+  "python": "3.12.10",
+  "python_tests": 124,
+  "python_seconds": 64.671,
+  "javascript_tests": 5,
+  "tests": [
+    {
+      "name": "test_date_precision_is_preserved_and_impossible_dates_are_rejected",
+      "case": "test_albums.AlbumTests.test_date_precision_is_preserved_and_impossible_dates_are_rejected",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_album_can_be_enriched_without_changing_song_release",
+      "case": "test_albums.AlbumTests.test_missing_album_can_be_enriched_without_changing_song_release",
+      "status": "ok"
+    },
+    {
+      "name": "test_old_snapshot_cannot_replace_changed_album_edition",
+      "case": "test_albums.AlbumTests.test_old_snapshot_cannot_replace_changed_album_edition",
+      "status": "ok"
+    },
+    {
+      "name": "test_song_release_date_is_not_used_as_album_release_date",
+      "case": "test_albums.AlbumTests.test_song_release_date_is_not_used_as_album_release_date",
+      "status": "ok"
+    },
+    {
+      "name": "test_discovery_rejects_fabricated_ids_and_quotes",
+      "case": "test_answers.AnswerTests.test_discovery_rejects_fabricated_ids_and_quotes",
+      "status": "ok"
+    },
+    {
+      "name": "test_invalid_evidence_claim_is_not_rendered",
+      "case": "test_answers.AnswerTests.test_invalid_evidence_claim_is_not_rendered",
+      "status": "ok"
+    },
+    {
+      "name": "test_langgraph_has_two_business_nodes",
+      "case": "test_answers.AnswerTests.test_langgraph_has_two_business_nodes",
+      "status": "ok"
+    },
+    {
+      "name": "test_model_cannot_inject_extra_citation_number",
+      "case": "test_answers.AnswerTests.test_model_cannot_inject_extra_citation_number",
+      "status": "ok"
+    },
+    {
+      "name": "test_only_cited_evidence_is_shown",
+      "case": "test_answers.AnswerTests.test_only_cited_evidence_is_shown",
+      "status": "ok"
+    },
+    {
+      "name": "test_release_date_conflict_preserves_both_source_records",
+      "case": "test_answers.AnswerTests.test_release_date_conflict_preserves_both_source_records",
+      "status": "ok"
+    },
+    {
+      "name": "test_retrieval_filters_other_song_and_deduplicates",
+      "case": "test_answers.AnswerTests.test_retrieval_filters_other_song_and_deduplicates",
+      "status": "ok"
+    },
+    {
+      "name": "test_unknown_answer_is_not_an_uncited_model_assertion",
+      "case": "test_answers.AnswerTests.test_unknown_answer_is_not_an_uncited_model_assertion",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_exploration_shows_full_directory_without_registered_section",
+      "case": "test_app.AppTests.test_artist_exploration_shows_full_directory_without_registered_section",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_information_opens_wikipedia_inside_app",
+      "case": "test_app.AppTests.test_artist_information_opens_wikipedia_inside_app",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_library_filters_alias_and_opens_existing_song_format",
+      "case": "test_app.AppTests.test_artist_library_filters_alias_and_opens_existing_song_format",
+      "status": "ok"
+    },
+    {
+      "name": "test_autocomplete_selection_opens_saved_artist_without_fetching",
+      "case": "test_app.AppTests.test_autocomplete_selection_opens_saved_artist_without_fetching",
+      "status": "ok"
+    },
+    {
+      "name": "test_chat_history_is_separated_by_song",
+      "case": "test_app.AppTests.test_chat_history_is_separated_by_song",
+      "status": "ok"
+    },
+    {
+      "name": "test_discovery_result_opens_its_song_conversation",
+      "case": "test_app.AppTests.test_discovery_result_opens_its_song_conversation",
+      "status": "ok"
+    },
+    {
+      "name": "test_english_question_uses_english_spinner",
+      "case": "test_app.AppTests.test_english_question_uses_english_spinner",
+      "status": "ok"
+    },
+    {
+      "name": "test_explicit_refresh_failure_keeps_library_and_does_not_show_raw_error",
+      "case": "test_app.AppTests.test_explicit_refresh_failure_keeps_library_and_does_not_show_raw_error",
+      "status": "ok"
+    },
+    {
+      "name": "test_first_page_is_artist_search_without_song_or_database_work",
+      "case": "test_app.AppTests.test_first_page_is_artist_search_without_song_or_database_work",
+      "status": "ok"
+    },
+    {
+      "name": "test_home_search_connects_to_existing_artist_library",
+      "case": "test_app.AppTests.test_home_search_connects_to_existing_artist_library",
+      "status": "ok"
+    },
+    {
+      "name": "test_invalid_question_is_displayed_without_generation_or_spinner",
+      "case": "test_app.AppTests.test_invalid_question_is_displayed_without_generation_or_spinner",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_index_disables_chat",
+      "case": "test_app.AppTests.test_missing_index_disables_chat",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_key_disables_chat_without_showing_exception",
+      "case": "test_app.AppTests.test_missing_key_disables_chat_without_showing_exception",
+      "status": "ok"
+    },
+    {
+      "name": "test_navigation_only_uses_song_cover_on_conversation_page",
+      "case": "test_app.AppTests.test_navigation_only_uses_song_cover_on_conversation_page",
+      "status": "ok"
+    },
+    {
+      "name": "test_uncached_artist_selection_does_not_fetch_genius_or_generate_embeddings",
+      "case": "test_app.AppTests.test_uncached_artist_selection_does_not_fetch_genius_or_generate_embeddings",
+      "status": "ok"
+    },
+    {
+      "name": "test_all_pages_subcategories_and_groups_are_deduplicated",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_all_pages_subcategories_and_groups_are_deduplicated",
+      "status": "ok"
+    },
+    {
+      "name": "test_category_refresh_cannot_expand_curated_public_search",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_category_refresh_cannot_expand_curated_public_search",
+      "status": "ok"
+    },
+    {
+      "name": "test_directory_refresh_keeps_original_portrait_and_backfills_missing",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_directory_refresh_keeps_original_portrait_and_backfills_missing",
+      "status": "ok"
+    },
+    {
+      "name": "test_empty_or_partial_refresh_preserves_previous_snapshot",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_empty_or_partial_refresh_preserves_previous_snapshot",
+      "status": "ok"
+    },
+    {
+      "name": "test_matching_artist_can_be_found_after_first_search_page",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_matching_artist_can_be_found_after_first_search_page",
+      "status": "ok"
+    },
+    {
+      "name": "test_numeric_id_and_korean_wikidata_alias_are_collected",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_numeric_id_and_korean_wikidata_alias_are_collected",
+      "status": "ok"
+    },
+    {
+      "name": "test_registered_identity_and_aliases_are_kept",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_registered_identity_and_aliases_are_kept",
+      "status": "ok"
+    },
+    {
+      "name": "test_repeated_continuation_is_rejected",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_repeated_continuation_is_rejected",
+      "status": "ok"
+    },
+    {
+      "name": "test_unrelated_genius_search_hit_is_not_assigned",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_unrelated_genius_search_hit_is_not_assigned",
+      "status": "ok"
+    },
+    {
+      "name": "test_verified_policy_hides_unlinked_or_unverified_artists_everywhere",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_verified_policy_hides_unlinked_or_unverified_artists_everywhere",
+      "status": "ok"
+    },
+    {
+      "name": "test_wikipedia_disambiguation_uses_verified_id_without_name_search",
+      "case": "test_artist_directory.ArtistDirectoryTests.test_wikipedia_disambiguation_uses_verified_id_without_name_search",
+      "status": "ok"
+    },
+    {
+      "name": "test_band_note_does_not_leak_into_shared_solo_article_cache",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_band_note_does_not_leak_into_shared_solo_article_cache",
+      "status": "ok"
+    },
+    {
+      "name": "test_cached_profile_is_available_without_network_after_failure",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_cached_profile_is_available_without_network_after_failure",
+      "status": "ok"
+    },
+    {
+      "name": "test_every_visible_artist_has_verified_article_identity",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_every_visible_artist_has_verified_article_identity",
+      "status": "ok"
+    },
+    {
+      "name": "test_korean_article_is_used_via_verified_language_link",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_korean_article_is_used_via_verified_language_link",
+      "status": "ok"
+    },
+    {
+      "name": "test_korean_network_failure_falls_back_to_verified_english",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_korean_network_failure_falls_back_to_verified_english",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_wrong_identity_and_disambiguation_are_rejected",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_missing_wrong_identity_and_disambiguation_are_rejected",
+      "status": "ok"
+    },
+    {
+      "name": "test_very_short_korean_stub_uses_richer_english_introduction",
+      "case": "test_artist_wikipedia.ArtistWikipediaTests.test_very_short_korean_stub_uses_richer_english_introduction",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_alias_and_song_scope_respect_roles",
+      "case": "test_catalog.CatalogTests.test_artist_alias_and_song_scope_respect_roles",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_portrait_survives_api_updates_and_missing_images",
+      "case": "test_catalog.CatalogTests.test_artist_portrait_survives_api_updates_and_missing_images",
+      "status": "ok"
+    },
+    {
+      "name": "test_complete_import_is_noop_and_invalid_next_page_does_not_commit",
+      "case": "test_catalog.CatalogTests.test_complete_import_is_noop_and_invalid_next_page_does_not_commit",
+      "status": "ok"
+    },
+    {
+      "name": "test_merge_preserves_old_songs_and_unions_roles_without_duplicates",
+      "case": "test_catalog.CatalogTests.test_merge_preserves_old_songs_and_unions_roles_without_duplicates",
+      "status": "ok"
+    },
+    {
+      "name": "test_new_song_is_indexed_lazily_and_existing_document_is_reused",
+      "case": "test_catalog.CatalogTests.test_new_song_is_indexed_lazily_and_existing_document_is_reused",
+      "status": "ok"
+    },
+    {
+      "name": "test_page_import_checks_roles_and_advances_after_success",
+      "case": "test_catalog.CatalogTests.test_page_import_checks_roles_and_advances_after_success",
+      "status": "ok"
+    },
+    {
+      "name": "test_partial_request_failure_leaves_catalog_and_cursor_unchanged",
+      "case": "test_catalog.CatalogTests.test_partial_request_failure_leaves_catalog_and_cursor_unchanged",
+      "status": "ok"
+    },
+    {
+      "name": "test_registration_requires_basis_and_uses_verified_genius_identity",
+      "case": "test_catalog.CatalogTests.test_registration_requires_basis_and_uses_verified_genius_identity",
+      "status": "ok"
+    },
+    {
+      "name": "test_registration_retains_directory_portrait_instead_of_genius_image",
+      "case": "test_catalog.CatalogTests.test_registration_retains_directory_portrait_instead_of_genius_image",
+      "status": "ok"
+    },
+    {
+      "name": "test_artwork_and_html_are_validated",
+      "case": "test_chart_catalog.ChartCatalogTests.test_artwork_and_html_are_validated",
+      "status": "ok"
+    },
+    {
+      "name": "test_cards_reach_rank_100_and_search_without_tables",
+      "case": "test_chart_catalog.ChartCatalogTests.test_cards_reach_rank_100_and_search_without_tables",
+      "status": "ok"
+    },
+    {
+      "name": "test_entire_week_and_non_catalog_history_are_available",
+      "case": "test_chart_catalog.ChartCatalogTests.test_entire_week_and_non_catalog_history_are_available",
+      "status": "ok"
+    },
+    {
+      "name": "test_metadata_network_failure_keeps_chart_available",
+      "case": "test_chart_catalog.ChartCatalogTests.test_metadata_network_failure_keeps_chart_available",
+      "status": "ok"
+    },
+    {
+      "name": "test_metadata_search_fetches_verified_detail_and_caches",
+      "case": "test_chart_catalog.ChartCatalogTests.test_metadata_search_fetches_verified_detail_and_caches",
+      "status": "ok"
+    },
+    {
+      "name": "test_multiple_candidates_do_not_choose_first",
+      "case": "test_chart_catalog.ChartCatalogTests.test_multiple_candidates_do_not_choose_first",
+      "status": "ok"
+    },
+    {
+      "name": "test_period_filters_real_rank_statistics_and_detail_history",
+      "case": "test_chart_catalog.ChartCatalogTests.test_period_filters_real_rank_statistics_and_detail_history",
+      "status": "ok"
+    },
+    {
+      "name": "test_period_switch_updates_visible_summary_and_actual_week",
+      "case": "test_chart_catalog.ChartCatalogTests.test_period_switch_updates_visible_summary_and_actual_week",
+      "status": "ok"
+    },
+    {
+      "name": "test_versions_and_artist_substrings_are_not_matched",
+      "case": "test_chart_catalog.ChartCatalogTests.test_versions_and_artist_substrings_are_not_matched",
+      "status": "ok"
+    },
+    {
+      "name": "test_mixed_period_shows_only_verified_week_and_no_unknown_placeholder",
+      "case": "test_chart_week_visibility.ChartWeekVisibilityTests.test_mixed_period_shows_only_verified_week_and_no_unknown_placeholder",
+      "status": "ok"
+    },
+    {
+      "name": "test_only_confirmed_hot100_ranks_remain_in_original_date_order",
+      "case": "test_chart_week_visibility.ChartWeekVisibilityTests.test_only_confirmed_hot100_ranks_remain_in_original_date_order",
+      "status": "ok"
+    },
+    {
+      "name": "test_unconfirmed_period_has_no_weekly_records_expander",
+      "case": "test_chart_week_visibility.ChartWeekVisibilityTests.test_unconfirmed_period_has_no_weekly_records_expander",
+      "status": "ok"
+    },
+    {
+      "name": "test_chart_route_skips_document_search_and_generation",
+      "case": "test_charts.ChartTests.test_chart_route_skips_document_search_and_generation",
+      "status": "ok"
+    },
+    {
+      "name": "test_dates_and_unsupported_ranges_are_explicit",
+      "case": "test_charts.ChartTests.test_dates_and_unsupported_ranges_are_explicit",
+      "status": "ok"
+    },
+    {
+      "name": "test_incomplete_week_reported_and_manual_match_requires_evidence",
+      "case": "test_charts.ChartTests.test_incomplete_week_reported_and_manual_match_requires_evidence",
+      "status": "ok"
+    },
+    {
+      "name": "test_live_version_does_not_inherit_original_history",
+      "case": "test_charts.ChartTests.test_live_version_does_not_inherit_original_history",
+      "status": "ok"
+    },
+    {
+      "name": "test_observed_statistics_ignore_reported_totals_and_split_reentry",
+      "case": "test_charts.ChartTests.test_observed_statistics_ignore_reported_totals_and_split_reentry",
+      "status": "ok"
+    },
+    {
+      "name": "test_period_statistics_and_english_sources",
+      "case": "test_charts.ChartTests.test_period_statistics_and_english_sources",
+      "status": "ok"
+    },
+    {
+      "name": "test_reimport_idempotent_and_invalid_import_preserves_database",
+      "case": "test_charts.ChartTests.test_reimport_idempotent_and_invalid_import_preserves_database",
+      "status": "ok"
+    },
+    {
+      "name": "test_release_window_and_top_ten_use_weekly_sources",
+      "case": "test_charts.ChartTests.test_release_window_and_top_ten_use_weekly_sources",
+      "status": "ok"
+    },
+    {
+      "name": "test_artist_photo_or_unverified_genius_art_is_never_used",
+      "case": "test_covers.OfficialCoverTests.test_artist_photo_or_unverified_genius_art_is_never_used",
+      "status": "ok"
+    },
+    {
+      "name": "test_local_verified_image_works_without_remote_image_requests",
+      "case": "test_covers.OfficialCoverTests.test_local_verified_image_works_without_remote_image_requests",
+      "status": "ok"
+    },
+    {
+      "name": "test_untrusted_hosts_are_rejected_even_if_manifest_claims_verified",
+      "case": "test_covers.OfficialCoverTests.test_untrusted_hosts_are_rejected_even_if_manifest_claims_verified",
+      "status": "ok"
+    },
+    {
+      "name": "test_verified_cover_is_high_resolution_and_waits_for_prepared_image",
+      "case": "test_covers.OfficialCoverTests.test_verified_cover_is_high_resolution_and_waits_for_prepared_image",
+      "status": "ok"
+    },
+    {
+      "name": "test_wrong_album_edition_or_artist_cannot_reuse_a_cached_cover",
+      "case": "test_covers.OfficialCoverTests.test_wrong_album_edition_or_artist_cannot_reuse_a_cached_cover",
+      "status": "ok"
+    },
+    {
+      "name": "test_manual_genius_registration_cannot_bypass_reviewed_list",
+      "case": "test_curation.CurationTests.test_manual_genius_registration_cannot_bypass_reviewed_list",
+      "status": "ok"
+    },
+    {
+      "name": "test_public_directory_and_autocomplete_payload_exclude_broad_genre_candidates",
+      "case": "test_curation.CurationTests.test_public_directory_and_autocomplete_payload_exclude_broad_genre_candidates",
+      "status": "ok"
+    },
+    {
+      "name": "test_saving_visible_artist_preserves_archived_registry_entries",
+      "case": "test_curation.CurationTests.test_saving_visible_artist_preserves_archived_registry_entries",
+      "status": "ok"
+    },
+    {
+      "name": "test_song_scope_preserves_core_features_but_not_unrelated_archived_songs",
+      "case": "test_curation.CurationTests.test_song_scope_preserves_core_features_but_not_unrelated_archived_songs",
+      "status": "ok"
+    },
+    {
+      "name": "test_unknown_and_wrong_verified_id_do_not_pass_name_match",
+      "case": "test_curation.CurationTests.test_unknown_and_wrong_verified_id_do_not_pass_name_match",
+      "status": "ok"
+    },
+    {
+      "name": "test_ambiguous_name_fragment_is_not_assigned_to_one_person",
+      "case": "test_discovery.DiscoveryTests.test_ambiguous_name_fragment_is_not_assigned_to_one_person",
+      "status": "ok"
+    },
+    {
+      "name": "test_badu_aliases_keep_primary_feature_and_writer_credits",
+      "case": "test_discovery.DiscoveryTests.test_badu_aliases_keep_primary_feature_and_writer_credits",
+      "status": "ok"
+    },
+    {
+      "name": "test_description_mentions_do_not_count_as_participation",
+      "case": "test_discovery.DiscoveryTests.test_description_mentions_do_not_count_as_participation",
+      "status": "ok"
+    },
+    {
+      "name": "test_extra_year_album_negation_and_multiple_roles_use_full_condition",
+      "case": "test_discovery.DiscoveryTests.test_extra_year_album_negation_and_multiple_roles_use_full_condition",
+      "status": "ok"
+    },
+    {
+      "name": "test_partial_and_longer_names_are_not_guessed",
+      "case": "test_discovery.DiscoveryTests.test_partial_and_longer_names_are_not_guessed",
+      "status": "ok"
+    },
+    {
+      "name": "test_premier_aliases_return_same_complete_ordered_songs",
+      "case": "test_discovery.DiscoveryTests.test_premier_aliases_return_same_complete_ordered_songs",
+      "status": "ok"
+    },
+    {
+      "name": "test_role_conditions_are_preserved_across_languages",
+      "case": "test_discovery.DiscoveryTests.test_role_conditions_are_preserved_across_languages",
+      "status": "ok"
+    },
+    {
+      "name": "test_feature_membership_uses_id_and_not_name",
+      "case": "test_domain.DomainTests.test_feature_membership_uses_id_and_not_name",
+      "status": "ok"
+    },
+    {
+      "name": "test_genius_description_placeholder_is_missing",
+      "case": "test_domain.DomainTests.test_genius_description_placeholder_is_missing",
+      "status": "ok"
+    },
+    {
+      "name": "test_joint_primary_and_partial_release_date",
+      "case": "test_domain.DomainTests.test_joint_primary_and_partial_release_date",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_feature_field_is_not_invented",
+      "case": "test_domain.DomainTests.test_missing_feature_field_is_not_invented",
+      "status": "ok"
+    },
+    {
+      "name": "test_pagination_follows_next_page",
+      "case": "test_domain.DomainTests.test_pagination_follows_next_page",
+      "status": "ok"
+    },
+    {
+      "name": "test_rebuild_deduplicates_and_does_not_append",
+      "case": "test_domain.DomainTests.test_rebuild_deduplicates_and_does_not_append",
+      "status": "ok"
+    },
+    {
+      "name": "test_repeated_page_fails_instead_of_looping",
+      "case": "test_domain.DomainTests.test_repeated_page_fails_instead_of_looping",
+      "status": "ok"
+    },
+    {
+      "name": "test_missing_translation_id_does_not_write_false_success",
+      "case": "test_localization.LocalizationTests.test_missing_translation_id_does_not_write_false_success",
+      "status": "ok"
+    },
+    {
+      "name": "test_translation_is_cached_and_original_is_preserved",
+      "case": "test_localization.LocalizationTests.test_translation_is_cached_and_original_is_preserved",
+      "status": "ok"
+    },
+    {
+      "name": "test_ambiguous_artist_is_rejected",
+      "case": "test_music_catalog.MusicCatalogTests.test_ambiguous_artist_is_rejected",
+      "status": "ok"
+    },
+    {
+      "name": "test_failed_provider_does_not_advance_cursor_or_change_songs",
+      "case": "test_music_catalog.MusicCatalogTests.test_failed_provider_does_not_advance_cursor_or_change_songs",
+      "status": "ok"
+    },
+    {
+      "name": "test_genius_failure_automatically_uses_other_provider",
+      "case": "test_music_catalog.MusicCatalogTests.test_genius_failure_automatically_uses_other_provider",
+      "status": "ok"
+    },
+    {
+      "name": "test_low_coverage_uses_alternative_without_waiting_for_genius",
+      "case": "test_music_catalog.MusicCatalogTests.test_low_coverage_uses_alternative_without_waiting_for_genius",
+      "status": "ok"
+    },
+    {
+      "name": "test_same_title_live_and_other_artists_not_conflated",
+      "case": "test_music_catalog.MusicCatalogTests.test_same_title_live_and_other_artists_not_conflated",
+      "status": "ok"
+    },
+    {
+      "name": "test_two_pages_add_unique_tracks_preserve_genius_and_real_sources",
+      "case": "test_music_catalog.MusicCatalogTests.test_two_pages_add_unique_tracks_preserve_genius_and_real_sources",
+      "status": "ok"
+    },
+    {
+      "name": "test_english_question_sets_generation_language_and_citations",
+      "case": "test_questions.QuestionTests.test_english_question_sets_generation_language_and_citations",
+      "status": "ok"
+    },
+    {
+      "name": "test_english_unknown_and_release_date_notices",
+      "case": "test_questions.QuestionTests.test_english_unknown_and_release_date_notices",
+      "status": "ok"
+    },
+    {
+      "name": "test_invalid_inputs_do_not_call_llm_or_database",
+      "case": "test_questions.QuestionTests.test_invalid_inputs_do_not_call_llm_or_database",
+      "status": "ok"
+    },
+    {
+      "name": "test_jamo_keyboard_fragments_and_symbols_are_rejected",
+      "case": "test_questions.QuestionTests.test_jamo_keyboard_fragments_and_symbols_are_rejected",
+      "status": "ok"
+    },
+    {
+      "name": "test_semantic_gibberish_is_rejected_before_search",
+      "case": "test_questions.QuestionTests.test_semantic_gibberish_is_rejected_before_search",
+      "status": "ok"
+    },
+    {
+      "name": "test_short_words_music_acronyms_and_mixed_questions_are_allowed",
+      "case": "test_questions.QuestionTests.test_short_words_music_acronyms_and_mixed_questions_are_allowed",
+      "status": "ok"
+    },
+    {
+      "name": "test_actual_chroma_upsert_reindex_and_document_matching",
+      "case": "test_rag_preparation.PreparationTests.test_actual_chroma_upsert_reindex_and_document_matching",
+      "status": "ok"
+    },
+    {
+      "name": "test_embedding_cache_reorders_response_and_reuses_vectors",
+      "case": "test_rag_preparation.PreparationTests.test_embedding_cache_reorders_response_and_reuses_vectors",
+      "status": "ok"
+    },
+    {
+      "name": "test_gms_key_never_falls_back_to_genius_or_openai_key",
+      "case": "test_rag_preparation.PreparationTests.test_gms_key_never_falls_back_to_genius_or_openai_key",
+      "status": "ok"
+    },
+    {
+      "name": "test_pipeline_cache_rechunk_and_cross_song_isolation",
+      "case": "test_rag_preparation.PreparationTests.test_pipeline_cache_rechunk_and_cross_song_isolation",
+      "status": "ok"
+    },
+    {
+      "name": "test_query_always_includes_selected_song",
+      "case": "test_rag_preparation.PreparationTests.test_query_always_includes_selected_song",
+      "status": "ok"
+    },
+    {
+      "name": "test_chordu_is_preferred_over_theorytab_with_direct_song_page",
+      "case": "test_song_links.SongLinksTests.test_chordu_is_preferred_over_theorytab_with_direct_song_page",
+      "status": "ok"
+    },
+    {
+      "name": "test_confirmed_versions_open_watch_page_and_missing_version_is_hidden",
+      "case": "test_song_links.SongLinksTests.test_confirmed_versions_open_watch_page_and_missing_version_is_hidden",
+      "status": "ok"
+    },
+    {
+      "name": "test_invalid_chordu_target_falls_back_to_verified_theorytab",
+      "case": "test_song_links.SongLinksTests.test_invalid_chordu_target_falls_back_to_verified_theorytab",
+      "status": "ok"
+    },
+    {
+      "name": "test_only_two_youtube_versions_and_no_search_fallback",
+      "case": "test_song_links.SongLinksTests.test_only_two_youtube_versions_and_no_search_fallback",
+      "status": "ok"
+    },
+    {
+      "name": "test_theorytab_only_links_verified_view_pages_and_rejects_search",
+      "case": "test_song_links.SongLinksTests.test_theorytab_only_links_verified_view_pages_and_rejects_search",
+      "status": "ok"
+    },
+    {
+      "name": "test_url_validation_and_rendering_do_not_allow_injected_html",
+      "case": "test_song_links.SongLinksTests.test_url_validation_and_rendering_do_not_allow_injected_html",
+      "status": "ok"
+    },
+    {
+      "name": "test_wrong_artist_covers_and_wrong_versions_are_rejected",
+      "case": "test_song_links.SongLinksTests.test_wrong_artist_covers_and_wrong_versions_are_rejected",
+      "status": "ok"
+    }
+  ],
+  "test_modules": {
+    "test_albums": 4,
+    "test_answers": 8,
+    "test_app": 15,
+    "test_artist_directory": 11,
+    "test_artist_wikipedia": 7,
+    "test_catalog": 9,
+    "test_chart_catalog": 9,
+    "test_chart_week_visibility": 3,
+    "test_charts": 8,
+    "test_covers": 5,
+    "test_curation": 5,
+    "test_discovery": 7,
+    "test_domain": 7,
+    "test_localization": 2,
+    "test_music_catalog": 6,
+    "test_questions": 6,
+    "test_rag_preparation": 5,
+    "test_song_links": 7
+  },
+  "raw_songs": 1047,
+  "raw_unique_ids": 1047,
+  "public_songs": 962,
+  "raw_with_description": 317,
+  "public_with_description": 234,
+  "raw_with_source": 1047,
+  "public_with_source": 962,
+  "raw_featured": 187,
+  "public_featured": 166,
+  "collections": {
+    "song_meta": 1047,
+    "music_docs": 218
+  },
+  "document_source_types": {
+    "genius_api_document": 5,
+    "wikipedia": 213
+  },
+  "raw_index_text_matches": 1047,
+  "public_index_text_matches": 962,
+  "artists": [
+    "Amel Larrieux",
+    "Angie Stone",
+    "Bilal",
+    "Dwele",
+    "D’Angelo",
+    "D’Angelo and the Vanguard",
+    "Eric Roberson",
+    "Erykah Badu",
+    "Floetry",
+    "Goapele",
+    "India.Arie",
+    "Jill Scott",
+    "Lauryn Hill",
+    "Ledisi",
+    "Maxwell",
+    "Musiq Soulchild",
+    "Omar (UK)",
+    "Raheem DeVaughn",
+    "Rahsaan Patterson"
+  ],
+  "artist_profiles": [
+    {
+      "artist": "Amel Larrieux",
+      "page_id": 1354030,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Amel_Larrieux",
+      "shared_article": false
+    },
+    {
+      "artist": "Angie Stone",
+      "page_id": 1262163,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Angie_Stone",
+      "shared_article": false
+    },
+    {
+      "artist": "Bilal",
+      "page_id": 3401706,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%B9%8C%EB%9E%84_(%EA%B0%80%EC%88%98)",
+      "shared_article": false
+    },
+    {
+      "artist": "Dwele",
+      "page_id": 2800262,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Dwele",
+      "shared_article": false
+    },
+    {
+      "artist": "D’Angelo",
+      "page_id": 168308,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/D%27Angelo",
+      "shared_article": false
+    },
+    {
+      "artist": "D’Angelo and the Vanguard",
+      "page_id": 168308,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/D%27Angelo",
+      "shared_article": true
+    },
+    {
+      "artist": "Eric Roberson",
+      "page_id": 4573349,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Eric_Roberson",
+      "shared_article": false
+    },
+    {
+      "artist": "Erykah Badu",
+      "page_id": 173129,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Erykah_Badu",
+      "shared_article": false
+    },
+    {
+      "artist": "Floetry",
+      "page_id": 1673547,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Floetry",
+      "shared_article": false
+    },
+    {
+      "artist": "Goapele",
+      "page_id": 2291047,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Goapele",
+      "shared_article": false
+    },
+    {
+      "artist": "India.Arie",
+      "page_id": 956078,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/India_Arie",
+      "shared_article": false
+    },
+    {
+      "artist": "Jill Scott",
+      "page_id": 1082632,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Jill_Scott_(singer)",
+      "shared_article": false
+    },
+    {
+      "artist": "Lauryn Hill",
+      "page_id": 162864,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%A6%B0_%ED%9E%90",
+      "shared_article": false
+    },
+    {
+      "artist": "Ledisi",
+      "page_id": 12965604,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Ledisi",
+      "shared_article": false
+    },
+    {
+      "artist": "Maxwell",
+      "page_id": 2395102,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Maxwell_(musician)",
+      "shared_article": false
+    },
+    {
+      "artist": "Musiq Soulchild",
+      "page_id": 755753,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Musiq_Soulchild",
+      "shared_article": false
+    },
+    {
+      "artist": "Omar (UK)",
+      "page_id": 3732214,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Omar_Lye-Fook",
+      "shared_article": false
+    },
+    {
+      "artist": "Raheem DeVaughn",
+      "page_id": 5578858,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Raheem_DeVaughn",
+      "shared_article": false
+    },
+    {
+      "artist": "Rahsaan Patterson",
+      "page_id": 251791,
+      "cached": true,
+      "korean_available": true,
+      "source_url": "https://en.wikipedia.org/wiki/Rahsaan_Patterson",
+      "shared_article": false
+    }
+  ],
+  "charts": {
+    "commit": "453b1e4f3d476346a883a35f951600d14070d1de",
+    "repository": "https://github.com/mhollingshead/billboard-hot-100",
+    "license_status": "Repository does not specify a license; redistribution review pending.",
+    "chart_weeks": 3559,
+    "entry_count": 355887,
+    "first_date": "1958-08-04",
+    "last_date": "2026-10-17",
+    "incomplete_dates": [
+      "1976-12-04",
+      "1976-12-11",
+      "1976-12-18",
+      "1976-12-25",
+      "1977-01-01",
+      "1977-01-08",
+      "1977-01-15",
+      "1977-01-22",
+      "1977-01-29",
+      "1977-02-12",
+      "1977-02-19",
+      "1977-02-26",
+      "1977-03-05"
+    ],
+    "missing_expected_dates": [],
+    "sha256": "a15bc305627f70631770787eab33123cf9471e778b55f68321188e1b23e390d7",
+    "imported_at": "2026-10-21T15:32:09.016888+09:00",
+    "matched_songs": 91,
+    "catalog_count": 1047,
+    "current_match_status": {
+      "matched": 91,
+      "unmatched": 792,
+      "version_unmatched": 164
+    }
+  },
+  "official_self_checklist": "received_existing_workbooks_preserved_by_user",
+  "peer_review": "not_verified",
+  "external_llm_rerun": false,
+  "historical_live_evidence_dates": [
+    "2026-10-21",
+    "2026-10-22"
+  ],
+  "song_providers": {
+    "apple_music": 447,
+    "genius_metadata": 600
+  },
+  "verified_cover_songs": 742,
+  "default_cover_songs": 220,
+  "artist_portraits_local": 19,
+  "verification_scope": "오프라인 회귀 테스트, 현재 DB 직접 대조, 기존 2026-10-23 평가 증빙 재사용; 신규 외부 API 및 GMS 호출 없음"
+}

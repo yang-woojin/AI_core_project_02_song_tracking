@@ -1,0 +1,178 @@
+{
+  "checked_at": "2026-10-23",
+  "new_gms_calls": 0,
+  "collections": {
+    "song_meta": 1047,
+    "music_docs": 218
+  },
+  "data_and_index": {
+    "loaded": 1047,
+    "public": 962,
+    "unique_song_ids": 1047,
+    "matched_texts": 1047,
+    "missing_ids": [],
+    "example_index_text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed."
+  },
+  "reindex_twice": {
+    "method": "현재 실제 문서·실제 저장 벡터로 임시 DB에서 index_metadata 두 번 실행; 외부 임베딩 재호출 없음",
+    "first": {
+      "collection": "song_meta",
+      "input_count": 1047,
+      "matched_count": 1047,
+      "collection_count": 1047,
+      "input_fingerprint": "01bdc8c25c1b2a60b456637829bdf68741f61fafe6beb16e30c73999c22ba719",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "second": {
+      "collection": "song_meta",
+      "input_count": 1047,
+      "matched_count": 1047,
+      "collection_count": 1047,
+      "input_fingerprint": "01bdc8c25c1b2a60b456637829bdf68741f61fafe6beb16e30c73999c22ba719",
+      "embedding_model": "text-embedding-3-small",
+      "verified": true
+    },
+    "passed": true
+  },
+  "rechunk_current_code": {
+    "song_id": "genius:32841",
+    "default_1000_200": 8,
+    "changed_500_100": 16,
+    "passed": true
+  },
+  "document_collection_history": {
+    "question": "Brown Sugar의 제작 배경과 참여진을 알려줘",
+    "queries": [
+      "Brown Sugar D’Angelo",
+      "Brown Sugar D'Angelo 제작 배경",
+      "Brown Sugar D'Angelo 참여진"
+    ],
+    "selected_ids": [
+      "wikipedia:en:30821686",
+      "wikipedia:ko:2970410",
+      "wikipedia:ko:1445194"
+    ],
+    "rejected_ids": [
+      "wikipedia:en:1456833",
+      "wikipedia:en:168308",
+      "wikipedia:ko:2969752",
+      "wikipedia:ko:3128459"
+    ],
+    "cache_reused": true,
+    "reindex_ids_match": true,
+    "chunks_default": 12,
+    "chunks_500_100": 25
+  },
+  "top_k_current_code": {
+    "2": [
+      {
+        "id": "genius:32841",
+        "number": 1,
+        "source_type": "genius_metadata",
+        "title": "Brown Sugar"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:6",
+        "number": 2,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      }
+    ],
+    "5": [
+      {
+        "id": "genius:32841",
+        "number": 1,
+        "source_type": "genius_metadata",
+        "title": "Brown Sugar"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:6",
+        "number": 2,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:1",
+        "number": 3,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:0",
+        "number": 4,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:d6f88a14a85f2e2e:2",
+        "number": 5,
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (D'Angelo song)"
+      }
+    ]
+  },
+  "graph_nodes": [
+    "generate",
+    "retrieve"
+  ],
+  "historical_answer_citations": {
+    "cited": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "listed": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "passed": true,
+    "source_types": [
+      "genius_metadata",
+      "wikipedia"
+    ]
+  },
+  "historical_unknown": {
+    "answer": "제공된 문서에서 확인되지 않습니다.",
+    "sources": [],
+    "notice": "답변에 인용된 근거가 없습니다.",
+    "elapsed_seconds": 3.15
+  },
+  "historical_collaboration": {
+    "answer": "이 곡의 주 아티스트는 Raphael Saadiq이다. [근거 1]\n\n피처링 참여자는 D’Angelo이다. [근거 1]\n\n작사·작곡에는 Raphael Saadiq, D’Angelo, Bobby Ozuna, Glenn Standridge가 참여했다. [근거 1]\n\n프로듀서는 Raphael Saadiq이다. [근거 1]\n\nD’Angelo는 피처링 참여자이자 작사·작곡에 참여했다. [근거 1]",
+    "elapsed_seconds": 2.3
+  },
+  "apple_retry_audit": {
+    "simulated_failure": true,
+    "request_attempts": 1,
+    "retries_after_failure": 0
+  },
+  "secret_scan": {
+    "files_and_archive_members_checked": 270,
+    "leak_paths": [],
+    "scope": "현재 소스·문서·제출 압축본; .env, 실행 데이터·캐시·가상환경 및 Git 과거 이력 제외",
+    "env_gitignored": true
+  },
+  "existing_submission": {
+    "snapshot": 484,
+    "files": [
+      "제출산출물\\00_산출물안내.md",
+      "제출산출물\\01_요구사항정의서.md",
+      "제출산출물\\02_RAG파이프라인설계문서.md",
+      "제출산출물\\03_검증결과.md",
+      "제출산출물\\04_구현소스코드.md",
+      "제출산출물\\04_구현소스코드.zip",
+      "제출산출물\\README.md"
+    ],
+    "latest_modules_present_in_zip": {
+      "music_domain/music_catalog.py": false,
+      "music_domain/covers.py": false,
+      "music_domain/artist_portraits.py": false
+    }
+  }
+}

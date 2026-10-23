@@ -1,0 +1,15 @@
+{
+  "song_count": 247,
+  "minimum_songs": 100,
+  "minimum_songs_met": true,
+  "songs_with_featured_artists": 61,
+  "songs_with_description": 90,
+  "songs_with_source_url": 247,
+  "songs_with_release_date": 188,
+  "missing_source_ids": [],
+  "added": 42,
+  "updated": 0,
+  "complete": false,
+  "page": 1,
+  "next_page": 2
+}

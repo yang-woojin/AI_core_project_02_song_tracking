@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 640286,
+      "collectionId": 1440841365,
+      "trackId": 1440841915,
+      "artistName": "D'Angelo",
+      "collectionName": "Voodoo",
+      "trackName": "Medley: Greatdayndamornin' / Booty",
+      "collectionCensoredName": "Voodoo",
+      "trackCensoredName": "Medley: Greatdayndamornin' / Booty",
+      "artistViewUrl": "https://music.apple.com/us/artist/dangelo/640286?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/medley-greatdayndamornin-booty/1440841365?i=1440841915&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/medley-greatdayndamornin-booty/1440841365?i=1440841915&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/04/0c/da040c09-4aca-2205-8cd0-ab4730dbc542/mzaf_16552965178046052070.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/be/cd/fdbecdf2-5bf5-09fc-8fab-6e93250ebda4/13ULAIM54464.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/be/cd/fdbecdf2-5bf5-09fc-8fab-6e93250ebda4/13ULAIM54464.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/be/cd/fdbecdf2-5bf5-09fc-8fab-6e93250ebda4/13ULAIM54464.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2000-01-25T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 13,
+      "trackNumber": 11,
+      "trackTimeMillis": 453194,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "R&B/Soul",
+      "isStreamable": true
+    }
+  ]
+}

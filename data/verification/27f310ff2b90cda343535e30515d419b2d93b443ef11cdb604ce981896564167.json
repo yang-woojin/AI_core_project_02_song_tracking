@@ -1,0 +1,36 @@
+{
+  "song_id": "genius:32841",
+  "question": "Brown Sugar의 주 아티스트와 작사·작곡 참여자, 프로듀서를 알려줘",
+  "history": [],
+  "evidence": [
+    {
+      "id": "genius:32841",
+      "text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed.",
+      "featured_artists_json": "[]",
+      "song_id": "genius:32841",
+      "source_type": "genius_metadata",
+      "source_url": "https://genius.com/Dangelo-brown-sugar-lyrics",
+      "primary_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+      "title": "Brown Sugar",
+      "number": 1
+    }
+  ],
+  "answer": "Brown Sugar의 주 아티스트는 D’Angelo이다. [근거 1]\n\nBrown Sugar의 작사·작곡 참여자는 D’Angelo와 Ali Shaheed Muhammad이다. [근거 1]\n\nBrown Sugar의 프로듀서는 D’Angelo와 Ali Shaheed Muhammad이다. [근거 1]",
+  "sources": [
+    {
+      "id": "genius:32841",
+      "text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed.",
+      "featured_artists_json": "[]",
+      "song_id": "genius:32841",
+      "source_type": "genius_metadata",
+      "source_url": "https://genius.com/Dangelo-brown-sugar-lyrics",
+      "primary_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+      "title": "Brown Sugar",
+      "number": 1
+    }
+  ],
+  "notice": "",
+  "elapsed_seconds": 3.3,
+  "warnings": [],
+  "collection": null
+}

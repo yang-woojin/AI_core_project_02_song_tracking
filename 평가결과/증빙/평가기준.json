@@ -1,0 +1,196 @@
+{
+  "source": "C:\\Users\\SSAFY\\Desktop\\체크리스트_배포용\\2회차_셀프·상호_체크리스트_backup.xlsx",
+  "sha256": "31e15c995eb7d477c1078cb81e7ee71c23319c59160526b6353f3054545d50b0",
+  "sheet": "체크리스트",
+  "items": [
+    {
+      "row": 9,
+      "number": 1,
+      "requirement": "F2001",
+      "criterion": "로드한 항목 수와 색인된 청크 수가 일치하고, 항목 1건의 색인 텍스트에 의도한 속성이 모두 들어 있다",
+      "method": "로드 건수와 컬렉션 건수를 출력해 비교하고, 항목 1건의 색인 텍스트 확인"
+    },
+    {
+      "row": 10,
+      "number": 2,
+      "requirement": "F2002",
+      "criterion": "색인 작업을 두 번 실행해도 청크 수가 늘지 않는다",
+      "method": "스크립트를 두 번 실행하고 전후 청크 수 비교"
+    },
+    {
+      "row": 11,
+      "number": 3,
+      "requirement": "F2003 · F2004",
+      "criterion": "검색어 추출(프롬프트 1)이 뽑은 검색어 목록이 확인되고, 후보 선별(프롬프트 2)에 따라 색인된 문서와 버려진 문서가 구분된다",
+      "method": "질문 1개를 실행하고 검색어 목록과 선별 결과를 나란히 출력"
+    },
+    {
+      "row": 12,
+      "number": 4,
+      "requirement": "F2004 · NF2002",
+      "criterion": "같은 질문을 다시 물었을 때 수집이 다시 일어나지 않는다",
+      "method": "같은 질문을 두 번 실행해 수집 로그와 처리 시간 비교"
+    },
+    {
+      "row": 13,
+      "number": 5,
+      "requirement": "F2005",
+      "criterion": "청크 크기 또는 중복 길이를 설정에서 바꿔 색인하면 청크 수가 달라진다",
+      "method": "설정값을 바꿔 재색인하고 청크 수 비교"
+    },
+    {
+      "row": 14,
+      "number": 6,
+      "requirement": "F2006",
+      "criterion": "검색할 근거 수(Top-k)를 설정에서 바꾸면 같은 질문의 근거 목록이 달라진다",
+      "method": "Top-k 값을 바꿔 같은 질문을 실행하고 근거 목록 비교"
+    },
+    {
+      "row": 15,
+      "number": 7,
+      "requirement": "F2007",
+      "criterion": "LangGraph가 retrieve와 generate 두 노드로 구성되어 있다",
+      "method": "그래프 구조 출력 또는 코드 캡처"
+    },
+    {
+      "row": 16,
+      "number": 8,
+      "requirement": "F2008",
+      "criterion": "답변 본문의 근거 번호와 화면의 근거 목록이 일치하고, 항목 메타데이터와 외부 문서가 구분되어 표시된다",
+      "method": "답변을 생성해 번호와 목록을 대조"
+    },
+    {
+      "row": 17,
+      "number": 9,
+      "requirement": "F2007 · F2008",
+      "criterion": "문서에 없는 것을 물으면 추측하지 않고 확인되지 않는다고 답하며, 인용된 근거가 없으면 그 사실이 화면에 안내된다",
+      "method": "색인에 없는 내용을 질문해 답변과 안내 확인"
+    },
+    {
+      "row": 18,
+      "number": 10,
+      "requirement": "F2009",
+      "criterion": "항목을 바꿨을 때 이전 대화가 섞이지 않는다",
+      "method": "항목 A에서 대화 후 항목 B로 바꿔 질문"
+    },
+    {
+      "row": 19,
+      "number": 11,
+      "requirement": "F2011",
+      "criterion": "조건 기반 탐색 결과에 조건과 맞지 않는 항목이 섞이지 않는다",
+      "method": "조건을 입력해 결과 항목을 하나씩 대조"
+    },
+    {
+      "row": 20,
+      "number": 12,
+      "requirement": "F2010",
+      "criterion": "도메인 특화 기능의 결과에도 근거가 함께 제시된다",
+      "method": "특화 기능을 실행해 근거 표시 확인"
+    },
+    {
+      "row": 21,
+      "number": 13,
+      "requirement": "F2012",
+      "criterion": "처리 중 진행 상태가 표시되고, 색인이 없을 때와 API 키가 없을 때 각각 안내가 표시된다",
+      "method": "첫 질문 실행 중 화면 확인, 색인 삭제 후 실행, 키를 비우고 실행"
+    },
+    {
+      "row": 22,
+      "number": 14,
+      "requirement": "F2012",
+      "criterion": "(해당 도메인만) 건강 · 금융처럼 판단이 위험한 도메인이면 전문가 조언을 대신하지 않는다는 안내가 표시된다",
+      "method": "답변 화면에서 면책 안내 확인"
+    },
+    {
+      "row": 23,
+      "number": 15,
+      "requirement": "F2013",
+      "criterion": "화면이 HTML · CSS · JavaScript로 동작하고 질문 · 답변 · 근거가 모두 표시된다",
+      "method": "화면 실행 후 질문 · 답변 · 근거 표시 확인"
+    },
+    {
+      "row": 24,
+      "number": 16,
+      "requirement": "F2014",
+      "criterion": "같은 질문에 유사도 검색과 MMR 검색을 각각 적용했을 때 근거 목록이 어떻게 달라지는지 확인된다",
+      "method": "두 검색 방식의 근거 목록을 나란히 비교"
+    },
+    {
+      "row": 25,
+      "number": 17,
+      "requirement": "F2015",
+      "criterion": "대표 질문 5개 이상(근거 없이 답하면 틀리기 쉬운 질문)을 RAG 없이 / 근거를 붙여 각각 답하게 해, 사실 정확성 · 근거 제시 여부 · 모르는 것을 모른다고 답하는지를 비교해 기록했다",
+      "method": "비교 기록 확인"
+    },
+    {
+      "row": 26,
+      "number": 18,
+      "requirement": "F2015",
+      "criterion": "비교 결과를 문서로 작성해 제출물에 포함했다",
+      "method": "제출물 폴더 확인"
+    },
+    {
+      "row": 27,
+      "number": 19,
+      "requirement": "F2016",
+      "criterion": "근거 목록에 출처의 종류가 구분되어 표시된다",
+      "method": "근거 목록 화면 확인"
+    },
+    {
+      "row": 28,
+      "number": 20,
+      "requirement": "NF2001",
+      "criterion": "대표 질문의 전체 처리 시간이 사용에 지장이 없다",
+      "method": "첫 질문과 두 번째 질문의 처리 시간을 나눠 측정"
+    },
+    {
+      "row": 29,
+      "number": 21,
+      "requirement": "NF2003 · NF2004",
+      "criterion": "소스코드와 제출물에 API 키가 남아 있지 않고, 화면에 API 키 · 프롬프트 전문 · 오류 추적 정보가 노출되지 않는다",
+      "method": "저장소 전체에서 키 문자열 검색(.env 제외 여부 확인), 오류 상황을 일부러 만들어 화면 확인"
+    },
+    {
+      "row": 30,
+      "number": 22,
+      "requirement": "NF2005",
+      "criterion": "수집 · 색인 · 검색 · 생성 · UI가 모듈로 분리되어 있다",
+      "method": "파일 구성 확인"
+    },
+    {
+      "row": 31,
+      "number": 23,
+      "requirement": "NF2006",
+      "criterion": "외부 호출의 재시도 · 호출 간격과 출처가 요구하는 식별 정보(예: 위키백과 User-Agent 연락처)를 지켰다",
+      "method": "호출 코드의 재시도 · 간격 · 헤더 확인"
+    },
+    {
+      "row": 32,
+      "number": 24,
+      "requirement": "NF2007",
+      "criterion": "사용한 데이터와 문서의 출처 · 이용 조건을 기록했다",
+      "method": "README 확인"
+    },
+    {
+      "row": 33,
+      "number": 25,
+      "requirement": "필수",
+      "criterion": "필수 기능 F2001 ~ F2012가 모두 동작하고, 선택한 심화 기능은 필수 기능의 결과와 비교되어 있다",
+      "method": "위 항목의 결과 종합, 비교 기록 확인"
+    },
+    {
+      "row": 34,
+      "number": 26,
+      "requirement": "필수",
+      "criterion": "증명을 위한 스크린샷 항목을 모두 첨부했다",
+      "method": "증빙 칸과 첨부 파일 대조"
+    },
+    {
+      "row": 35,
+      "number": 27,
+      "requirement": "필수",
+      "criterion": "요구사항 정의서 · RAG 파이프라인 설계문서 · 소스코드 · README.md · 검증 결과(요구사항 대조표, 테스트 결과표, 셀프 · 상호 체크리스트)를 모두 포함했다",
+      "method": "제출물 폴더 확인"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "song_id": "genius:32841",
+  "question": "Brown Sugar의 제작 배경과 참여진을 알려줘",
+  "queries": [
+    "Brown Sugar D’Angelo",
+    "Brown Sugar D'Angelo 제작 배경",
+    "Brown Sugar D'Angelo 참여진"
+  ],
+  "selected_ids": [
+    "wikipedia:en:30821686",
+    "wikipedia:ko:2970410",
+    "wikipedia:ko:1445194"
+  ],
+  "rejected_ids": [
+    "wikipedia:en:1456833",
+    "wikipedia:en:168308",
+    "wikipedia:ko:2969752",
+    "wikipedia:ko:3128459"
+  ],
+  "document_titles": [
+    "Brown Sugar by D'Angelo",
+    "Brown Sugar (D'Angelo song)",
+    "Brown Sugar (음반)",
+    "디안젤로"
+  ],
+  "cache_reused": true,
+  "reindex_ids_match": true,
+  "chunks_default": 12,
+  "chunks_500_100": 25,
+  "top_k_2": [
+    {
+      "number": 1,
+      "source_type": "genius_metadata",
+      "title": "Brown Sugar"
+    },
+    {
+      "number": 2,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    }
+  ],
+  "top_k_5": [
+    {
+      "number": 1,
+      "source_type": "genius_metadata",
+      "title": "Brown Sugar"
+    },
+    {
+      "number": 2,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    },
+    {
+      "number": 3,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (음반)"
+    },
+    {
+      "number": 4,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    },
+    {
+      "number": 5,
+      "source_type": "wikipedia",
+      "title": "Brown Sugar (D'Angelo song)"
+    }
+  ],
+  "answer": {
+    "song_id": "genius:32841",
+    "question": "Brown Sugar의 제작 배경과 참여진을 알려줘",
+    "history": [],
+    "evidence": [
+      {
+        "id": "genius:32841",
+        "text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed.",
+        "featured_artists_json": "[]",
+        "song_id": "genius:32841",
+        "primary_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+        "source_type": "genius_metadata",
+        "source_url": "https://genius.com/Dangelo-brown-sugar-lyrics",
+        "title": "Brown Sugar",
+        "number": 1
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:6",
+        "text": "== Credits ==\nWritten by D'Angelo and Ali Shaheed Muhammad\nProduced by D'Angelo and Ali Shaheed Muhammad\nVocal arrangements by D'Angelo All vocals by D'Angelo\nMusical arrangements by D'Angelo\nAll instruments by D'Angelo\nDrum programming by Ali Shaheed Muhammad\nRecorded at Battery Studios, NYC\nAdditional engineering by Tim Latham at Soundtrack, NYC\nMixed by Bob Power at Battery Studios, NYC\nAssistant engineer: G-Spot\n\n\n== Charts ==\n\n\n== Certifications ==\n\n\n== References ==\n\n\n== External links ==\n\"Brown Sugar\" Music video on YouTube",
+        "document_id": "wikipedia:en:30821686",
+        "chunk_index": 6,
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "source_type": "wikipedia",
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "version": "7949b6f9d539bc50",
+        "is_self": false,
+        "title": "Brown Sugar (D'Angelo song)",
+        "revision_id": "1354891994",
+        "search_query": "Brown Sugar D’Angelo",
+        "song_id": "genius:32841",
+        "number": 2
+      },
+      {
+        "id": "genius:32841:wikipedia:ko:2970410:7949b6f9d539bc50:0",
+        "text": "“Brown Sugar”는 미국의 싱어송라이터 겸 악기 연주자 디앤절로의 첫 번째 정규 음반이다. 1995년 7월 3일 EMI를 통하여 발매되었다. 1994년과 1995년 동안 뉴욕에 위치한 배터리 스튜디오와 RPM 스튜디오 및 새크라멘토의 푸키 랩에서 녹음을 진행하였다. 디앤절로가 음반의 프로듀싱, 악기 연주, 편곡 및 작사와 작곡까지 대부분을 홀로 작업하였다.\n“Brown Sugar”는 미국 빌보드 탑 R&B 앨범 차트에서 6위로 데뷔하였다. 발매 후 두 달 동안 30만 장이 넘는 판매고를 올렸다. 싱글 컷된 네 곡의 싱글로 빌보드 200에 총 65주 동안 머물렀으며, 음반이 발매된 그 해에 미국 음반 산업 협회(RIAA)로부터 플래티넘을 인증받았다. 비평적으로도 음악 평단으로부터 극찬을 받았으며, 그래미 어워드의 4개 부문에서 지명되었다. 음악 종사자들은 이 음반을 네오 소울 장르의 시초 격으로 보고 있다.\n\n\n== 트랙 리스트 ==",
+        "revision_id": "39636268",
+        "chunk_index": 0,
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "is_self": false,
+        "search_query": "Brown Sugar D’Angelo",
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (음반)",
+        "document_id": "wikipedia:ko:2970410",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "version": "7949b6f9d539bc50",
+        "source_url": "https://ko.wikipedia.org/wiki/Brown_Sugar_(%EC%9D%8C%EB%B0%98)",
+        "song_id": "genius:32841",
+        "number": 3
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:1",
+        "text": "== Composition ==\nOpened by falsetto ad-libs, an organ refrain and pulsating bass lines, the title track \"Brown Sugar\" features a dark, thick texture and a gutbucket-jazz style and rhythm. The instrumentation throughout the song, highlighted by Jimmy Smith-style organ work, atmospheric percussion and snapping snare drums, has been described by music writers as \"organic\". The song's sound is also similar to the work of funk, soul and jazz musician Roy Ayers, while D'Angelo's soulful tenor-delivery throughout the song's verses is stylistically similar to the flow of most emcees at the time.",
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "chunk_index": 1,
+        "title": "Brown Sugar (D'Angelo song)",
+        "version": "7949b6f9d539bc50",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "search_query": "Brown Sugar D’Angelo",
+        "revision_id": "1354891994",
+        "is_self": false,
+        "song_id": "genius:32841",
+        "source_type": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "document_id": "wikipedia:en:30821686",
+        "number": 4
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:0",
+        "text": "\"Brown Sugar\" is the debut single by American recording artist D'Angelo, taken from his debut album of the same name (1995). The song was released as the album's lead single in June 1995, through the Cooltempo label. It was written and produced by D'Angelo and frequent collaborator Ali Shaheed Muhammad. The song received critical acclaim by music critics, and peaked at number 27 on the US Billboard Hot 100 and number 24 on the UK Singles Chart. The accompanying music video was directed by American film director and producer Brett Ratner, and features D'Angelo performing the song in a nightclub.",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "is_self": false,
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "revision_id": "1354891994",
+        "title": "Brown Sugar (D'Angelo song)",
+        "version": "7949b6f9d539bc50",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "song_id": "genius:32841",
+        "source_type": "wikipedia",
+        "chunk_index": 0,
+        "search_query": "Brown Sugar D’Angelo",
+        "document_id": "wikipedia:en:30821686",
+        "number": 5
+      }
+    ],
+    "answer": "Brown Sugar는 미국 싱어송라이터 디앤절로의 첫 번째 정규 음반의 타이틀 곡으로, 1995년 7월 3일 EMI를 통해 발매되었다. 이 곡은 디앤절로와 Ali Shaheed Muhammad가 작사, 작곡 및 프로듀싱에 참여했으며, 디앤절로가 대부분의 악기 연주와 편곡, 보컬을 담당했다. [근거 1] [근거 2] [근거 3] [근거 5]\n\n곡은 마리화나 인디카 품종에 대한 찬가로, Rick James의 'Mary Jane'과 유사한 의인화 스타일로 표현되었다. [근거 1]\n\n녹음은 뉴욕의 Battery Studios와 RPM Studios, 그리고 새크라멘토의 푸키 랩에서 진행되었으며, 드럼 프로그래밍은 Ali Shaheed Muhammad가 맡았다. [근거 2] [근거 3]\n\n곡의 음악적 특징은 펄세이팅 베이스 라인과 지미 스미스 스타일의 오르간 연주, 아트모스페릭 퍼커션, 스내어 드럼 스냅 등이 어우러진 유기적인 사운드이며, 디앤절로의 소울풀한 테너 보컬은 당시 힙합 MC들의 플로우와 유사하다. [근거 4]\n\n이 곡은 미국 빌보드 핫 100 차트에서 27위, UK 싱글 차트에서 24위를 기록했으며, 그래미 어워드에서 남성 R&B 보컬 퍼포먼스 부문에 노미네이트되었다. [근거 1] [근거 5]",
+    "sources": [
+      {
+        "id": "genius:32841",
+        "text": "곡명: Brown Sugar\n주 아티스트: D’Angelo\n피처링 참여자: 등록 정보 없음\n앨범: Brown Sugar\n발매일: 1995-07-03\n작사·작곡 참여자: D’Angelo, Ali Shaheed Muhammad\n프로듀서: D’Angelo, Ali Shaheed Muhammad\n곡 설명: Although it may seem so at first listen, “Brown Sugar” is not a love song about a dark-skinned woman. The track is an ode to marijuana, specifically the indica strain of the same name. This is done in the same personification style Rick James used for his 1978 classic, “Mary Jane.”\n\nD'Angelo’s debut single peaked at #5 on the Hot R&B/Hip-Hop Songs chart and #27 on the Billboard Hot 100 chart. The single earned D'Angelo a Grammy nomination in 1996 for “Best Male R&B Vocal Performance.” The song was also ranked #4 on Complex’s list of The Best Songs About Weed.",
+        "featured_artists_json": "[]",
+        "song_id": "genius:32841",
+        "primary_artists_json": "[{\"id\": 2270, \"name\": \"D’Angelo\"}]",
+        "source_type": "genius_metadata",
+        "source_url": "https://genius.com/Dangelo-brown-sugar-lyrics",
+        "title": "Brown Sugar",
+        "number": 1
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:6",
+        "text": "== Credits ==\nWritten by D'Angelo and Ali Shaheed Muhammad\nProduced by D'Angelo and Ali Shaheed Muhammad\nVocal arrangements by D'Angelo All vocals by D'Angelo\nMusical arrangements by D'Angelo\nAll instruments by D'Angelo\nDrum programming by Ali Shaheed Muhammad\nRecorded at Battery Studios, NYC\nAdditional engineering by Tim Latham at Soundtrack, NYC\nMixed by Bob Power at Battery Studios, NYC\nAssistant engineer: G-Spot\n\n\n== Charts ==\n\n\n== Certifications ==\n\n\n== References ==\n\n\n== External links ==\n\"Brown Sugar\" Music video on YouTube",
+        "document_id": "wikipedia:en:30821686",
+        "chunk_index": 6,
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "source_type": "wikipedia",
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "version": "7949b6f9d539bc50",
+        "is_self": false,
+        "title": "Brown Sugar (D'Angelo song)",
+        "revision_id": "1354891994",
+        "search_query": "Brown Sugar D’Angelo",
+        "song_id": "genius:32841",
+        "number": 2
+      },
+      {
+        "id": "genius:32841:wikipedia:ko:2970410:7949b6f9d539bc50:0",
+        "text": "“Brown Sugar”는 미국의 싱어송라이터 겸 악기 연주자 디앤절로의 첫 번째 정규 음반이다. 1995년 7월 3일 EMI를 통하여 발매되었다. 1994년과 1995년 동안 뉴욕에 위치한 배터리 스튜디오와 RPM 스튜디오 및 새크라멘토의 푸키 랩에서 녹음을 진행하였다. 디앤절로가 음반의 프로듀싱, 악기 연주, 편곡 및 작사와 작곡까지 대부분을 홀로 작업하였다.\n“Brown Sugar”는 미국 빌보드 탑 R&B 앨범 차트에서 6위로 데뷔하였다. 발매 후 두 달 동안 30만 장이 넘는 판매고를 올렸다. 싱글 컷된 네 곡의 싱글로 빌보드 200에 총 65주 동안 머물렀으며, 음반이 발매된 그 해에 미국 음반 산업 협회(RIAA)로부터 플래티넘을 인증받았다. 비평적으로도 음악 평단으로부터 극찬을 받았으며, 그래미 어워드의 4개 부문에서 지명되었다. 음악 종사자들은 이 음반을 네오 소울 장르의 시초 격으로 보고 있다.\n\n\n== 트랙 리스트 ==",
+        "revision_id": "39636268",
+        "chunk_index": 0,
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "is_self": false,
+        "search_query": "Brown Sugar D’Angelo",
+        "source_type": "wikipedia",
+        "title": "Brown Sugar (음반)",
+        "document_id": "wikipedia:ko:2970410",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "version": "7949b6f9d539bc50",
+        "source_url": "https://ko.wikipedia.org/wiki/Brown_Sugar_(%EC%9D%8C%EB%B0%98)",
+        "song_id": "genius:32841",
+        "number": 3
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:1",
+        "text": "== Composition ==\nOpened by falsetto ad-libs, an organ refrain and pulsating bass lines, the title track \"Brown Sugar\" features a dark, thick texture and a gutbucket-jazz style and rhythm. The instrumentation throughout the song, highlighted by Jimmy Smith-style organ work, atmospheric percussion and snapping snare drums, has been described by music writers as \"organic\". The song's sound is also similar to the work of funk, soul and jazz musician Roy Ayers, while D'Angelo's soulful tenor-delivery throughout the song's verses is stylistically similar to the flow of most emcees at the time.",
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "chunk_index": 1,
+        "title": "Brown Sugar (D'Angelo song)",
+        "version": "7949b6f9d539bc50",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "search_query": "Brown Sugar D’Angelo",
+        "revision_id": "1354891994",
+        "is_self": false,
+        "song_id": "genius:32841",
+        "source_type": "wikipedia",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "document_id": "wikipedia:en:30821686",
+        "number": 4
+      },
+      {
+        "id": "genius:32841:wikipedia:en:30821686:7949b6f9d539bc50:0",
+        "text": "\"Brown Sugar\" is the debut single by American recording artist D'Angelo, taken from his debut album of the same name (1995). The song was released as the album's lead single in June 1995, through the Cooltempo label. It was written and produced by D'Angelo and frequent collaborator Ali Shaheed Muhammad. The song received critical acclaim by music critics, and peaked at number 27 on the US Billboard Hot 100 and number 24 on the UK Singles Chart. The accompanying music video was directed by American film director and producer Brett Ratner, and features D'Angelo performing the song in a nightclub.",
+        "collected_at": "2026-10-21T05:12:01.815910+00:00",
+        "is_self": false,
+        "license": "CC BY-SA (원문 및 이용 조건 확인)",
+        "revision_id": "1354891994",
+        "title": "Brown Sugar (D'Angelo song)",
+        "version": "7949b6f9d539bc50",
+        "source_url": "https://en.wikipedia.org/wiki/Brown_Sugar_(D%27Angelo_song)",
+        "song_id": "genius:32841",
+        "source_type": "wikipedia",
+        "chunk_index": 0,
+        "search_query": "Brown Sugar D’Angelo",
+        "document_id": "wikipedia:en:30821686",
+        "number": 5
+      }
+    ],
+    "notice": "",
+    "elapsed_seconds": 3.53,
+    "warnings": [],
+    "collection": {
+      "titles": [
+        "Brown Sugar by D'Angelo",
+        "Brown Sugar (D'Angelo song)",
+        "Brown Sugar (음반)",
+        "디안젤로"
+      ],
+      "cache_hit": true,
+      "chunk_count": 12
+    }
+  }
+}

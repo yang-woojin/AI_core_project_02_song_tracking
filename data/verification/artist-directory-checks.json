@@ -1,0 +1,66 @@
+{
+  "directory_entries": 167,
+  "searchable_artists": 168,
+  "linked_artists": 4,
+  "songs": 292,
+  "metadata_index": {
+    "collection": "song_meta",
+    "input_count": 292,
+    "matched_count": 292,
+    "collection_count": 292,
+    "input_fingerprint": "824e946066467e6a1191fc66187c10c7495a0d83a802c9af44939a073ec0a743",
+    "embedding_model": "text-embedding-3-small",
+    "verified": true
+  },
+  "chart_status": {
+    "commit": "453b1e4f3d476346a883a35f951600d14070d1de",
+    "repository": "https://github.com/mhollingshead/billboard-hot-100",
+    "license_status": "Repository does not specify a license; redistribution review pending.",
+    "chart_weeks": 3559,
+    "entry_count": 355887,
+    "first_date": "1958-08-04",
+    "last_date": "2026-10-17",
+    "incomplete_dates": [
+      "1976-12-04",
+      "1976-12-11",
+      "1976-12-18",
+      "1976-12-25",
+      "1977-01-01",
+      "1977-01-08",
+      "1977-01-15",
+      "1977-01-22",
+      "1977-01-29",
+      "1977-02-12",
+      "1977-02-19",
+      "1977-02-26",
+      "1977-03-05"
+    ],
+    "missing_expected_dates": [],
+    "sha256": "a15bc305627f70631770787eab33123cf9471e778b55f68321188e1b23e390d7",
+    "imported_at": "2026-10-21T15:32:09.016888+09:00",
+    "matched_songs": 19,
+    "catalog_count": 292
+  },
+  "source_categories": [
+    {
+      "category": "Category:Neo soul singers",
+      "direct_pages": 65,
+      "url": "https://en.wikipedia.org/wiki/Category:Neo_soul_singers"
+    },
+    {
+      "category": "Category:Neo soul groups",
+      "direct_pages": 5,
+      "url": "https://en.wikipedia.org/wiki/Category:Neo_soul_groups"
+    },
+    {
+      "category": "Category:American neo soul singers",
+      "direct_pages": 97,
+      "url": "https://en.wikipedia.org/wiki/Category:American_neo_soul_singers"
+    }
+  ],
+  "numeric_ids": 55,
+  "browser_home_verified": true,
+  "browser_korean_query": "맥스웰",
+  "browser_artist_id": 3056,
+  "tests_passed": 75
+}

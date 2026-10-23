@@ -1,0 +1,92 @@
+{
+  "catalog_count": 247,
+  "artist_count": 3,
+  "jill_scott_candidates": [
+    {
+      "id": 1731,
+      "name": "Jill Scott",
+      "image_url": "https://images.genius.com/810ef31e98967450beefaa189e8bb6eb.884x884x1.jpg",
+      "source_url": "https://genius.com/artists/Jill-scott"
+    },
+    {
+      "id": 58017,
+      "name": "Anderson .Paak",
+      "image_url": "https://images.genius.com/1e0d75823dadca7230d202c76957d1ab.1000x1000x1.jpg",
+      "source_url": "https://genius.com/artists/Anderson-paak"
+    },
+    {
+      "id": 123,
+      "name": "Dr. Dre",
+      "image_url": "https://images.genius.com/889c6d8ef11a8bb964b9f07eddde37d1.708x708x1.png",
+      "source_url": "https://genius.com/artists/Dr-dre"
+    },
+    {
+      "id": 2588,
+      "name": "Jon Connor",
+      "image_url": "https://images.genius.com/2d90c1ef21dec7af584a716e3e2f623d.430x430x1.jpg",
+      "source_url": "https://genius.com/artists/Jon-connor"
+    },
+    {
+      "id": 80125,
+      "name": "Kehlani",
+      "image_url": "https://images.genius.com/7d6381bcb8b499b29ca11918479ef931.1000x1000x1.png",
+      "source_url": "https://genius.com/artists/Kehlani"
+    },
+    {
+      "id": 147,
+      "name": "Lupe Fiasco",
+      "image_url": "https://images.genius.com/b67b7f5bfbd7eb8c5c334fa8b05a2432.400x400x1.jpg",
+      "source_url": "https://genius.com/artists/Lupe-fiasco"
+    },
+    {
+      "id": 643,
+      "name": "Pusha T",
+      "image_url": "https://images.genius.com/6e863462f9401219e3773b05eb383f11.1000x1000x1.jpg",
+      "source_url": "https://genius.com/artists/Pusha-t"
+    },
+    {
+      "id": 2778630,
+      "name": "Young Miko",
+      "image_url": "https://images.genius.com/b7a667ddad8d0733176f0892fb292dd3.1000x1000x1.jpg",
+      "source_url": "https://genius.com/artists/Young-miko"
+    }
+  ],
+  "new_song_answer": {
+    "language": "en",
+    "song_id": "genius:9220",
+    "question": "Who produced this song?",
+    "history": [],
+    "evidence": [
+      {
+        "id": "genius:9220",
+        "text": "곡명: On & On\n주 아티스트: Erykah Badu\n피처링 참여자: 등록 정보 없음\n앨범: On & On\n발매일: 1997-02-11\n작사·작곡 참여자: JaBorn Jamal, Erykah Badu\n프로듀서: JaBorn Jamal, Bob Power\n곡 설명: Erykah Badu’s debut single “On & On” is a signature song of the Neo Soul era and displayed a Billie Holiday influence in her vocal style. The gold single peaked at #12 on the Billboard Hot 100 and topped both the Hot R&B/Hip-Hop Songs and UK Singles charts. The song also won a Grammy Award for Best Female R&B Vocal Performance in 1998.\n\nLike many other figures in 90s hip-hop, Erykah explored the teachings of the Nation of Gods and Earths (also known as the Five Percent Nation), referencing the group’s theology of Supreme Mathematics.\n\nThe lyrical and melodic themes of “On & On” were continued on the track “…& On” on her follow-up album, Mama’s Gun.",
+        "featured_artists_json": "[]",
+        "source_url": "https://genius.com/Erykah-badu-on-and-on-lyrics",
+        "song_id": "genius:9220",
+        "title": "On & On",
+        "primary_artists_json": "[{\"id\": 909, \"name\": \"Erykah Badu\"}]",
+        "source_type": "genius_metadata",
+        "number": 1
+      }
+    ],
+    "answer": "The song \"On & On\" was produced by JaBorn Jamal and Bob Power. [Evidence 1]",
+    "sources": [
+      {
+        "id": "genius:9220",
+        "text": "곡명: On & On\n주 아티스트: Erykah Badu\n피처링 참여자: 등록 정보 없음\n앨범: On & On\n발매일: 1997-02-11\n작사·작곡 참여자: JaBorn Jamal, Erykah Badu\n프로듀서: JaBorn Jamal, Bob Power\n곡 설명: Erykah Badu’s debut single “On & On” is a signature song of the Neo Soul era and displayed a Billie Holiday influence in her vocal style. The gold single peaked at #12 on the Billboard Hot 100 and topped both the Hot R&B/Hip-Hop Songs and UK Singles charts. The song also won a Grammy Award for Best Female R&B Vocal Performance in 1998.\n\nLike many other figures in 90s hip-hop, Erykah explored the teachings of the Nation of Gods and Earths (also known as the Five Percent Nation), referencing the group’s theology of Supreme Mathematics.\n\nThe lyrical and melodic themes of “On & On” were continued on the track “…& On” on her follow-up album, Mama’s Gun.",
+        "featured_artists_json": "[]",
+        "source_url": "https://genius.com/Erykah-badu-on-and-on-lyrics",
+        "song_id": "genius:9220",
+        "title": "On & On",
+        "primary_artists_json": "[{\"id\": 909, \"name\": \"Erykah Badu\"}]",
+        "source_type": "genius_metadata",
+        "number": 1
+      }
+    ],
+    "notice": "",
+    "elapsed_seconds": 4.19,
+    "warnings": [],
+    "collection": null
+  },
+  "aliases_equal": true
+}

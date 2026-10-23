@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#393026"/>
+      <stop offset="1" stop-color="#181b1a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#b98750" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#b98750" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="note" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2d5a1"/>
+      <stop offset="1" stop-color="#bf8c53"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="44" fill="url(#background)"/>
+  <rect x="2" y="2" width="596" height="596" rx="42" fill="none" stroke="#d9af78" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="300" cy="300" r="250" fill="url(#glow)"/>
+  <circle cx="300" cy="300" r="192" fill="none" stroke="#d9af78" stroke-opacity=".12" stroke-width="2"/>
+  <circle cx="300" cy="300" r="169" fill="none" stroke="#d9af78" stroke-opacity=".07" stroke-width="2"/>
+  <path d="M259 357V227l129-28v128" fill="none" stroke="url(#note)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m259 254 129-28" fill="none" stroke="url(#note)" stroke-width="15"/>
+  <ellipse cx="231" cy="365" rx="38" ry="27" transform="rotate(-20 231 365)" fill="url(#note)"/>
+  <ellipse cx="360" cy="337" rx="38" ry="27" transform="rotate(-20 360 337)" fill="url(#note)"/>
+  <path d="M272 459h56" stroke="#d9af78" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+</svg>

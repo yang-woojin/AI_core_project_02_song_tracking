@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 570507,
+      "collectionId": 551522981,
+      "amgArtistId": 558792,
+      "artistName": "Dwele",
+      "collectionName": "Greater Than One",
+      "collectionCensoredName": "Greater Than One",
+      "artistViewUrl": "https://music.apple.com/us/artist/dwele/570507?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/greater-than-one/551522981?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/44/3e/14443e43-fc2f-142a-dc6c-bbb511d0ce78/Dwele_GTO_Cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/44/3e/14443e43-fc2f-142a-dc6c-bbb511d0ce78/Dwele_GTO_Cover.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 13,
+      "copyright": "℗ 2012 RT Music Group, LLC & Entertainment One U.S., LP",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2012-08-28T07:00:00Z",
+      "primaryGenreName": "R&B/Soul"
+    }
+  ]
+}
